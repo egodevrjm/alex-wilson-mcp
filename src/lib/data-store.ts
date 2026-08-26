@@ -49,6 +49,27 @@ export function rowText(row: DataRow): string {
   return normalize(Object.values(row).join(" "));
 }
 
+/**
+ * Row text with identity keys left out.
+ *
+ * entity_id is frozen at whatever a character was called when the row was
+ * created, so several ids still carry pre-rename surnames - entity_theo_vale
+ * is now Theo Pritchard, entity_ivo_sterling is now Ivo Cartwright. Scanning
+ * ids meant a search for "Vale" or "Sterling" returned people who have not
+ * been called that for years. Use this for anything the user typed; resolve_entity
+ * still uses rowText, because there the id is legitimately part of the target.
+ */
+export function searchableText(row: DataRow): string {
+  return normalize(
+    Object.entries(row)
+      .filter(([field]) => !IDENTITY_FIELDS.has(field))
+      .map(([, value]) => value)
+      .join(" "),
+  );
+}
+
+const IDENTITY_FIELDS = new Set(["entity_id"]);
+
 export function clearDatasetCache(): void {
   cache.clear();
 }

@@ -12,6 +12,7 @@ import {
   loadDataset,
   normalize,
   rowText,
+  searchableText,
   splitList,
   type DataRow,
 } from "./data-store";
@@ -105,7 +106,7 @@ export function queryDataset(input: QueryDatasetInput) {
   const match = input.match ?? "contains";
   const search = normalize(input.search);
   const rows = loadDataset(input.datasetId).filter((row) => {
-    if (search && !rowText(row).includes(search)) return false;
+    if (search && !searchableText(row).includes(search)) return false;
     return Object.entries(input.filters ?? {}).every(([field, value]) =>
       matchesFilter(row[field], value, match),
     );
@@ -297,7 +298,7 @@ export function selectRosterCandidates(input: {
 
   const matches = loadDataset(datasetId).filter((row) => {
     if (exclude.has(row.entity_id)) return false;
-    const text = rowText(row);
+    const text = searchableText(row);
     const termMatch =
       terms.length === 0 ||
       (matchMode === "all"
@@ -314,7 +315,7 @@ export function selectRosterCandidates(input: {
   // the CSV no matter how large the roster grew.
   const scored = matches.map((row) => ({
     row,
-    hits: terms.length === 0 ? 0 : terms.filter((term) => rowText(row).includes(term)).length,
+    hits: terms.length === 0 ? 0 : terms.filter((term) => searchableText(row).includes(term)).length,
     rank: WEIGHT_RANK[normalize(rosterWeight(row))] ?? 99,
     jitter: random(),
   }));
