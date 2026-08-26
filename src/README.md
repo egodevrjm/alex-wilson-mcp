@@ -1,3 +1,40 @@
-{
-  "data": "IyBBbGV4IFdpbHNvbiBSZWZlcmVuY2UgTUNQCgpBIHJlYWQtb25seSBNb2RlbCBDb250ZXh0IFByb3RvY29sIHNlcnZlciBmb3IgdGhlIEFsZXggV2lsc29uIGNyb3NzLXZlcnNpb24gcmVmZXJlbmNlIGRhdGFzZXRzLgoKIyMgRW5kcG9pbnQKClRoZSBWZXJjZWwgZGVwbG95bWVudCBleHBvc2VzIFN0cmVhbWFibGUgSFRUUCBhdCBgL2FwaS9tY3A/a2V5PTxwcml2YXRlLWFjY2Vzcy1rZXk+YCBhbmQgYSByb3ctY291bnQgaGVhbHRoIGNoZWNrIGF0IGAvaGVhbHRoYC4gYE1DUF9BQ0NFU1NfS0VZYCBtdXN0IGJlIGNvbmZpZ3VyZWQgYXMgYSBWZXJjZWwgc2VjcmV0LiBUaGUgZW5kcG9pbnQgZXhwb3NlcyBubyB0b29scyB3aGVuIHRoZSBrZXkgaXMgYWJzZW50IG9yIGluY29ycmVjdC4KCiMjIFRvb2xzCgotIGBsaXN0X2RhdGFzZXRzYAotIGBkZXNjcmliZV9kYXRhc2V0YAotIGBxdWVyeV9kYXRhc2V0YAotIGByZXNvbHZlX2VudGl0eWAKLSBgc2VsZWN0X3Jvc3Rlcl9jYW5kaWRhdGVzYAotIGBzZWxlY3Rfc29jaWFsX2NvbW1lbnRlcnNgCi0gYGxpc3RfZGlhcnlfcGF0dGVybnNgCi0gYHJlc29sdmVfdGFyZ2V0X2N5Y2xlYAoKQWxsIHJlc3VsdHMgYXJlIGJvdW5kZWQuIFRoZSBzZXJ2ZXIgbmV2ZXIgd3JpdGVzIHRvIGNhbm9uaWNhbCBDU1ZzLCBjcmVhdGVzIHN0b3J5IGNhbm9uLCBpbnZlbnRzIGV4YWN0IGNhbGVuZGFyIGRhdGVzIG9yIHJlcHJlc2VudHMgZ2VuZXJhdGVkIHNvY2lhbCByZWFjdGlvbnMgYXMgZ2VudWluZSBxdW90ZXMuCgojIyBEYXRhIGxpZmVjeWNsZQoKVGhlIGZpbGVzIGluIGBkYXRhL2AgYXJlIGEgZGVwbG95bWVudCBzbmFwc2hvdCBvZiB0aGUgY2Fub25pY2FsIGZpbGVzIGluIHRoZSB3b3Jrc3BhY2UgYERBVEEvYCBkaXJlY3RvcnkuIFJ1bjoKCmBgYHNoCm5wbSBydW4gc3luYy1kYXRhCm5wbSBydW4gY2hlY2sKYGBgCgpiZWZvcmUgZGVwbG95aW5nIGFuIHVwZGF0ZS4KCiMjIExvY2FsIGRldmVsb3BtZW50CgpgYGBzaApucG0gaW5zdGFsbApucG0gcnVuIGRldgpgYGAKClNldCBgTUNQX0FDQ0VTU19LRVlgIGFuZCBjb25uZWN0IGFuIE1DUCBjbGllbnQgdG8gYGh0dHA6Ly9sb2NhbGhvc3Q6MzAwMC9hcGkvbWNwP2tleT08cHJpdmF0ZS1hY2Nlc3Mta2V5PmAgdXNpbmcgU3RyZWFtYWJsZSBIVFRQLgo="
-}
+# Alex Wilson Reference MCP
+
+A read-only Model Context Protocol server for the Alex Wilson cross-version reference datasets.
+
+## Endpoint
+
+The Vercel deployment exposes Streamable HTTP at `/api/mcp?key=<private-access-key>` and a row-count health check at `/health`. `MCP_ACCESS_KEY` must be configured as a Vercel secret. The endpoint exposes no tools when the key is absent or incorrect.
+
+## Tools
+
+- `list_datasets`
+- `describe_dataset`
+- `query_dataset`
+- `resolve_entity`
+- `select_roster_candidates`
+- `select_social_commenters`
+- `list_diary_patterns`
+- `resolve_target_cycle`
+
+All results are bounded. The server never writes to canonical CSVs, creates story canon, invents exact calendar dates or represents generated social reactions as genuine quotes.
+
+## Data lifecycle
+
+The files in `data/` are a deployment snapshot of the canonical files in the workspace `DATA/` directory. Run:
+
+```sh
+npm run sync-data
+npm run check
+```
+
+before deploying an update.
+
+## Local development
+
+```sh
+npm install
+npm run dev
+```
+
+Set `MCP_ACCESS_KEY` and connect an MCP client to `http://localhost:3000/api/mcp?key=<private-access-key>` using Streamable HTTP.

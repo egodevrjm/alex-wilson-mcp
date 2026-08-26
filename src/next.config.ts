@@ -1,3 +1,10 @@
-{
-  "data": "aW1wb3J0IHR5cGUgeyBOZXh0Q29uZmlnIH0gZnJvbSAibmV4dCI7Cgpjb25zdCBuZXh0Q29uZmlnOiBOZXh0Q29uZmlnID0gewogIG91dHB1dEZpbGVUcmFjaW5nSW5jbHVkZXM6IHsKICAgICIvYXBpL21jcCI6IFsiLi9kYXRhLyouY3N2Il0sCiAgICAiL2hlYWx0aCI6IFsiLi9kYXRhLyouY3N2Il0sCiAgfSwKfTsKCmV4cG9ydCBkZWZhdWx0IG5leHRDb25maWc7Cg=="
-}
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  outputFileTracingIncludes: {
+    "/api/mcp": ["./data/*.csv"],
+    "/health": ["./data/*.csv"],
+  },
+};
+
+export default nextConfig;

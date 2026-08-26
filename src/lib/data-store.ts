@@ -1,3 +1,54 @@
-{
-  "data": "aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAibm9kZTpmcyI7CmltcG9ydCBwYXRoIGZyb20gIm5vZGU6cGF0aCI7CmltcG9ydCB7IHBhcnNlIH0gZnJvbSAiY3N2LXBhcnNlL3N5bmMiOwoKaW1wb3J0IHsgREFUQVNFVFMsIHR5cGUgRGF0YXNldElkIH0gZnJvbSAiLi9jYXRhbG9nIjsKCmV4cG9ydCB0eXBlIERhdGFSb3cgPSBSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+OwoKY29uc3QgY2FjaGUgPSBuZXcgTWFwPERhdGFzZXRJZCwgRGF0YVJvd1tdPigpOwoKZnVuY3Rpb24gZGF0YVJvb3QoKTogc3RyaW5nIHsKICByZXR1cm4gcGF0aC5qb2luKHByb2Nlc3MuY3dkKCksICJkYXRhIik7Cn0KCmV4cG9ydCBmdW5jdGlvbiBsb2FkRGF0YXNldChkYXRhc2V0SWQ6IERhdGFzZXRJZCk6IERhdGFSb3dbXSB7CiAgY29uc3QgY2FjaGVkID0gY2FjaGUuZ2V0KGRhdGFzZXRJZCk7CiAgaWYgKGNhY2hlZCkgcmV0dXJuIGNhY2hlZDsKCiAgY29uc3QgZGVmaW5pdGlvbiA9IERBVEFTRVRTW2RhdGFzZXRJZF07CiAgY29uc3QgY3N2ID0gcmVhZEZpbGVTeW5jKHBhdGguam9pbihkYXRhUm9vdCgpLCBkZWZpbml0aW9uLmZpbGUpLCAidXRmOCIpOwogIGNvbnN0IHJvd3MgPSBwYXJzZShjc3YsIHsKICAgIGNvbHVtbnM6IHRydWUsCiAgICBza2lwX2VtcHR5X2xpbmVzOiB0cnVlLAogICAgYm9tOiB0cnVlLAogICAgcmVsYXhfY29sdW1uX2NvdW50OiBmYWxzZSwKICB9KSBhcyBEYXRhUm93W107CgogIGNhY2hlLnNldChkYXRhc2V0SWQsIHJvd3MpOwogIHJldHVybiByb3dzOwp9CgpleHBvcnQgZnVuY3Rpb24gZGF0YXNldEhlYWRlcnMoZGF0YXNldElkOiBEYXRhc2V0SWQpOiBzdHJpbmdbXSB7CiAgcmV0dXJuIE9iamVjdC5rZXlzKGxvYWREYXRhc2V0KGRhdGFzZXRJZClbMF0gPz8ge30pOwp9CgpleHBvcnQgZnVuY3Rpb24gc3BsaXRMaXN0KHZhbHVlOiBzdHJpbmcgfCB1bmRlZmluZWQpOiBzdHJpbmdbXSB7CiAgaWYgKCF2YWx1ZSkgcmV0dXJuIFtdOwogIHJldHVybiB2YWx1ZQogICAgLnNwbGl0KCI7IikKICAgIC5tYXAoKGl0ZW0pID0+IGl0ZW0udHJpbSgpKQogICAgLmZpbHRlcihCb29sZWFuKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIG5vcm1hbGl6ZSh2YWx1ZTogc3RyaW5nIHwgdW5kZWZpbmVkKTogc3RyaW5nIHsKICByZXR1cm4gKHZhbHVlID8/ICIiKS50cmltKCkudG9Mb2NhbGVMb3dlckNhc2UoImVuLUdCIik7Cn0KCmV4cG9ydCBmdW5jdGlvbiByb3dUZXh0KHJvdzogRGF0YVJvdyk6IHN0cmluZyB7CiAgcmV0dXJuIG5vcm1hbGl6ZShPYmplY3QudmFsdWVzKHJvdykuam9pbigiICIpKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGNsZWFyRGF0YXNldENhY2hlKCk6IHZvaWQgewogIGNhY2hlLmNsZWFyKCk7Cn0K"
+import { readFileSync } from "node:fs";
+import path from "node:path";
+import { parse } from "csv-parse/sync";
+
+import { DATASETS, type DatasetId } from "./catalog";
+
+export type DataRow = Record<string, string>;
+
+const cache = new Map<DatasetId, DataRow[]>();
+
+function dataRoot(): string {
+  return path.join(process.cwd(), "data");
+}
+
+export function loadDataset(datasetId: DatasetId): DataRow[] {
+  const cached = cache.get(datasetId);
+  if (cached) return cached;
+
+  const definition = DATASETS[datasetId];
+  const csv = readFileSync(path.join(dataRoot(), definition.file), "utf8");
+  const rows = parse(csv, {
+    columns: true,
+    skip_empty_lines: true,
+    bom: true,
+    relax_column_count: false,
+  }) as DataRow[];
+
+  cache.set(datasetId, rows);
+  return rows;
+}
+
+export function datasetHeaders(datasetId: DatasetId): string[] {
+  return Object.keys(loadDataset(datasetId)[0] ?? {});
+}
+
+export function splitList(value: string | undefined): string[] {
+  if (!value) return [];
+  return value
+    .split(";")
+    .map((item) => item.trim())
+    .filter(Boolean);
+}
+
+export function normalize(value: string | undefined): string {
+  return (value ?? "").trim().toLocaleLowerCase("en-GB");
+}
+
+export function rowText(row: DataRow): string {
+  return normalize(Object.values(row).join(" "));
+}
+
+export function clearDatasetCache(): void {
+  cache.clear();
 }

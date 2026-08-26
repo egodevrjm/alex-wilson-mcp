@@ -1,3 +1,10 @@
-{
-  "data": "aW1wb3J0IHR5cGUgeyBNZXRhZGF0YVJvdXRlIH0gZnJvbSAibmV4dCI7CgpleHBvcnQgZGVmYXVsdCBmdW5jdGlvbiByb2JvdHMoKTogTWV0YWRhdGFSb3V0ZS5Sb2JvdHMgewogIHJldHVybiB7CiAgICBydWxlczogewogICAgICB1c2VyQWdlbnQ6ICIqIiwKICAgICAgZGlzYWxsb3c6ICIvIiwKICAgIH0sCiAgfTsKfQo="
+import type { MetadataRoute } from "next";
+
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: {
+      userAgent: "*",
+      disallow: "/",
+    },
+  };
 }

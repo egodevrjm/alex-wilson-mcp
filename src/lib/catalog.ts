@@ -1,3 +1,160 @@
-{
-  "data": "ZXhwb3J0IHR5cGUgRGF0YXNldElkID0KICB8ICJlbnRpdHlfcmVnaXN0cnkiCiAgfCAicm9zdGVyX21lbWJlcnNoaXBzIgogIHwgImxlZ2FjeV9yb3N0ZXIiCiAgfCAicGhvZW5peF9ob2xsb3dfcm9zdGVyIgogIHwgInN1bW1lcl9ob3VzZV9yb3N0ZXIiCiAgfCAicmVhbF93b3JsZF9ldmVudHMiCiAgfCAiYXdhcmRfc2hvd3MiCiAgfCAibWVkaWFfcHJvZ3JhbW1lcyIKICB8ICJkaWFyeV9jeWNsZXMiCiAgfCAic29jaWFsX2NvbW1lbnRfcGVvcGxlIgogIHwgInNvY2lhbF9jb21tZW50X2JyYW5kcyIKICB8ICJzb2NpYWxfY29tbWVudF9jdWx0dXJlX2FjY291bnRzIgogIHwgInNvY2lhbF9jb21tZW50X3RyaWdnZXJfcnVsZXMiOwoKZXhwb3J0IHR5cGUgQnVuZGxlSWQgPQogIHwgImlkZW50aXR5IgogIHwgImxlZ2FjeV9ncm91cF9jaGF0IgogIHwgInBob2VuaXhfaG9sbG93X2dyb3VwX2NoYXQiCiAgfCAic3VtbWVyX2hvdXNlX2dyb3VwX2NoYXQiCiAgfCAicmVhbF93b3JsZF9kaWFyeSIKICB8ICJzb2NpYWxfcmVhY3Rpb25zIjsKCmV4cG9ydCBpbnRlcmZhY2UgRGF0YXNldERlZmluaXRpb24gewogIGZpbGU6IHN0cmluZzsKICByb3dzOiBudW1iZXI7CiAgcHJpbWFyeUtleTogc3RyaW5nW107CiAgcHVycG9zZTogc3RyaW5nOwp9CgpleHBvcnQgY29uc3QgREFUQVNFVFM6IFJlY29yZDxEYXRhc2V0SWQsIERhdGFzZXREZWZpbml0aW9uPiA9IHsKICBlbnRpdHlfcmVnaXN0cnk6IHsKICAgIGZpbGU6ICJlbnRpdHlfcmVnaXN0cnkuY3N2IiwKICAgIHJvd3M6IDUwNywKICAgIHByaW1hcnlLZXk6IFsiZW50aXR5X2lkIl0sCiAgICBwdXJwb3NlOiAiU3RhYmxlIGlkZW50aXR5IHJlZ2lzdHJ5IGZvciBldmVyeSBwZXJzb24gYW5kIG9yZ2FuaXNhdGlvbi4iLAogIH0sCiAgcm9zdGVyX21lbWJlcnNoaXBzOiB7CiAgICBmaWxlOiAicm9zdGVyX21lbWJlcnNoaXBzLmNzdiIsCiAgICByb3dzOiAzMjUsCiAgICBwcmltYXJ5S2V5OiBbInJvc3Rlcl9pZCIsICJlbnRpdHlfaWQiXSwKICAgIHB1cnBvc2U6ICJSZWZlcmVuY2Utb25seSBtZW1iZXJzaGlwIG92ZXJsYXkgZm9yIHRoZSB0aHJlZSBsYXJnZSBjYXN0aW5nIHBvb2xzLiIsCiAgfSwKICBsZWdhY3lfcm9zdGVyOiB7CiAgICBmaWxlOiAibGVnYWN5XzEwMF9wZXJzb25fcm9zdGVyLmNzdiIsCiAgICByb3dzOiAxMDAsCiAgICBwcmltYXJ5S2V5OiBbImVudGl0eV9pZCJdLAogICAgcHVycG9zZTogIkxlZ2FjeSAxMDAtcGVyc29uIGdyb3VwLWNoYXQgc2VlZCBwb29sLiIsCiAgfSwKICBwaG9lbml4X2hvbGxvd19yb3N0ZXI6IHsKICAgIGZpbGU6ICJwaG9lbml4X2hvbGxvd18xMDBfcGVyc29uX3Jvc3Rlci5jc3YiLAogICAgcm93czogMTAwLAogICAgcHJpbWFyeUtleTogWyJlbnRpdHlfaWQiXSwKICAgIHB1cnBvc2U6ICJQaG9lbml4IEhvbGxvdyAxMDAtcGVyc29uIGN1bHR1cmFsLXJvb20gc2VlZCBwb29sLiIsCiAgfSwKICBzdW1tZXJfaG91c2Vfcm9zdGVyOiB7CiAgICBmaWxlOiAic3VtbWVyX2hvdXNlXzEyNV9wZXJzb25fcm9zdGVyLmNzdiIsCiAgICByb3dzOiAxMjUsCiAgICBwcmltYXJ5S2V5OiBbImVudGl0eV9pZCJdLAogICAgcHVycG9zZTogIlN1bW1lciBIb3VzZSAxMjUtcGVyc29uIGNlbGVicml0eSBhbmQgc29jaWFsLWNpcmN1aXQgc2VlZCBwb29sLiIsCiAgfSwKICByZWFsX3dvcmxkX2V2ZW50czogewogICAgZmlsZTogInJlYWxfd29ybGRfZXZlbnRfcGF0dGVybnMuY3N2IiwKICAgIHJvd3M6IDcyLAogICAgcHJpbWFyeUtleTogWyJldmVudF9pZCJdLAogICAgcHVycG9zZTogIlllYXItYWdub3N0aWMgcmVhbC13b3JsZCBldmVudCBwYXR0ZXJucyBhbmQgZGF0ZS1yZXNvbHV0aW9uIG1ldGhvZHMuIiwKICB9LAogIGF3YXJkX3Nob3dzOiB7CiAgICBmaWxlOiAiYXdhcmRfc2hvd19wYXR0ZXJucy5jc3YiLAogICAgcm93czogMzUsCiAgICBwcmltYXJ5S2V5OiBbImF3YXJkX3Nob3dfaWQiXSwKICAgIHB1cnBvc2U6ICJBd2FyZC1zZXJpZXMgdGltaW5nLCBlbGlnaWJpbGl0eSBhbmQgdGFyZ2V0LWN5Y2xlIHBhdHRlcm5zLiIsCiAgfSwKICBtZWRpYV9wcm9ncmFtbWVzOiB7CiAgICBmaWxlOiAibWVkaWFfcHJvZ3JhbW1lX3BhdHRlcm5zLmNzdiIsCiAgICByb3dzOiA1MiwKICAgIHByaW1hcnlLZXk6IFsicHJvZ3JhbW1lX2lkIl0sCiAgICBwdXJwb3NlOiAiVGVsZXZpc2lvbiwgcmFkaW8sIHBvZGNhc3QgYW5kIGRpZ2l0YWwgYXBwZWFyYW5jZSBmb3JtYXRzLiIsCiAgfSwKICBkaWFyeV9jeWNsZXM6IHsKICAgIGZpbGU6ICJkaWFyeV9jeWNsZV9wYXR0ZXJucy5jc3YiLAogICAgcm93czogMjIsCiAgICBwcmltYXJ5S2V5OiBbImN5Y2xlX2lkIl0sCiAgICBwdXJwb3NlOiAiUmVsZWFzZSwgY2hhcnQsIGF3YXJkcywgYnJvYWRjYXN0LCBlZGl0b3JpYWwgYW5kIHRvdXJpbmcgcGxhbm5pbmcgY3ljbGVzLiIsCiAgfSwKICBzb2NpYWxfY29tbWVudF9wZW9wbGU6IHsKICAgIGZpbGU6ICJzb2NpYWxfY29tbWVudF9wZW9wbGUuY3N2IiwKICAgIHJvd3M6IDIyNCwKICAgIHByaW1hcnlLZXk6IFsiZW50aXR5X2lkIl0sCiAgICBwdXJwb3NlOiAiQ2VsZWJyaXRpZXMsIGN1bHR1cmFsIGZpZ3VyZXMsIGluZmx1ZW5jZXJzIGFuZCBmaWN0aW9uYWwgY29tbWVudGVycy4iLAogIH0sCiAgc29jaWFsX2NvbW1lbnRfYnJhbmRzOiB7CiAgICBmaWxlOiAic29jaWFsX2NvbW1lbnRfYnJhbmRzLmNzdiIsCiAgICByb3dzOiA2MSwKICAgIHByaW1hcnlLZXk6IFsiZW50aXR5X2lkIl0sCiAgICBwdXJwb3NlOiAiQnJhbmRzIHRoYXQgbWF5IHJlYWN0IHdoZW4gdGhlaXIgcHVibGljIHJlbWl0IG1hdGNoZXMgYSBwb3N0LiIsCiAgfSwKICBzb2NpYWxfY29tbWVudF9jdWx0dXJlX2FjY291bnRzOiB7CiAgICBmaWxlOiAic29jaWFsX2NvbW1lbnRfY3VsdHVyZV9hY2NvdW50cy5jc3YiLAogICAgcm93czogNjUsCiAgICBwcmltYXJ5S2V5OiBbImVudGl0eV9pZCJdLAogICAgcHVycG9zZTogIlB1Ymxpc2hlcnMsIHBsYXRmb3JtcywgbGFiZWxzLCBmZXN0aXZhbHMsIGluc3RpdHV0aW9ucyBhbmQgc3BvcnRpbmcgYm9kaWVzLiIsCiAgfSwKICBzb2NpYWxfY29tbWVudF90cmlnZ2VyX3J1bGVzOiB7CiAgICBmaWxlOiAic29jaWFsX2NvbW1lbnRfdHJpZ2dlcl9ydWxlcy5jc3YiLAogICAgcm93czogMjYsCiAgICBwcmltYXJ5S2V5OiBbInRyaWdnZXJfaWQiXSwKICAgIHB1cnBvc2U6ICJQb3N0IGNsYXNzaWZpY2F0aW9uLCBhY2NvdW50IGVsaWdpYmlsaXR5LCBkZW5zaXR5IGFuZCBzYWZldHkgcnVsZXMuIiwKICB9LAp9OwoKZXhwb3J0IGNvbnN0IEJVTkRMRVM6IFJlY29yZDxCdW5kbGVJZCwgRGF0YXNldElkW10+ID0gewogIGlkZW50aXR5OiBbImVudGl0eV9yZWdpc3RyeSJdLAogIGxlZ2FjeV9ncm91cF9jaGF0OiBbImVudGl0eV9yZWdpc3RyeSIsICJyb3N0ZXJfbWVtYmVyc2hpcHMiLCAibGVnYWN5X3Jvc3RlciJdLAogIHBob2VuaXhfaG9sbG93X2dyb3VwX2NoYXQ6IFsKICAgICJlbnRpdHlfcmVnaXN0cnkiLAogICAgInJvc3Rlcl9tZW1iZXJzaGlwcyIsCiAgICAicGhvZW5peF9ob2xsb3dfcm9zdGVyIiwKICBdLAogIHN1bW1lcl9ob3VzZV9ncm91cF9jaGF0OiBbCiAgICAiZW50aXR5X3JlZ2lzdHJ5IiwKICAgICJyb3N0ZXJfbWVtYmVyc2hpcHMiLAogICAgInN1bW1lcl9ob3VzZV9yb3N0ZXIiLAogIF0sCiAgcmVhbF93b3JsZF9kaWFyeTogWwogICAgInJlYWxfd29ybGRfZXZlbnRzIiwKICAgICJhd2FyZF9zaG93cyIsCiAgICAibWVkaWFfcHJvZ3JhbW1lcyIsCiAgICAiZGlhcnlfY3ljbGVzIiwKICBdLAogIHNvY2lhbF9yZWFjdGlvbnM6IFsKICAgICJzb2NpYWxfY29tbWVudF90cmlnZ2VyX3J1bGVzIiwKICAgICJzb2NpYWxfY29tbWVudF9wZW9wbGUiLAogICAgInNvY2lhbF9jb21tZW50X2JyYW5kcyIsCiAgICAic29jaWFsX2NvbW1lbnRfY3VsdHVyZV9hY2NvdW50cyIsCiAgICAiZW50aXR5X3JlZ2lzdHJ5IiwKICBdLAp9OwoKZXhwb3J0IGNvbnN0IERBVEFTRVRfSURTID0gT2JqZWN0LmtleXMoREFUQVNFVFMpIGFzIERhdGFzZXRJZFtdOwpleHBvcnQgY29uc3QgQlVORExFX0lEUyA9IE9iamVjdC5rZXlzKEJVTkRMRVMpIGFzIEJ1bmRsZUlkW107CgpleHBvcnQgY29uc3QgUk9TVEVSX0RBVEFTRVRTID0gewogIGxlZ2FjeV8xMDA6ICJsZWdhY3lfcm9zdGVyIiwKICBwaG9lbml4X2hvbGxvd18xMDA6ICJwaG9lbml4X2hvbGxvd19yb3N0ZXIiLAogIHN1bW1lcl9ob3VzZV8xMjU6ICJzdW1tZXJfaG91c2Vfcm9zdGVyIiwKfSBhcyBjb25zdCBzYXRpc2ZpZXMgUmVjb3JkPHN0cmluZywgRGF0YXNldElkPjsKCmV4cG9ydCBjb25zdCBESUFSWV9EQVRBU0VUUyA9IHsKICBldmVudHM6ICJyZWFsX3dvcmxkX2V2ZW50cyIsCiAgYXdhcmRzOiAiYXdhcmRfc2hvd3MiLAogIG1lZGlhOiAibWVkaWFfcHJvZ3JhbW1lcyIsCiAgY3ljbGVzOiAiZGlhcnlfY3ljbGVzIiwKfSBhcyBjb25zdCBzYXRpc2ZpZXMgUmVjb3JkPHN0cmluZywgRGF0YXNldElkPjsKCmV4cG9ydCBjb25zdCBTT0NJQUxfREFUQVNFVFMgPSB7CiAgcGVyc29uOiAic29jaWFsX2NvbW1lbnRfcGVvcGxlIiwKICBicmFuZDogInNvY2lhbF9jb21tZW50X2JyYW5kcyIsCiAgY3VsdHVyZV9hY2NvdW50OiAic29jaWFsX2NvbW1lbnRfY3VsdHVyZV9hY2NvdW50cyIsCn0gYXMgY29uc3Qgc2F0aXNmaWVzIFJlY29yZDxzdHJpbmcsIERhdGFzZXRJZD47Cg=="
+export type DatasetId =
+  | "entity_registry"
+  | "roster_memberships"
+  | "legacy_roster"
+  | "phoenix_hollow_roster"
+  | "summer_house_roster"
+  | "real_world_events"
+  | "award_shows"
+  | "media_programmes"
+  | "diary_cycles"
+  | "social_comment_people"
+  | "social_comment_brands"
+  | "social_comment_culture_accounts"
+  | "social_comment_trigger_rules";
+
+export type BundleId =
+  | "identity"
+  | "legacy_group_chat"
+  | "phoenix_hollow_group_chat"
+  | "summer_house_group_chat"
+  | "real_world_diary"
+  | "social_reactions";
+
+export interface DatasetDefinition {
+  file: string;
+  rows: number;
+  primaryKey: string[];
+  purpose: string;
 }
+
+export const DATASETS: Record<DatasetId, DatasetDefinition> = {
+  entity_registry: {
+    file: "entity_registry.csv",
+    rows: 507,
+    primaryKey: ["entity_id"],
+    purpose: "Stable identity registry for every person and organisation.",
+  },
+  roster_memberships: {
+    file: "roster_memberships.csv",
+    rows: 325,
+    primaryKey: ["roster_id", "entity_id"],
+    purpose: "Reference-only membership overlay for the three large casting pools.",
+  },
+  legacy_roster: {
+    file: "legacy_100_person_roster.csv",
+    rows: 100,
+    primaryKey: ["entity_id"],
+    purpose: "Legacy 100-person group-chat seed pool.",
+  },
+  phoenix_hollow_roster: {
+    file: "phoenix_hollow_100_person_roster.csv",
+    rows: 100,
+    primaryKey: ["entity_id"],
+    purpose: "Phoenix Hollow 100-person cultural-room seed pool.",
+  },
+  summer_house_roster: {
+    file: "summer_house_125_person_roster.csv",
+    rows: 125,
+    primaryKey: ["entity_id"],
+    purpose: "Summer House 125-person celebrity and social-circuit seed pool.",
+  },
+  real_world_events: {
+    file: "real_world_event_patterns.csv",
+    rows: 72,
+    primaryKey: ["event_id"],
+    purpose: "Year-agnostic real-world event patterns and date-resolution methods.",
+  },
+  award_shows: {
+    file: "award_show_patterns.csv",
+    rows: 35,
+    primaryKey: ["award_show_id"],
+    purpose: "Award-series timing, eligibility and target-cycle patterns.",
+  },
+  media_programmes: {
+    file: "media_programme_patterns.csv",
+    rows: 52,
+    primaryKey: ["programme_id"],
+    purpose: "Television, radio, podcast and digital appearance formats.",
+  },
+  diary_cycles: {
+    file: "diary_cycle_patterns.csv",
+    rows: 22,
+    primaryKey: ["cycle_id"],
+    purpose: "Release, chart, awards, broadcast, editorial and touring planning cycles.",
+  },
+  social_comment_people: {
+    file: "social_comment_people.csv",
+    rows: 224,
+    primaryKey: ["entity_id"],
+    purpose: "Celebrities, cultural figures, influencers and fictional commenters.",
+  },
+  social_comment_brands: {
+    file: "social_comment_brands.csv",
+    rows: 61,
+    primaryKey: ["entity_id"],
+    purpose: "Brands that may react when their public remit matches a post.",
+  },
+  social_comment_culture_accounts: {
+    file: "social_comment_culture_accounts.csv",
+    rows: 65,
+    primaryKey: ["entity_id"],
+    purpose: "Publishers, platforms, labels, festivals, institutions and sporting bodies.",
+  },
+  social_comment_trigger_rules: {
+    file: "social_comment_trigger_rules.csv",
+    rows: 26,
+    primaryKey: ["trigger_id"],
+    purpose: "Post classification, account eligibility, density and safety rules.",
+  },
+};
+
+export const BUNDLES: Record<BundleId, DatasetId[]> = {
+  identity: ["entity_registry"],
+  legacy_group_chat: ["entity_registry", "roster_memberships", "legacy_roster"],
+  phoenix_hollow_group_chat: [
+    "entity_registry",
+    "roster_memberships",
+    "phoenix_hollow_roster",
+  ],
+  summer_house_group_chat: [
+    "entity_registry",
+    "roster_memberships",
+    "summer_house_roster",
+  ],
+  real_world_diary: [
+    "real_world_events",
+    "award_shows",
+    "media_programmes",
+    "diary_cycles",
+  ],
+  social_reactions: [
+    "social_comment_trigger_rules",
+    "social_comment_people",
+    "social_comment_brands",
+    "social_comment_culture_accounts",
+    "entity_registry",
+  ],
+};
+
+export const DATASET_IDS = Object.keys(DATASETS) as DatasetId[];
+export const BUNDLE_IDS = Object.keys(BUNDLES) as BundleId[];
+
+export const ROSTER_DATASETS = {
+  legacy_100: "legacy_roster",
+  phoenix_hollow_100: "phoenix_hollow_roster",
+  summer_house_125: "summer_house_roster",
+} as const satisfies Record<string, DatasetId>;
+
+export const DIARY_DATASETS = {
+  events: "real_world_events",
+  awards: "award_shows",
+  media: "media_programmes",
+  cycles: "diary_cycles",
+} as const satisfies Record<string, DatasetId>;
+
+export const SOCIAL_DATASETS = {
+  person: "social_comment_people",
+  brand: "social_comment_brands",
+  culture_account: "social_comment_culture_accounts",
+} as const satisfies Record<string, DatasetId>;

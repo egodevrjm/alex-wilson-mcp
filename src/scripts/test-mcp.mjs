@@ -1,3 +1,52 @@
-{
-  "data": "aW1wb3J0IHsgQ2xpZW50IH0gZnJvbSAiQG1vZGVsY29udGV4dHByb3RvY29sL3Nkay9jbGllbnQvaW5kZXguanMiOwppbXBvcnQgeyBTdHJlYW1hYmxlSFRUUENsaWVudFRyYW5zcG9ydCB9IGZyb20gIkBtb2RlbGNvbnRleHRwcm90b2NvbC9zZGsvY2xpZW50L3N0cmVhbWFibGVIdHRwLmpzIjsKCmNvbnN0IGVuZHBvaW50ID0gcHJvY2Vzcy5hcmd2WzJdID8/ICJodHRwOi8vbG9jYWxob3N0OjMxMDAvYXBpL21jcCI7CmNvbnN0IGNsaWVudCA9IG5ldyBDbGllbnQoeyBuYW1lOiAiYWxleC13aWxzb24tbWNwLXNtb2tlLXRlc3QiLCB2ZXJzaW9uOiAiMS4wLjAiIH0pOwpjb25zdCB0cmFuc3BvcnQgPSBuZXcgU3RyZWFtYWJsZUhUVFBDbGllbnRUcmFuc3BvcnQobmV3IFVSTChlbmRwb2ludCkpOwoKYXdhaXQgY2xpZW50LmNvbm5lY3QodHJhbnNwb3J0KTsKCmNvbnN0IHRvb2xzID0gYXdhaXQgY2xpZW50Lmxpc3RUb29scygpOwpjb25zdCByb3N0ZXIgPSBhd2FpdCBjbGllbnQuY2FsbFRvb2woewogIG5hbWU6ICJzZWxlY3Rfcm9zdGVyX2NhbmRpZGF0ZXMiLAogIGFyZ3VtZW50czogewogICAgcm9zdGVyX2lkOiAic3VtbWVyX2hvdXNlXzEyNSIsCiAgICB0ZXJtczogWyJHbGFzdG9uYnVyeSJdLAogICAgbGltaXQ6IDQsCiAgfSwKfSk7CmNvbnN0IHNvY2lhbCA9IGF3YWl0IGNsaWVudC5jYWxsVG9vbCh7CiAgbmFtZTogInNlbGVjdF9zb2NpYWxfY29tbWVudGVycyIsCiAgYXJndW1lbnRzOiB7CiAgICBwb3N0X3RhZ3M6IFsiZmFzaGlvbl9sb29rIl0sCiAgICBhY2NvdW50X2NsYXNzZXM6IFsicGVyc29uIiwgImJyYW5kIiwgImN1bHR1cmVfYWNjb3VudCJdLAogICAgbGltaXQ6IDYsCiAgfSwKfSk7Cgpjb25zdCByb3N0ZXJQYXlsb2FkID0gSlNPTi5wYXJzZShyb3N0ZXIuY29udGVudFswXS50ZXh0KTsKY29uc3Qgc29jaWFsUGF5bG9hZCA9IEpTT04ucGFyc2Uoc29jaWFsLmNvbnRlbnRbMF0udGV4dCk7CgppZiAodG9vbHMudG9vbHMubGVuZ3RoICE9PSA4KSB0aHJvdyBuZXcgRXJyb3IoYEV4cGVjdGVkIDggdG9vbHM7IHJlY2VpdmVkICR7dG9vbHMudG9vbHMubGVuZ3RofWApOwppZiAocm9zdGVyUGF5bG9hZC5yZXR1cm5lZCAhPT0gNCkgdGhyb3cgbmV3IEVycm9yKCJSb3N0ZXIgdG9vbCByZXR1cm5lZCB0aGUgd3JvbmcgbnVtYmVyIG9mIHJvd3MiKTsKaWYgKHNvY2lhbFBheWxvYWQucmV0dXJuZWQgPT09IDApIHRocm93IG5ldyBFcnJvcigiU29jaWFsIHNlbGVjdG9yIHJldHVybmVkIG5vIGNhbmRpZGF0ZXMiKTsKaWYgKCFzb2NpYWxQYXlsb2FkLmNhbmRpZGF0ZXMuc29tZSgoY2FuZGlkYXRlKSA9PiBjYW5kaWRhdGUuYWNjb3VudF9jbGFzcyA9PT0gImJyYW5kIikpIHsKICB0aHJvdyBuZXcgRXJyb3IoIlNvY2lhbCBzZWxlY3RvciBmYWlsZWQgdG8gcHJlc2VydmUgYWNjb3VudC1jbGFzcyBkaXZlcnNpdHkiKTsKfQoKY29uc29sZS5sb2coCiAgSlNPTi5zdHJpbmdpZnkoCiAgICB7CiAgICAgIGVuZHBvaW50LAogICAgICB0b29sczogdG9vbHMudG9vbHMubWFwKCh0b29sKSA9PiB0b29sLm5hbWUpLAogICAgICByb3N0ZXJfY2FuZGlkYXRlczogcm9zdGVyUGF5bG9hZC5yZXR1cm5lZCwKICAgICAgc29jaWFsX2NhbmRpZGF0ZXM6IHNvY2lhbFBheWxvYWQucmV0dXJuZWQsCiAgICAgIHN0YXR1czogInBhc3MiLAogICAgfSwKICAgIG51bGwsCiAgICAyLAogICksCik7Cgphd2FpdCBjbGllbnQuY2xvc2UoKTsK"
+import { Client } from "@modelcontextprotocol/sdk/client/index.js";
+import { StreamableHTTPClientTransport } from "@modelcontextprotocol/sdk/client/streamableHttp.js";
+
+const endpoint = process.argv[2] ?? "http://localhost:3100/api/mcp";
+const client = new Client({ name: "alex-wilson-mcp-smoke-test", version: "1.0.0" });
+const transport = new StreamableHTTPClientTransport(new URL(endpoint));
+
+await client.connect(transport);
+
+const tools = await client.listTools();
+const roster = await client.callTool({
+  name: "select_roster_candidates",
+  arguments: {
+    roster_id: "summer_house_125",
+    terms: ["Glastonbury"],
+    limit: 4,
+  },
+});
+const social = await client.callTool({
+  name: "select_social_commenters",
+  arguments: {
+    post_tags: ["fashion_look"],
+    account_classes: ["person", "brand", "culture_account"],
+    limit: 6,
+  },
+});
+
+const rosterPayload = JSON.parse(roster.content[0].text);
+const socialPayload = JSON.parse(social.content[0].text);
+
+if (tools.tools.length !== 8) throw new Error(`Expected 8 tools; received ${tools.tools.length}`);
+if (rosterPayload.returned !== 4) throw new Error("Roster tool returned the wrong number of rows");
+if (socialPayload.returned === 0) throw new Error("Social selector returned no candidates");
+if (!socialPayload.candidates.some((candidate) => candidate.account_class === "brand")) {
+  throw new Error("Social selector failed to preserve account-class diversity");
 }
+
+console.log(
+  JSON.stringify(
+    {
+      endpoint,
+      tools: tools.tools.map((tool) => tool.name),
+      roster_candidates: rosterPayload.returned,
+      social_candidates: socialPayload.returned,
+      status: "pass",
+    },
+    null,
+    2,
+  ),
+);
+
+await client.close();

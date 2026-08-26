@@ -1,3 +1,60 @@
-{
-  "data": "aW1wb3J0IHsgY3JlYXRlSGFzaCB9IGZyb20gIm5vZGU6Y3J5cHRvIjsKaW1wb3J0IHsgY29weUZpbGUsIG1rZGlyLCByZWFkRmlsZSB9IGZyb20gIm5vZGU6ZnMvcHJvbWlzZXMiOwppbXBvcnQgcGF0aCBmcm9tICJub2RlOnBhdGgiOwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAibm9kZTp1cmwiOwoKY29uc3QgcHJvamVjdFJvb3QgPSBwYXRoLnJlc29sdmUocGF0aC5kaXJuYW1lKGZpbGVVUkxUb1BhdGgoaW1wb3J0Lm1ldGEudXJsKSksICIuLiIpOwpjb25zdCB3b3Jrc3BhY2VSb290ID0gcGF0aC5yZXNvbHZlKHByb2plY3RSb290LCAiLi4vLi4iKTsKY29uc3QgdGFyZ2V0Um9vdCA9IHBhdGguam9pbihwcm9qZWN0Um9vdCwgImRhdGEiKTsKY29uc3QgY2hlY2tPbmx5ID0gcHJvY2Vzcy5hcmd2LmluY2x1ZGVzKCItLWNoZWNrIik7Cgpjb25zdCBmaWxlcyA9IHsKICAiREFUQS9TSEFSRUQvZW50aXR5X3JlZ2lzdHJ5LmNzdiI6ICJlbnRpdHlfcmVnaXN0cnkuY3N2IiwKICAiREFUQS9PVkVSTEFZUy9yb3N0ZXJfbWVtYmVyc2hpcHMuY3N2IjogInJvc3Rlcl9tZW1iZXJzaGlwcy5jc3YiLAogICJEQVRBL1ZJRVdTL2xlZ2FjeV8xMDBfcGVyc29uX3Jvc3Rlci5jc3YiOiAibGVnYWN5XzEwMF9wZXJzb25fcm9zdGVyLmNzdiIsCiAgIkRBVEEvVklFV1MvcGhvZW5peF9ob2xsb3dfMTAwX3BlcnNvbl9yb3N0ZXIuY3N2IjogInBob2VuaXhfaG9sbG93XzEwMF9wZXJzb25fcm9zdGVyLmNzdiIsCiAgIkRBVEEvVklFV1Mvc3VtbWVyX2hvdXNlXzEyNV9wZXJzb25fcm9zdGVyLmNzdiI6ICJzdW1tZXJfaG91c2VfMTI1X3BlcnNvbl9yb3N0ZXIuY3N2IiwKICAiREFUQS9TSEFSRUQvcmVhbF93b3JsZF9ldmVudF9wYXR0ZXJucy5jc3YiOiAicmVhbF93b3JsZF9ldmVudF9wYXR0ZXJucy5jc3YiLAogICJEQVRBL1NIQVJFRC9hd2FyZF9zaG93X3BhdHRlcm5zLmNzdiI6ICJhd2FyZF9zaG93X3BhdHRlcm5zLmNzdiIsCiAgIkRBVEEvU0hBUkVEL21lZGlhX3Byb2dyYW1tZV9wYXR0ZXJucy5jc3YiOiAibWVkaWFfcHJvZ3JhbW1lX3BhdHRlcm5zLmNzdiIsCiAgIkRBVEEvU0hBUkVEL2RpYXJ5X2N5Y2xlX3BhdHRlcm5zLmNzdiI6ICJkaWFyeV9jeWNsZV9wYXR0ZXJucy5jc3YiLAogICJEQVRBL1NIQVJFRC9zb2NpYWxfY29tbWVudF9wZW9wbGUuY3N2IjogInNvY2lhbF9jb21tZW50X3Blb3BsZS5jc3YiLAogICJEQVRBL1NIQVJFRC9zb2NpYWxfY29tbWVudF9icmFuZHMuY3N2IjogInNvY2lhbF9jb21tZW50X2JyYW5kcy5jc3YiLAogICJEQVRBL1NIQVJFRC9zb2NpYWxfY29tbWVudF9jdWx0dXJlX2FjY291bnRzLmNzdiI6ICJzb2NpYWxfY29tbWVudF9jdWx0dXJlX2FjY291bnRzLmNzdiIsCiAgIkRBVEEvU0hBUkVEL3NvY2lhbF9jb21tZW50X3RyaWdnZXJfcnVsZXMuY3N2IjogInNvY2lhbF9jb21tZW50X3RyaWdnZXJfcnVsZXMuY3N2IiwKfTsKCmZ1bmN0aW9uIGRpZ2VzdChidWZmZXIpIHsKICByZXR1cm4gY3JlYXRlSGFzaCgic2hhMjU2IikudXBkYXRlKGJ1ZmZlcikuZGlnZXN0KCJoZXgiKTsKfQoKYXdhaXQgbWtkaXIodGFyZ2V0Um9vdCwgeyByZWN1cnNpdmU6IHRydWUgfSk7Cgpjb25zdCByZXN1bHRzID0gW107CmZvciAoY29uc3QgW3NvdXJjZVJlbGF0aXZlLCB0YXJnZXROYW1lXSBvZiBPYmplY3QuZW50cmllcyhmaWxlcykpIHsKICBjb25zdCBzb3VyY2UgPSBwYXRoLmpvaW4od29ya3NwYWNlUm9vdCwgc291cmNlUmVsYXRpdmUpOwogIGNvbnN0IHRhcmdldCA9IHBhdGguam9pbih0YXJnZXRSb290LCB0YXJnZXROYW1lKTsKCiAgaWYgKCFjaGVja09ubHkpIGF3YWl0IGNvcHlGaWxlKHNvdXJjZSwgdGFyZ2V0KTsKCiAgY29uc3QgW3NvdXJjZURhdGEsIHRhcmdldERhdGFdID0gYXdhaXQgUHJvbWlzZS5hbGwoW3JlYWRGaWxlKHNvdXJjZSksIHJlYWRGaWxlKHRhcmdldCldKTsKICBjb25zdCB2YWxpZCA9IGRpZ2VzdChzb3VyY2VEYXRhKSA9PT0gZGlnZXN0KHRhcmdldERhdGEpOwogIHJlc3VsdHMucHVzaCh7IGZpbGU6IHRhcmdldE5hbWUsIHZhbGlkIH0pOwp9Cgpjb25zdCBmYWlsdXJlcyA9IHJlc3VsdHMuZmlsdGVyKChyZXN1bHQpID0+ICFyZXN1bHQudmFsaWQpOwppZiAoZmFpbHVyZXMubGVuZ3RoKSB7CiAgY29uc29sZS5lcnJvcihKU09OLnN0cmluZ2lmeSh7IHN0YXR1czogIm1pc21hdGNoIiwgZmFpbHVyZXMgfSwgbnVsbCwgMikpOwogIHByb2Nlc3MuZXhpdCgxKTsKfQoKY29uc29sZS5sb2coCiAgSlNPTi5zdHJpbmdpZnkoCiAgICB7CiAgICAgIHN0YXR1czogY2hlY2tPbmx5ID8gInNuYXBzaG90X2N1cnJlbnQiIDogInNuYXBzaG90X3VwZGF0ZWQiLAogICAgICBmaWxlczogcmVzdWx0cy5sZW5ndGgsCiAgICB9LAogICAgbnVsbCwKICAgIDIsCiAgKSwKKTsK"
+import { createHash } from "node:crypto";
+import { copyFile, mkdir, readFile } from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const workspaceRoot = path.resolve(projectRoot, "../..");
+const targetRoot = path.join(projectRoot, "data");
+const checkOnly = process.argv.includes("--check");
+
+const files = {
+  "DATA/SHARED/entity_registry.csv": "entity_registry.csv",
+  "DATA/OVERLAYS/roster_memberships.csv": "roster_memberships.csv",
+  "DATA/VIEWS/legacy_100_person_roster.csv": "legacy_100_person_roster.csv",
+  "DATA/VIEWS/phoenix_hollow_100_person_roster.csv": "phoenix_hollow_100_person_roster.csv",
+  "DATA/VIEWS/summer_house_125_person_roster.csv": "summer_house_125_person_roster.csv",
+  "DATA/SHARED/real_world_event_patterns.csv": "real_world_event_patterns.csv",
+  "DATA/SHARED/award_show_patterns.csv": "award_show_patterns.csv",
+  "DATA/SHARED/media_programme_patterns.csv": "media_programme_patterns.csv",
+  "DATA/SHARED/diary_cycle_patterns.csv": "diary_cycle_patterns.csv",
+  "DATA/SHARED/social_comment_people.csv": "social_comment_people.csv",
+  "DATA/SHARED/social_comment_brands.csv": "social_comment_brands.csv",
+  "DATA/SHARED/social_comment_culture_accounts.csv": "social_comment_culture_accounts.csv",
+  "DATA/SHARED/social_comment_trigger_rules.csv": "social_comment_trigger_rules.csv",
+};
+
+function digest(buffer) {
+  return createHash("sha256").update(buffer).digest("hex");
 }
+
+await mkdir(targetRoot, { recursive: true });
+
+const results = [];
+for (const [sourceRelative, targetName] of Object.entries(files)) {
+  const source = path.join(workspaceRoot, sourceRelative);
+  const target = path.join(targetRoot, targetName);
+
+  if (!checkOnly) await copyFile(source, target);
+
+  const [sourceData, targetData] = await Promise.all([readFile(source), readFile(target)]);
+  const valid = digest(sourceData) === digest(targetData);
+  results.push({ file: targetName, valid });
+}
+
+const failures = results.filter((result) => !result.valid);
+if (failures.length) {
+  console.error(JSON.stringify({ status: "mismatch", failures }, null, 2));
+  process.exit(1);
+}
+
+console.log(
+  JSON.stringify(
+    {
+      status: checkOnly ? "snapshot_current" : "snapshot_updated",
+      files: results.length,
+    },
+    null,
+    2,
+  ),
+);

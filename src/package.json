@@ -1,3 +1,38 @@
 {
-  "data": "ewogICJuYW1lIjogImFsZXgtd2lsc29uLXJlZmVyZW5jZS1tY3AiLAogICJ2ZXJzaW9uIjogIjEuMC4wIiwKICAicHJpdmF0ZSI6IHRydWUsCiAgInR5cGUiOiAibW9kdWxlIiwKICAic2NyaXB0cyI6IHsKICAgICJkZXYiOiAibmV4dCBkZXYiLAogICAgImJ1aWxkIjogIm5leHQgYnVpbGQiLAogICAgInN0YXJ0IjogIm5leHQgc3RhcnQiLAogICAgInRlc3QiOiAibm9kZSAtLWltcG9ydCB0c3ggLS10ZXN0IHRlc3RzLyoudGVzdC50cyIsCiAgICAic3luYy1kYXRhIjogIm5vZGUgc2NyaXB0cy9zeW5jLWRhdGEubWpzIiwKICAgICJjaGVjay1kYXRhIjogIm5vZGUgc2NyaXB0cy9zeW5jLWRhdGEubWpzIC0tY2hlY2siLAogICAgImNoZWNrIjogIm5wbSBydW4gY2hlY2stZGF0YSAmJiBucG0gdGVzdCAmJiBucG0gcnVuIGJ1aWxkIgogIH0sCiAgImVuZ2luZXMiOiB7CiAgICAibm9kZSI6ICIyNC54IgogIH0sCiAgIm92ZXJyaWRlcyI6IHsKICAgICJwb3N0Y3NzIjogIjguNS4xMCIKICB9LAogICJkZXBlbmRlbmNpZXMiOiB7CiAgICAiQG1vZGVsY29udGV4dHByb3RvY29sL3NkayI6ICJeMS4yNi4wIiwKICAgICJjc3YtcGFyc2UiOiAiXjcuMC4xIiwKICAgICJtY3AtaGFuZGxlciI6ICJeMS4xLjAiLAogICAgIm5leHQiOiAiXjE2LjIuMTAiLAogICAgInJlYWN0IjogIl4xOS4yLjciLAogICAgInJlYWN0LWRvbSI6ICJeMTkuMi43IiwKICAgICJ6b2QiOiAiXjQuNC4zIgogIH0sCiAgImRldkRlcGVuZGVuY2llcyI6IHsKICAgICJAdHlwZXMvbm9kZSI6ICJeMjYuMS4xIiwKICAgICJAdHlwZXMvcmVhY3QiOiAiXjE5LjIuMTciLAogICAgIkB0eXBlcy9yZWFjdC1kb20iOiAiXjE5LjIuMyIsCiAgICAidHN4IjogIl40LjIzLjAiLAogICAgInR5cGVzY3JpcHQiOiAiNS45LjMiLAogICAgInZlcmNlbCI6ICJeNTUuMC4wIgogIH0KfQo="
+  "name": "alex-wilson-reference-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "sync-data": "node scripts/sync-data.mjs",
+    "check-data": "node scripts/sync-data.mjs --check",
+    "check": "npm run check-data && npm test && npm run build"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "overrides": {
+    "postcss": "8.5.10"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "csv-parse": "^7.0.1",
+    "mcp-handler": "^1.1.0",
+    "next": "^16.2.10",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "tsx": "^4.23.0",
+    "typescript": "5.9.3",
+    "vercel": "^55.0.0"
+  }
 }

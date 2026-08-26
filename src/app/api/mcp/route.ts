@@ -1,3 +1,38 @@
-{
-  "data": "aW1wb3J0IHsgdGltaW5nU2FmZUVxdWFsIH0gZnJvbSAibm9kZTpjcnlwdG8iOwoKaW1wb3J0IHsgbWNwSGFuZGxlciB9IGZyb20gIkAvbGliL21jcC1zZXJ2ZXIiOwoKZXhwb3J0IGNvbnN0IHJ1bnRpbWUgPSAibm9kZWpzIjsKZXhwb3J0IGNvbnN0IGR5bmFtaWMgPSAiZm9yY2UtZHluYW1pYyI7CgpmdW5jdGlvbiBrZXlzTWF0Y2goYWN0dWFsOiBzdHJpbmcsIGV4cGVjdGVkOiBzdHJpbmcpOiBib29sZWFuIHsKICBjb25zdCBhY3R1YWxCdWZmZXIgPSBCdWZmZXIuZnJvbShhY3R1YWwpOwogIGNvbnN0IGV4cGVjdGVkQnVmZmVyID0gQnVmZmVyLmZyb20oZXhwZWN0ZWQpOwogIHJldHVybiAoCiAgICBhY3R1YWxCdWZmZXIubGVuZ3RoID09PSBleHBlY3RlZEJ1ZmZlci5sZW5ndGggJiYKICAgIHRpbWluZ1NhZmVFcXVhbChhY3R1YWxCdWZmZXIsIGV4cGVjdGVkQnVmZmVyKQogICk7Cn0KCmFzeW5jIGZ1bmN0aW9uIHByb3RlY3RlZEhhbmRsZXIocmVxdWVzdDogUmVxdWVzdCkgewogIGNvbnN0IGV4cGVjdGVkID0gcHJvY2Vzcy5lbnYuTUNQX0FDQ0VTU19LRVk7CiAgY29uc3QgYWN0dWFsID0gbmV3IFVSTChyZXF1ZXN0LnVybCkuc2VhcmNoUGFyYW1zLmdldCgia2V5IikgPz8gIiI7CgogIGlmICghZXhwZWN0ZWQgfHwgIWtleXNNYXRjaChhY3R1YWwsIGV4cGVjdGVkKSkgewogICAgcmV0dXJuIG5ldyBSZXNwb25zZSgiTm90IGZvdW5kIiwgewogICAgICBzdGF0dXM6IDQwNCwKICAgICAgaGVhZGVyczogewogICAgICAgICJDYWNoZS1Db250cm9sIjogIm5vLXN0b3JlIiwKICAgICAgICAiWC1Sb2JvdHMtVGFnIjogIm5vaW5kZXgsIG5vZm9sbG93IiwKICAgICAgfSwKICAgIH0pOwogIH0KCiAgcmV0dXJuIG1jcEhhbmRsZXIocmVxdWVzdCk7Cn0KCmV4cG9ydCB7CiAgcHJvdGVjdGVkSGFuZGxlciBhcyBERUxFVEUsCiAgcHJvdGVjdGVkSGFuZGxlciBhcyBHRVQsCiAgcHJvdGVjdGVkSGFuZGxlciBhcyBQT1NULAp9Owo="
+import { timingSafeEqual } from "node:crypto";
+
+import { mcpHandler } from "@/lib/mcp-server";
+
+export const runtime = "nodejs";
+export const dynamic = "force-dynamic";
+
+function keysMatch(actual: string, expected: string): boolean {
+  const actualBuffer = Buffer.from(actual);
+  const expectedBuffer = Buffer.from(expected);
+  return (
+    actualBuffer.length === expectedBuffer.length &&
+    timingSafeEqual(actualBuffer, expectedBuffer)
+  );
 }
+
+async function protectedHandler(request: Request) {
+  const expected = process.env.MCP_ACCESS_KEY;
+  const actual = new URL(request.url).searchParams.get("key") ?? "";
+
+  if (!expected || !keysMatch(actual, expected)) {
+    return new Response("Not found", {
+      status: 404,
+      headers: {
+        "Cache-Control": "no-store",
+        "X-Robots-Tag": "noindex, nofollow",
+      },
+    });
+  }
+
+  return mcpHandler(request);
+}
+
+export {
+  protectedHandler as DELETE,
+  protectedHandler as GET,
+  protectedHandler as POST,
+};

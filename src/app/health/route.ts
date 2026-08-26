@@ -1,3 +1,41 @@
-{
-  "data": "aW1wb3J0IHsgREFUQVNFVFMsIERBVEFTRVRfSURTIH0gZnJvbSAiQC9saWIvY2F0YWxvZyI7CmltcG9ydCB7IGxvYWREYXRhc2V0IH0gZnJvbSAiQC9saWIvZGF0YS1zdG9yZSI7CgpleHBvcnQgY29uc3QgZHluYW1pYyA9ICJmb3JjZS1keW5hbWljIjsKCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBHRVQoKSB7CiAgdHJ5IHsKICAgIGNvbnN0IGRhdGFzZXRzID0gREFUQVNFVF9JRFMubWFwKChpZCkgPT4gewogICAgICBjb25zdCBhY3R1YWxSb3dzID0gbG9hZERhdGFzZXQoaWQpLmxlbmd0aDsKICAgICAgcmV0dXJuIHsKICAgICAgICBpZCwKICAgICAgICBleHBlY3RlZF9yb3dzOiBEQVRBU0VUU1tpZF0ucm93cywKICAgICAgICBhY3R1YWxfcm93czogYWN0dWFsUm93cywKICAgICAgICB2YWxpZDogYWN0dWFsUm93cyA9PT0gREFUQVNFVFNbaWRdLnJvd3MsCiAgICAgIH07CiAgICB9KTsKICAgIGNvbnN0IHZhbGlkID0gZGF0YXNldHMuZXZlcnkoKGRhdGFzZXQpID0+IGRhdGFzZXQudmFsaWQpOwogICAgcmV0dXJuIFJlc3BvbnNlLmpzb24oCiAgICAgIHsKICAgICAgICBzdGF0dXM6IHZhbGlkID8gImhlYWx0aHkiIDogImRlZ3JhZGVkIiwKICAgICAgICBhY2Nlc3M6ICJyZWFkX29ubHkiLAogICAgICAgIGRhdGFzZXRzLAogICAgICB9LAogICAgICB7CiAgICAgICAgc3RhdHVzOiB2YWxpZCA/IDIwMCA6IDUwMywKICAgICAgICBoZWFkZXJzOiB7ICJYLVJvYm90cy1UYWciOiAibm9pbmRleCwgbm9mb2xsb3ciIH0sCiAgICAgIH0sCiAgICApOwogIH0gY2F0Y2ggKGVycm9yKSB7CiAgICByZXR1cm4gUmVzcG9uc2UuanNvbigKICAgICAgewogICAgICAgIHN0YXR1czogInVuaGVhbHRoeSIsCiAgICAgICAgZXJyb3I6IGVycm9yIGluc3RhbmNlb2YgRXJyb3IgPyBlcnJvci5tZXNzYWdlIDogIlVua25vd24gaGVhbHRoLWNoZWNrIGVycm9yIiwKICAgICAgfSwKICAgICAgewogICAgICAgIHN0YXR1czogNTAwLAogICAgICAgIGhlYWRlcnM6IHsgIlgtUm9ib3RzLVRhZyI6ICJub2luZGV4LCBub2ZvbGxvdyIgfSwKICAgICAgfSwKICAgICk7CiAgfQp9Cg=="
+import { DATASETS, DATASET_IDS } from "@/lib/catalog";
+import { loadDataset } from "@/lib/data-store";
+
+export const dynamic = "force-dynamic";
+
+export async function GET() {
+  try {
+    const datasets = DATASET_IDS.map((id) => {
+      const actualRows = loadDataset(id).length;
+      return {
+        id,
+        expected_rows: DATASETS[id].rows,
+        actual_rows: actualRows,
+        valid: actualRows === DATASETS[id].rows,
+      };
+    });
+    const valid = datasets.every((dataset) => dataset.valid);
+    return Response.json(
+      {
+        status: valid ? "healthy" : "degraded",
+        access: "read_only",
+        datasets,
+      },
+      {
+        status: valid ? 200 : 503,
+        headers: { "X-Robots-Tag": "noindex, nofollow" },
+      },
+    );
+  } catch (error) {
+    return Response.json(
+      {
+        status: "unhealthy",
+        error: error instanceof Error ? error.message : "Unknown health-check error",
+      },
+      {
+        status: 500,
+        headers: { "X-Robots-Tag": "noindex, nofollow" },
+      },
+    );
+  }
 }

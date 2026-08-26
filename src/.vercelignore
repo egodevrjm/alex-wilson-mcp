@@ -1,3 +1,4 @@
-{
-  "data": "Lm5leHQKbm9kZV9tb2R1bGVzCnRlc3RzCioubG9nCg=="
-}
+.next
+node_modules
+tests
+*.log

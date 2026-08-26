@@ -1,3 +1,21 @@
-{
-  "data": "aW1wb3J0IHsgQlVORExFX0lEUywgREFUQVNFVF9JRFMgfSBmcm9tICJAL2xpYi9jYXRhbG9nIjsKCmV4cG9ydCBjb25zdCBkeW5hbWljID0gImZvcmNlLWR5bmFtaWMiOwoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIEdFVChyZXF1ZXN0OiBSZXF1ZXN0KSB7CiAgY29uc3Qgb3JpZ2luID0gbmV3IFVSTChyZXF1ZXN0LnVybCkub3JpZ2luOwogIHJldHVybiBSZXNwb25zZS5qc29uKAogICAgewogICAgICBzZXJ2aWNlOiAiQWxleCBXaWxzb24gUmVmZXJlbmNlIE1DUCIsCiAgICAgIHN0YXR1czogInJlYWR5IiwKICAgICAgYWNjZXNzOiAicmVhZF9vbmx5X3ByaXZhdGVfY2FwYWJpbGl0eV91cmwiLAogICAgICB0cmFuc3BvcnQ6ICJzdHJlYW1hYmxlX2h0dHAiLAogICAgICBtY3BfZW5kcG9pbnQ6IGAke29yaWdpbn0vYXBpL21jcD9rZXk9PHByaXZhdGUtYWNjZXNzLWtleT5gLAogICAgICBoZWFsdGhfZW5kcG9pbnQ6IGAke29yaWdpbn0vaGVhbHRoYCwKICAgICAgZGF0YXNldHM6IERBVEFTRVRfSURTLmxlbmd0aCwKICAgICAgYnVuZGxlczogQlVORExFX0lEUywKICAgICAgbm90ZTogIlJlZmVyZW5jZSByZWNvcmRzIGFyZSBub3QgYXV0b21hdGljIHN0b3J5IGNhbm9uLiIsCiAgICB9LAogICAgeyBoZWFkZXJzOiB7ICJYLVJvYm90cy1UYWciOiAibm9pbmRleCwgbm9mb2xsb3ciIH0gfSwKICApOwp9Cg=="
+import { BUNDLE_IDS, DATASET_IDS } from "@/lib/catalog";
+
+export const dynamic = "force-dynamic";
+
+export async function GET(request: Request) {
+  const origin = new URL(request.url).origin;
+  return Response.json(
+    {
+      service: "Alex Wilson Reference MCP",
+      status: "ready",
+      access: "read_only_private_capability_url",
+      transport: "streamable_http",
+      mcp_endpoint: `${origin}/api/mcp?key=<private-access-key>`,
+      health_endpoint: `${origin}/health`,
+      datasets: DATASET_IDS.length,
+      bundles: BUNDLE_IDS,
+      note: "Reference records are not automatic story canon.",
+    },
+    { headers: { "X-Robots-Tag": "noindex, nofollow" } },
+  );
 }
