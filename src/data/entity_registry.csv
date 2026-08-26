@@ -160,7 +160,7 @@ entity_kaia_gerber,Kaia Gerber,real_public_figure,real_world,legacy_100;summer_h
 entity_karlie_kloss,Karlie Kloss,real_public_figure,real_world,people_might_comment;social_comments_350,,,needs_review
 entity_kate_bush,Kate Bush,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
 entity_kate_capshaw,Kate Capshaw,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
-entity_kate_hudson,Kate Hudson,real_public_figure,real_world,legacy_100,,,needs_review
+entity_kate_hudson,Kate Hudson,real_public_figure,real_world,legacy_100;phoenix_hollow_100,,,needs_review
 entity_kate_moss,Kate Moss,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
 entity_katherine_schwarzenegger_pratt,Katherine Schwarzenegger Pratt,real_public_figure,real_world,legacy_100,,,needs_review
 entity_keith_urban,Keith Urban,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
@@ -292,7 +292,7 @@ entity_scout_willis,Scout Willis,real_public_figure,real_world,legacy_100,,,need
 entity_sebastian_vale,Sebastian Webb,fictional_person,fictional,phoenix_hollow_100,,,active
 entity_selena_gomez,Selena Gomez,real_public_figure,real_world,people_might_comment;social_comments_350,,,needs_review
 entity_sephora,Sephora,organisation,real_world,people_might_comment;social_comments_350,,,needs_review
-entity_serena_williams,Serena Williams,real_public_figure,real_world,people_might_comment;social_comments_350,,,needs_review
+entity_serena_williams,Serena Williams,real_public_figure,real_world,people_might_comment;social_comments_350;phoenix_hollow_100,,,needs_review
 entity_seth_meyers,Seth Meyers,real_public_figure,real_world,people_might_comment;social_comments_350,,,needs_review
 entity_shakira,Shakira,real_public_figure,real_world,people_might_comment;social_comments_350,,,needs_review
 entity_shonda_rhimes,Shonda Rhimes,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
@@ -506,3 +506,118 @@ entity_primavera_sound,Primavera Sound,organisation,real_world,social_comments_3
 entity_formula_1,Formula 1,organisation,real_world,social_comments_350,https://www.formula1.com/en,,needs_review
 entity_wimbledon,Wimbledon,organisation,real_world,social_comments_350,https://www.wimbledon.com/,,needs_review
 entity_festival_de_cannes,Festival de Cannes,organisation,real_world,social_comments_350,https://www.festival-cannes.com/en/,,needs_review
+entity_jude_law,Jude Law,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_sadie_frost,Sadie Frost,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_jefferson_hack,Jefferson Hack,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_rande_gerber,Rande Gerber,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_guy_ritchie,Guy Ritchie,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_jerry_hall,Jerry Hall,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_will_smith,Will Smith,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_jada_pinkett_smith,Jada Pinkett Smith,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_crown_prince_pavlos_of_greece,Crown Prince Pavlos of Greece,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_marie_chantal_crown_princess_of_greece,"Marie-Chantal, Crown Princess of Greece",real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_chris_robinson,Chris Robinson,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_judd_apatow,Judd Apatow,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_leslie_mann,Leslie Mann,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_thandiwe_newton,Thandiwe Newton,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_ol_parker,Ol Parker,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_j_j_abrams,J. J. Abrams,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_katie_mcgrath,Katie McGrath,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_heidi_klum,Heidi Klum,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_seal,Seal,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_liam_gallagher,Liam Gallagher,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_nicole_appleton,Nicole Appleton,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_patsy_kensit,Patsy Kensit,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_noel_gallagher,Noel Gallagher,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_meg_mathews,Meg Mathews,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_elizabeth_hurley,Elizabeth Hurley,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_billy_ray_cyrus,Billy Ray Cyrus,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_tish_cyrus,Tish Cyrus,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_lisa_bonet,Lisa Bonet,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_uma_thurman,Uma Thurman,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_ethan_hawke,Ethan Hawke,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_don_johnson,Don Johnson,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_melanie_griffith,Melanie Griffith,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_steven_tyler,Steven Tyler,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_bebe_buell,Bebe Buell,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_goldie_hawn,Goldie Hawn,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_kurt_russell,Kurt Russell,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_andie_macdowell,Andie MacDowell,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_kevin_bacon,Kevin Bacon,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_kyra_sedgwick,Kyra Sedgwick,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_meg_ryan,Meg Ryan,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_dennis_quaid,Dennis Quaid,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_bryan_lourd,Bryan Lourd,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_ice_cube,Ice Cube,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_pearl_lowe,Pearl Lowe,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_gavin_rossdale,Gavin Rossdale,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_bob_geldof,Bob Geldof,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_neneh_cherry,Neneh Cherry,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_cameron_mcvey,Cameron McVey,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_courtney_love,Courtney Love,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_demi_moore,Demi Moore,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_bruce_willis,Bruce Willis,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_arnold_schwarzenegger,Arnold Schwarzenegger,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_maria_shriver,Maria Shriver,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_phil_collins,Phil Collins,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_keith_allen,Keith Allen,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_alison_owen,Alison Owen,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_ewan_mcgregor,Ewan McGregor,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_liam_neeson,Liam Neeson,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_pink,Pink,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_reese_witherspoon,Reese Witherspoon,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_ryan_phillippe,Ryan Phillippe,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_sia,Sia,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_nigella_lawson,Nigella Lawson,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_yotam_ottolenghi,Yotam Ottolenghi,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_ruth_rogers,Ruth Rogers,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_fergus_henderson,Fergus Henderson,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_angela_hartnett,Angela Hartnett,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_skye_gyngell,Skye Gyngell,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_massimo_bottura,Massimo Bottura,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_alice_waters,Alice Waters,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_thomas_keller,Thomas Keller,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_nick_jones,Nick Jones,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_andre_balazs,André Balazs,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_jeremy_king,Jeremy King,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_simon_rattle,Simon Rattle,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_daniel_barenboim,Daniel Barenboim,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_mitsuko_uchida,Mitsuko Uchida,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_yo_yo_ma,Yo-Yo Ma,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_anne_sophie_mutter,Anne-Sophie Mutter,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_antonio_pappano,Antonio Pappano,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_marin_alsop,Marin Alsop,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_nicola_benedetti,Nicola Benedetti,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_sheku_kanneh_mason,Sheku Kanneh-Mason,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_bryn_terfel,Bryn Terfel,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_igor_levit,Igor Levit,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_lang_lang,Lang Lang,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_zadie_smith,Zadie Smith,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_salman_rushdie,Salman Rushdie,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_ali_smith,Ali Smith,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_tom_stoppard,Tom Stoppard,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_ian_mckellen,Ian McKellen,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_judi_dench,Judi Dench,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_nicholas_hytner,Nicholas Hytner,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_steve_coogan,Steve Coogan,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_sharon_horgan,Sharon Horgan,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_dawn_french,Dawn French,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_tina_fey,Tina Fey,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_bill_bailey,Bill Bailey,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_lewis_hamilton,Lewis Hamilton,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_andy_murray,Andy Murray,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_dina_asher_smith,Dina Asher-Smith,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_antony_gormley,Antony Gormley,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_es_devlin,Es Devlin,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_norman_foster,Norman Foster,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_thomas_heatherwick,Thomas Heatherwick,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_larry_gagosian,Larry Gagosian,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_lucian_grainge,Lucian Grainge,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_rob_stringer,Rob Stringer,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_jody_gerson,Jody Gerson,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_emma_banks,Emma Banks,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_rick_rubin,Rick Rubin,real_public_figure,real_world,phoenix_hollow_100,,,needs_review
+entity_connie_wren,Connie Wren,fictional_person,fictional,phoenix_hollow_100,,,active
+entity_douglas_wren,Douglas Wren,fictional_person,fictional,phoenix_hollow_100,,,active
+entity_zsuzsa_levai,Zsuzsa Lévai,fictional_person,fictional,phoenix_hollow_100,,,active
+entity_roland_achebe,Roland Achebe,fictional_person,fictional,phoenix_hollow_100,,,active

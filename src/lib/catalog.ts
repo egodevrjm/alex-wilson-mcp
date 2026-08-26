@@ -31,13 +31,13 @@ export interface DatasetDefinition {
 export const DATASETS: Record<DatasetId, DatasetDefinition> = {
   entity_registry: {
     file: "entity_registry.csv",
-    rows: 507,
+    rows: 622,
     primaryKey: ["entity_id"],
     purpose: "Stable identity registry for every person and organisation.",
   },
   roster_memberships: {
     file: "roster_memberships.csv",
-    rows: 325,
+    rows: 442,
     primaryKey: ["roster_id", "entity_id"],
     purpose: "Reference-only membership overlay for the three large casting pools.",
   },
@@ -49,9 +49,10 @@ export const DATASETS: Record<DatasetId, DatasetDefinition> = {
   },
   phoenix_hollow_roster: {
     file: "phoenix_hollow_100_person_roster.csv",
-    rows: 100,
+    rows: 217,
     primaryKey: ["entity_id"],
-    purpose: "Phoenix Hollow 100-person cultural-room seed pool.",
+    purpose:
+      "Phoenix Hollow 217-person cultural-room seed pool: founders, godfamily and parent layer, music, film, fashion, food, classical, letters, theatre, comedy, sport, art and industry. Includes the parent of every Legacy member whose anchor names a living public figure.",
   },
   summer_house_roster: {
     file: "summer_house_125_person_roster.csv",

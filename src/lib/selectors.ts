@@ -25,6 +25,39 @@ export interface QueryDatasetInput {
   fields?: string[];
   match?: "contains" | "exact";
   limit?: number;
+  offset?: number;
+  format?: "full" | "compact";
+}
+
+export const QUERY_LIMIT_MAX = 200;
+
+/**
+ * Column preferences for format: "compact". First match in each group wins, so
+ * a roster reduces to "id | name | lane | slot | weight" and anything without
+ * those columns falls back to its own first five headers.
+ */
+const COMPACT_PREFERENCES: string[][] = [
+  ["entity_id", "event_id", "award_show_id", "programme_id", "cycle_id", "trigger_id"],
+  ["Name", "display_name", "event_name", "award_show_name", "programme_name", "cycle_name"],
+  ["Primary Lane", "anchor_or_lane", "Legacy Link / Parentage Anchor", "Kind", "kind"],
+  ["Phoenix Hollow Slot", "Default Channel Fit", "Circuit Role", "channel_or_slot"],
+  [
+    "Visibility Weight",
+    "Speaking Weight",
+    "speaking_or_visibility_weight",
+    "likelihood",
+    "record_status",
+  ],
+];
+
+function compactColumns(datasetId: DatasetId): string[] {
+  const headers = datasetHeaders(datasetId);
+  const columns: string[] = [];
+  for (const group of COMPACT_PREFERENCES) {
+    const hit = group.find((field) => headers.includes(field));
+    if (hit && !columns.includes(hit)) columns.push(hit);
+  }
+  return columns.length >= 2 ? columns : headers.slice(0, 5);
 }
 
 function pick(row: DataRow, fields: string[]): DataRow {
@@ -67,7 +100,8 @@ export function describeDataset(datasetId: DatasetId) {
 }
 
 export function queryDataset(input: QueryDatasetInput) {
-  const limit = Math.min(Math.max(input.limit ?? 20, 1), 50);
+  const limit = Math.min(Math.max(input.limit ?? 20, 1), QUERY_LIMIT_MAX);
+  const offset = Math.max(input.offset ?? 0, 0);
   const match = input.match ?? "contains";
   const search = normalize(input.search);
   const rows = loadDataset(input.datasetId).filter((row) => {
@@ -77,16 +111,31 @@ export function queryDataset(input: QueryDatasetInput) {
     );
   });
 
-  const selected = rows.slice(0, limit).map((row) =>
-    input.fields?.length ? pick(row, input.fields) : row,
-  );
+  const page = rows.slice(offset, offset + limit);
+  const consumed = offset + page.length;
+  const truncated = consumed < rows.length;
 
-  return {
+  const base = {
     dataset_id: input.datasetId,
     matched: rows.length,
-    returned: selected.length,
-    truncated: rows.length > selected.length,
-    rows: selected,
+    returned: page.length,
+    offset,
+    truncated,
+    next_offset: truncated ? consumed : null,
+  };
+
+  if (input.format === "compact") {
+    const columns = input.fields?.length ? input.fields : compactColumns(input.datasetId);
+    return {
+      ...base,
+      columns,
+      lines: page.map((row) => columns.map((field) => (row[field] ?? "").trim()).join(" | ")),
+    };
+  }
+
+  return {
+    ...base,
+    rows: page.map((row) => (input.fields?.length ? pick(row, input.fields) : row)),
   };
 }
 
@@ -145,12 +194,58 @@ export function resolveEntity(input: {
 const WEIGHT_RANK: Record<string, number> = {
   active: 0,
   moderate: 1,
+  occasional: 1,
   rare: 2,
   background: 3,
 };
 
 function rosterWeight(row: DataRow): string {
   return row["Speaking Weight"] ?? row["Visibility Weight"] ?? "";
+}
+
+export const SELECT_LIMIT_MAX = 60;
+
+/**
+ * Field the selection is spread across, so a draw of ten comes from ten
+ * corners of the room rather than ten consecutive file rows.
+ */
+const DIVERSIFY_FIELDS = [
+  "Phoenix Hollow Slot",
+  "Default Channel Fit",
+  "Circuit Role",
+  "Primary Lane",
+  "Kind",
+];
+
+function diversifyField(row: DataRow | undefined): string {
+  if (!row) return "";
+  const headers = Object.keys(row);
+  return DIVERSIFY_FIELDS.find((field) => headers.includes(field)) ?? headers[0] ?? "";
+}
+
+/** xmur3 seed + mulberry32. Deterministic per seed, no dependency. */
+function seededRandom(seed: string): () => number {
+  let h = 1779033703 ^ seed.length;
+  for (let index = 0; index < seed.length; index += 1) {
+    h = Math.imul(h ^ seed.charCodeAt(index), 3432918353);
+    h = (h << 13) | (h >>> 19);
+  }
+  let state = h >>> 0;
+  return () => {
+    state = (state + 0x6d2b79f5) | 0;
+    let t = Math.imul(state ^ (state >>> 15), 1 | state);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function seededShuffle<T>(items: T[], random: () => number): T[] {
+  const output = items.slice();
+  for (let index = output.length - 1; index > 0; index -= 1) {
+    const swap = Math.floor(random() * (index + 1));
+    [output[index], output[swap]] = [output[swap], output[index]];
+  }
+  return output;
 }
 
 function compactRosterRow(row: DataRow): DataRow {
@@ -187,42 +282,85 @@ export function selectRosterCandidates(input: {
   weights?: string[];
   kinds?: string[];
   limit?: number;
+  exclude?: string[];
+  seed?: string;
 }) {
   const datasetId = ROSTER_DATASETS[input.rosterId];
   const terms = (input.terms ?? []).map(normalize).filter(Boolean);
   const weights = (input.weights ?? []).map(normalize);
   const kinds = (input.kinds ?? []).map(normalize);
   const matchMode = input.matchMode ?? "any";
-  const limit = Math.min(Math.max(input.limit ?? 8, 1), 25);
+  const limit = Math.min(Math.max(input.limit ?? 8, 1), SELECT_LIMIT_MAX);
+  const exclude = new Set(input.exclude ?? []);
+  const seed = input.seed ?? (terms.join(",") || "default");
+  const random = seededRandom(`${input.rosterId}:${seed}`);
 
-  const matches = loadDataset(datasetId)
-    .filter((row) => {
-      const text = rowText(row);
-      const termMatch =
-        terms.length === 0 ||
-        (matchMode === "all"
-          ? terms.every((term) => text.includes(term))
-          : terms.some((term) => text.includes(term)));
-      const weightMatch = weights.length === 0 || weights.includes(normalize(rosterWeight(row)));
-      const kindMatch =
-        kinds.length === 0 || kinds.some((kind) => normalize(row.Kind).includes(kind));
-      return termMatch && weightMatch && kindMatch;
-    })
-    .sort(
-      (a, b) =>
-        (WEIGHT_RANK[normalize(rosterWeight(a))] ?? 99) -
-        (WEIGHT_RANK[normalize(rosterWeight(b))] ?? 99),
-    );
+  const matches = loadDataset(datasetId).filter((row) => {
+    if (exclude.has(row.entity_id)) return false;
+    const text = rowText(row);
+    const termMatch =
+      terms.length === 0 ||
+      (matchMode === "all"
+        ? terms.every((term) => text.includes(term))
+        : terms.some((term) => text.includes(term)));
+    const weightMatch = weights.length === 0 || weights.includes(normalize(rosterWeight(row)));
+    const kindMatch =
+      kinds.length === 0 || kinds.some((kind) => normalize(row.Kind).includes(kind));
+    return termMatch && weightMatch && kindMatch;
+  });
 
-  const selected = matches.slice(0, limit).map(compactRosterRow);
+  // Score, then spread. Sorting by weight alone left the pool in file order
+  // inside each weight tier, so every untermed call returned the same head of
+  // the CSV no matter how large the roster grew.
+  const scored = matches.map((row) => ({
+    row,
+    hits: terms.length === 0 ? 0 : terms.filter((term) => rowText(row).includes(term)).length,
+    rank: WEIGHT_RANK[normalize(rosterWeight(row))] ?? 99,
+    jitter: random(),
+  }));
+
+  const field = diversifyField(matches[0]);
+  const buckets = new Map<string, typeof scored>();
+  for (const entry of scored) {
+    const key = (entry.row[field] ?? "").trim() || "(unassigned)";
+    const bucket = buckets.get(key);
+    if (bucket) bucket.push(entry);
+    else buckets.set(key, [entry]);
+  }
+  for (const bucket of buckets.values()) {
+    bucket.sort((a, b) => b.hits - a.hits || a.rank - b.rank || a.jitter - b.jitter);
+  }
+
+  // Round-robin across buckets, the same balancing shape
+  // select_social_commenters already uses across account classes. With terms,
+  // the most relevant bucket leads; without them, seeded order decides.
+  const order = seededShuffle([...buckets.keys()], random);
+  if (terms.length) {
+    order.sort((a, b) => (buckets.get(b)![0]?.hits ?? 0) - (buckets.get(a)![0]?.hits ?? 0));
+  }
+  const selected: DataRow[] = [];
+  for (let depth = 0; selected.length < limit; depth += 1) {
+    let added = false;
+    for (const key of order) {
+      const entry = buckets.get(key)?.[depth];
+      if (!entry || selected.length >= limit) continue;
+      selected.push(compactRosterRow(entry.row));
+      added = true;
+    }
+    if (!added) break;
+  }
+
   return {
     roster_id: input.rosterId,
     dataset_id: datasetId,
     matched: matches.length,
     returned: selected.length,
     truncated: matches.length > selected.length,
+    seed,
     selection_warning:
-      "This is a seed casting pool. Selection does not establish attendance, friendship or story canon.",
+      "This is a seed casting pool, and this is one sample of it. Calling again with a " +
+      "different seed returns a different sample. Selection does not establish attendance, " +
+      "friendship or story canon.",
     candidates: selected,
   };
 }

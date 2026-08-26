@@ -64,7 +64,7 @@ const handler = createMcpHandler(
 
     server.tool(
       "query_dataset",
-      "Run a bounded read-only query against one canonical CSV. Prefer the specialised roster, social and diary tools when they fit the task.",
+      "Run a bounded read-only query against one canonical CSV. Paged: when truncated is true, call again with offset set to next_offset until next_offset is null. Use format 'compact' to survey a whole dataset in one call before drilling in. Prefer the specialised roster, social and diary tools when they fit the task.",
       {
         dataset_id: datasetIdSchema,
         search: z.string().min(1).optional().describe("Case-insensitive search across the row."),
@@ -74,7 +74,19 @@ const handler = createMcpHandler(
           .describe("Field names mapped to accepted values."),
         fields: z.array(z.string()).optional().describe("Optional fields to return."),
         match: z.enum(["contains", "exact"]).default("contains"),
-        limit: z.number().int().min(1).max(50).default(20),
+        limit: z.number().int().min(1).max(200).default(20),
+        offset: z
+          .number()
+          .int()
+          .min(0)
+          .default(0)
+          .describe("Rows to skip. Pass next_offset from the previous call to page through."),
+        format: z
+          .enum(["full", "compact"])
+          .default("full")
+          .describe(
+            "compact returns one delimited line per row instead of full objects, so a whole roster fits in a single call.",
+          ),
       },
       async ({ dataset_id, ...input }) => {
         try {
@@ -101,7 +113,7 @@ const handler = createMcpHandler(
 
     server.tool(
       "select_roster_candidates",
-      "Select a small, relevant cast from Legacy, Phoenix Hollow or Summer House. Results are reference candidates, not automatic attendance or canon.",
+      "Draw a sample cast from Legacy, Phoenix Hollow or Summer House, spread across the whole pool rather than the top of it. This is ONE SAMPLE, not the roster: calling again with a different seed returns different people, and matched tells you how many were eligible. To see everyone, use query_dataset with format 'compact'. Results are reference candidates, not automatic attendance or canon.",
       {
         roster_id: z.enum(["legacy_100", "phoenix_hollow_100", "summer_house_125"]),
         terms: z
@@ -110,12 +122,22 @@ const handler = createMcpHandler(
           .describe("Scene, lane, channel, location or public-circuit terms."),
         match_mode: z.enum(["any", "all"]).default("any"),
         weights: z
-          .array(z.enum(["active", "moderate", "rare", "background"]))
+          .array(z.enum(["active", "moderate", "occasional", "rare", "background"]))
           .optional(),
         kinds: z.array(z.string()).optional(),
-        limit: z.number().int().min(1).max(25).default(8),
+        limit: z.number().int().min(1).max(60).default(8),
+        exclude: z
+          .array(z.string())
+          .optional()
+          .describe("entity_ids already cast in this scene. Never returned again."),
+        seed: z
+          .string()
+          .optional()
+          .describe(
+            "Vary the draw between calls. The same seed and pool reproduce the same sample; a new seed gives a fresh one.",
+          ),
       },
-      async ({ roster_id, terms, match_mode, weights, kinds, limit }) =>
+      async ({ roster_id, terms, match_mode, weights, kinds, limit, exclude, seed }) =>
         result(
           selectRosterCandidates({
             rosterId: roster_id,
@@ -124,6 +146,8 @@ const handler = createMcpHandler(
             weights,
             kinds,
             limit,
+            exclude,
+            seed,
           }),
         ),
     );
