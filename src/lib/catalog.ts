@@ -11,7 +11,9 @@ export type DatasetId =
   | "social_comment_people"
   | "social_comment_brands"
   | "social_comment_culture_accounts"
-  | "social_comment_trigger_rules";
+  | "social_comment_trigger_rules"
+  | "aw_staff"
+  | "aw_properties";
 
 export type BundleId =
   | "identity"
@@ -19,7 +21,8 @@ export type BundleId =
   | "phoenix_hollow_group_chat"
   | "summer_house_group_chat"
   | "real_world_diary"
-  | "social_reactions";
+  | "social_reactions"
+  | "aw_holdings";
 
 export interface DatasetDefinition {
   file: string;
@@ -108,6 +111,20 @@ export const DATASETS: Record<DatasetId, DatasetDefinition> = {
     primaryKey: ["trigger_id"],
     purpose: "Post classification, account eligibility, density and safety rules.",
   },
+  aw_staff: {
+    file: "aw_holdings_staff.csv",
+    rows: 101,
+    primaryKey: ["staff_id"],
+    purpose:
+      "V45 AW Holdings directory: 100 employees plus the board chair; name, role, team, work location, reporting line and operating remit.",
+  },
+  aw_properties: {
+    file: "aw_holdings_properties.csv",
+    rows: 10,
+    primaryKey: ["property_id"],
+    purpose:
+      "AW property register covering operational, AWPI rental and historical properties.",
+  },
 };
 
 export const BUNDLES: Record<BundleId, DatasetId[]> = {
@@ -136,6 +153,7 @@ export const BUNDLES: Record<BundleId, DatasetId[]> = {
     "social_comment_culture_accounts",
     "entity_registry",
   ],
+  aw_holdings: ["aw_staff", "aw_properties"],
 };
 
 export const DATASET_IDS = Object.keys(DATASETS) as DatasetId[];
@@ -159,3 +177,15 @@ export const SOCIAL_DATASETS = {
   brand: "social_comment_brands",
   culture_account: "social_comment_culture_accounts",
 } as const satisfies Record<string, DatasetId>;
+
+export const AW_DIRECTORY = {
+  staff: "aw_staff",
+  properties: "aw_properties",
+  workbook: "aw_holdings_directory.xlsx",
+  asOf: "2025-08-11",
+} as const satisfies {
+  staff: DatasetId;
+  properties: DatasetId;
+  workbook: string;
+  asOf: string;
+};

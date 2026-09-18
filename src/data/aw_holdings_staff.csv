@@ -1,0 +1,102 @@
+staff_id,name,role,team,location,reports_to,operating_remit
+catherine-aldridge,Catherine Aldridge,"CEO, AW Holdings",AW Holdings Central,12 Charles Street · Second,Alex Wilson / AW board,"Group execution, governance and senior ownership relationships"
+eleanor-vance,Eleanor Vance,AW Holdings Board Chair,AW Holdings Central,12 Charles Street · Second,Alex Wilson / AW board,"Trust-critical judgement, institutional memory and the Walker interlock"
+daniel-sorensen,Daniel Sorensen,General Counsel,AW Holdings Central,12 Charles Street · Second,Catherine Aldridge,"Contracts, privacy, rights and group-wide legal architecture"
+beatrice-vale,Beatrice Vale,Group CFO,AW Holdings Central,12 Charles Street · Second,Catherine Aldridge / AW board,"Finance, tax, treasury, valuations, audit and board reporting"
+frances-okafor,Frances Okafor,Head of HR,AW Holdings Central,12 Charles Street · Second,Catherine Aldridge,People operations across the group
+yetunde-adeyemi,Yetunde Adeyemi,Finance Analyst,AW Holdings Central,12 Charles Street · Second,Beatrice Vale,Reporting and reconciliations
+connor-walsh,Connor Walsh,Accounts Assistant,AW Holdings Central,12 Charles Street · Second,Beatrice Vale,"Payments, invoices and expenses"
+maya-lindqvist,Maya Lindqvist,HR Coordinator,AW Holdings Central,12 Charles Street · Second,Frances Okafor,"Onboarding, rota and staff administration"
+grace-mensah,Grace Mensah,Legal Assistant,AW Holdings Central,12 Charles Street · Second,Daniel Sorensen,"Filing, contract intake and diary"
+felix-hartmann,Felix Hartmann,Paralegal,AW Holdings Central,12 Charles Street · Second,Daniel Sorensen,Contract drafting support and privacy administration
+leon-park,Leon Park,Office Manager,AW Holdings Central,12 Charles Street · Second,Catherine Aldridge,"Building operations, supplies and room booking"
+gemma-okonkwo,Gemma Okonkwo,Reception Lead / Front Desk,Reception & Front-of-House,12 Charles Street · Ground,Leon Park,"Visitor sign-in, front desk and floor switchboard"
+lottie-brennan,Lottie Brennan,Receptionist,Reception & Front-of-House,12 Charles Street · Ground,Gemma Okonkwo,"Front desk cover, greeting and deliveries"
+aisha-qureshi,Aisha Qureshi,Receptionist,Reception & Front-of-House,12 Charles Street · Ground,Gemma Okonkwo,Calls and meeting-room readiness
+theo-nakamura,Theo Nakamura,Front-of-House / Visitor Host,Reception & Front-of-House,12 Charles Street · Ground,Gemma Okonkwo,Visitor escort and hospitality across the floors
+nadia-hassani,Nadia Hassani,Chief of Staff,Principal’s Office,12 Charles Street · Top,Catherine Aldridge,Alex’s single interface to the wider group
+sophie-kalu,Sophie Kalu,Executive Assistant,Principal’s Office,12 Charles Street · Top,Nadia Hassani,"Alex’s schedule, access and calls"
+camille-roussel,Camille Roussel,Personal Assistant,Principal’s Office,12 Charles Street · Top / travelling,Nadia Hassani,"On-the-ground logistics, travel and the physical day"
+kevin-marsh,Kevin Marsh,Chief of Security,Principal’s Office,12 Charles Street · Top / travelling,Nadia Hassani,Movement risk and Greystone coordination
+issy-carrington,Issy Carrington,Junior Assistant,Principal’s Office,12 Charles Street · Top,Sophie Kalu,"Diary administration, calls and errands"
+hana-yilmaz,Hana Yilmaz,Floating EA,Principal’s Office,12 Charles Street · Top,Nadia Hassani,EA cover across directors and the personal office
+james-latham,James Latham,Managing Director,Serena Management,12 Charles Street · First,Catherine Aldridge,"Final career, commercial and media filter before Alex"
+patrick-hewson,Patrick Hewson,"Director of Film, Television & Voice",Serena Management,12 Charles Street · First,James Latham,"Film, television, voice, production and casting interest"
+yusuf-reza,Yusuf Reza,Director of Music,Serena Management,12 Charles Street · First,James Latham,"Music, label, classical and performance opportunities"
+margot-vidal,Margot Vidal,Director of Fashion,Serena Management,12 Charles Street · First,James Latham,"Fashion houses, runway, campaigns and IMG coordination"
+priya-chandra,Priya Chandra,Director of Brand Partnerships,Serena Management,12 Charles Street · First,James Latham,"Non-fashion commercial partnerships including travel, watches, fitness and fragrance"
+hannah-beckett,Hannah Beckett,Operations Director,Serena Management,12 Charles Street · First,James Latham,"The engine room: coordinators, research and workflow"
+adam-reiner,Adam Reiner,Head of Communications,Serena Management,12 Charles Street · First,James Latham,"Press, appearances, digital and external PR firms"
+dominic-pell,Dominic Pell,Head of Business Affairs,Serena Management,12 Charles Street · Third,James Latham / Daniel Sorensen,Deal contracts and Serena business affairs
+oliver-wren,Oliver Wren,Analyst,Serena Management,12 Charles Street · First,Hannah Beckett,"Research, market intelligence and briefing notes"
+florence-flo-aitken,Florence “Flo” Aitken,"Relationship Manager, Fashion",Serena Management,12 Charles Street · First,Margot Vidal,Fashion house and campaign relationships
+daisy-pemberton,Daisy Pemberton,"Coordinator, Fashion",Serena Management,12 Charles Street · First,Margot Vidal,"Fittings, call sheets and editorial logistics"
+marcus-bell,Marcus Bell,"Relationship Manager, Film & TV",Serena Management,12 Charles Street · First,Patrick Hewson,Production and casting relationships
+saoirse-doyle,Saoirse Doyle,"Coordinator, Film & TV",Serena Management,12 Charles Street · First,Patrick Hewson,"Scheduling, scripts and submissions"
+jonah-reuben,Jonah Reuben,"Relationship Manager, Music",Serena Management,12 Charles Street · First,Yusuf Reza,"Label, classical and performance relationships"
+niamh-sullivan,Niamh Sullivan,"Coordinator, Music",Serena Management,12 Charles Street · First,Yusuf Reza,"Dates, venues and music logistics"
+esme-whitlock,Esme Whitlock,Operations Coordinator,Serena Management,12 Charles Street · First,Hannah Beckett,Engine-room coordination and scheduling
+ravi-anand,Ravi Anand,Research Analyst,Serena Management,12 Charles Street · First,Hannah Beckett,Research and briefing notes
+cleo-fontaine,Cleo Fontaine,Communications Coordinator,Serena Management,12 Charles Street · First,Adam Reiner,Press logistics and PR-firm liaison
+bertie-holloway,Bertie Holloway,Digital & Social Coordinator,Serena Management,12 Charles Street · First,Adam Reiner,Digital and social readiness
+tom-ashby,Tom Ashby,Business Affairs Paralegal,Serena Management,12 Charles Street · Third,Dominic Pell,Deal-contract support
+judith-crane,Judith Crane,Head of AW Assets,AW Assets,12 Charles Street · Third,Catherine Aldridge,"Properties, art, collections and Knight Frank relationship"
+miriam-santos,Miriam Santos,Property Coordinator,AW Assets,12 Charles Street · Third,Judith Crane,"Property vendors, readiness and operating coordination"
+dervla-cassidy,Dervla Cassidy,Assets Coordinator,AW Assets,12 Charles Street · Third,Judith Crane,"Registers, shipping, insurance and conservation administration"
+mina-arendt,Mina Arendt,Rights & Marks Manager,al.x Rights,12 Charles Street · Third,Catherine Aldridge,"Name, image, likeness, marks and music-rights registers"
+helena-pryce,Helena Pryce,Music Rights Attorney,al.x Rights,12 Charles Street · Third,Daniel Sorensen,"Publishing legal, UMPG administration, registration and licensing terms"
+edward-thorne,Edward Thorne,Head of AW Investments,AW Investments,12 Charles Street · Third,Catherine Aldridge,"Portfolio, direct holdings, Walker stake and AWPI oversight"
+claudia-reyes,Claudia Reyes,Investment Manager,AW Investments,12 Charles Street · Third,Edward Thorne,"Liquid, fund and direct-company monitoring"
+sebastian-frost,Sebastian Frost,Investment Analyst,AW Investments,12 Charles Street · Third,Edward Thorne,Portfolio reporting and treasury support
+cordelia-lytton,Cordelia Lytton,Director,Pella Foundation,12 Charles Street · Third,Alex Wilson,Foundation strategy and senior funding judgement
+esther-kallio,Esther Kallio,Head of Grants & Programmes,Pella Foundation,12 Charles Street · Third,Cordelia Lytton,"Grant rounds, fellowships and institutional endowments"
+marlow-devereux,Marlow Devereux,Programmes Officer,Pella Foundation,12 Charles Street · Third,Esther Kallio,"Music, fashion-design and visual-art programmes"
+wilf-trevelyan,Wilf Trevelyan,Foundation Coordinator,Pella Foundation,12 Charles Street · Third,Esther Kallio,"Applications, scheduling and reporting"
+ottilie-marchant,Ottilie Marchant,House Manager / Knight Frank Lead,Albury House,Albury House,Judith Crane,"Household leadership, contractors, budgets and guest readiness"
+kit-peverell,Kit Peverell,Deputy House Manager,Albury House,Albury House,Ottilie Marchant,"Deliveries, readiness, event preparation and rotas"
+louise-baines,Louise Baines,Household Operations & Events Coordinator,Albury House,Albury House,Ottilie Marchant,"Rotas, guest matrices, purchase orders and event run sheets"
+mairi-elphinstone,Mairi Elphinstone,Head Housekeeper,Albury House,Albury House,Ottilie Marchant,"Cleaning standards, linen, guest rooms and seasonal turns"
+joanne-hall,Joanne Hall,Deputy Head Housekeeper,Albury House,Albury House,Mairi Elphinstone,"Late coverage, guest-floor turns and temporary teams"
+sabine-kroll,Sabine Kroll,Housekeeper,Albury House,Albury House,Mairi Elphinstone,Housekeeping rota
+priya-nandha,Priya Nandha,Housekeeper,Albury House,Albury House,Mairi Elphinstone,Housekeeping rota
+amina-yusuf,Amina Yusuf,Housekeeper,Albury House,Albury House,Mairi Elphinstone,Occupied rooms and fashion-week guest floors
+marta-zieli-ska,Marta Zielińska,Housekeeper,Albury House,Albury House,Mairi Elphinstone,"Specialist finishes, closed rooms and post-event recovery"
+denise-barrett,Denise Barrett,Household Linen & Laundry Attendant,Albury House,Albury House,Mairi Elphinstone,"Household linen, spa towels, stock and external laundry collections"
+frances-frankie-doran,Frances “Frankie” Doran,Wardrobe Director,Albury House,Albury House,Ottilie Marchant,"Clothing operation, fittings and fashion-house logistics"
+malik-thompson,Malik Thompson,Senior Wardrobe Attendant / Personal Dresser,Albury House,Albury House,Frances Doran,"Dressing, quick changes, formalwear and packing"
+leila-grant,Leila Grant,Wardrobe Attendant,Albury House,Albury House,Frances Doran,"Seasonal rotation, shoes, accessories and returns"
+blythe-carrow,Blythe Carrow,Laundry & Garment-Care Specialist,Albury House,Albury House,Frances Doran,Wardrobe and garment care
+morgan-price,Morgan Price,Fashion Archive Registrar,Albury House,Albury House,Frances Doran,"Accession, provenance, condition, location and outward loans"
+rafael-bellocq,Rafael Bellocq,Private Chef,Albury House,Albury House,Ottilie Marchant,"Daily meals, dining-room events and kitchen authority"
+lodie-martin,Élodie Martin,Sous Chef,Albury House,Albury House,Rafael Bellocq,Senior kitchen deputy and formal-service cover
+tolly-venn,Tolly Venn,Chef de Partie / Second Cook,Albury House,Albury House,Rafael Bellocq,"Sections, preparation and kitchen cover"
+bethan-pritchard,Bethan Pritchard,Pastry & Pantry Chef,Albury House,Albury House,Rafael Bellocq,"Baking, desserts, seasonal pantry production and staff-food support"
+dean-wilkes,Dean Wilkes,Kitchen Porter / Steward,Albury House,Albury House,Rafael Bellocq,"Deliveries, wash-up, equipment and reset"
+gareth-palmer,Gareth Palmer,Kitchen & Service Steward,Albury House,Albury House,Rafael Bellocq / Crispin Vale,"Kitchen-support relief, stores, pantry and assigned table service"
+lewis-donnelly,Lewis Donnelly,Kitchen & Service Steward,Albury House,Albury House,Rafael Bellocq / Crispin Vale,"Kitchen-support relief, drinks, informal suppers and assigned studio hospitality"
+crispin-vale,Crispin Vale,Butler / Front-of-House Steward,Albury House,Albury House,Ottilie Marchant,"Greeting, drinks, table service and studio hospitality"
+harjit-sethi,Harjit Sethi,Deputy Butler,Albury House,Albury House,Crispin Vale,"Relief lead for dinners, meetings and studio evenings"
+callum-reed,Callum Reed,House Attendant,Albury House,Albury House,Crispin Vale,"Luggage, room movement, table changes and event preparation"
+nia-bennett,Nia Bennett,House Attendant,Albury House,Albury House,Crispin Vale,"Drinks, meeting rooms and studio hospitality"
+saskia-rooke,Saskia Rooke,Security Lead,Albury House,Albury House,Kevin Marsh,"Access control, contractor vetting and site risk"
+niall-bracken,Niall Bracken,Night Security / Concierge,Albury House,Albury House,Saskia Rooke,Overnight security coverage
+darren-cole,Darren Cole,Security Officer / Concierge,Albury House,Albury House,Saskia Rooke,"Front and mews posts, contractors and deliveries"
+leah-okafor,Leah Okafor,Security Officer / Concierge,Albury House,Albury House,Saskia Rooke,"Gate, guest verification, arrivals and crowd judgement"
+tom-s-almeida,Tomás Almeida,Security Officer / Concierge,Albury House,Albury House,Saskia Rooke,"Vehicles, loading access and late-night continuity"
+martin-keane,Martin Keane,Chief House Engineer,Albury House,Albury House,Ottilie Marchant,"Building systems, maintenance and contractor permits"
+denzil-pike,Denzil Pike,Maintenance Technician,Albury House,Albury House,Martin Keane,Daily building response and engineering support
+clem-frobisher,Clem Frobisher,Head Gardener,Albury House,Albury House,Ottilie Marchant,Completed Albury garden
+alice-hargreaves,Alice Hargreaves,Assistant Gardener,Albury House,Albury House,Clem Frobisher,Ornamental and productive horticulture
+owen-llewellyn,Owen Llewellyn,Studio Manager / House Engineer,Albury House,Albury House,Ottilie Marchant,"Studio readiness, instruments, files and engineer handoff"
+jamie-fletcher,Jamie Fletcher,Chef de Partie,Albury House,Albury House,Rafael Bellocq / Élodie Martin,"Runs a savoury section, staff food and planned everyday cooking cover; experienced peer to Tolly, reporting to Rafael and Élodie. Birmingham-raised. Started a paid hotel-kitchen apprenticeship at sixteen, then worked through commis and demi-chef de partie posts in busy Midlands hotels before three years as a chef de partie in a London neighbourhood restaurant. His route is nearly ten years of practical kitchen work, rather than Tolly’s recent diploma and single post-graduation restaurant year. Strong on roasting, braising, stocks, ordering and getting a section through a busy service. Plain-spoken, sociable and methodical; writes useful handover notes and dislikes leaving the next shift a mess."
+peter-collins,Peter Collins,Kitchen Porter / Steward,Albury House,Albury House,Rafael Bellocq / Élodie Martin,"Second dedicated porter alongside Dean; receiving, wash-up, kitchen reset and late-service support. From Hounslow. Worked in hotel stewarding and conference kitchens before a long post in a private members’ club. Knows receiving, cleaning schedules, equipment care and how to keep wash-up moving during a full service. Calm, practical and quick to spot damaged kit before someone cuts a hand on it."
+kerry-saunders,Kerry Saunders,Housekeeper,Albury House,Albury House,Mairi Elphinstone,"Guest rooms, occupied bathrooms, arrivals and evening turndown on the housekeeping rota. Reading-raised. Moved from city-hotel housekeeping into serviced apartments and then a London private home. Good at guest-room turns, bathrooms and preparing a room around an arrival time without disturbing occupied neighbouring rooms. Chatty in the staff room and brisk when there is a floor to finish."
+ana-ribeiro,Ana Ribeiro,Housekeeper,Albury House,Albury House,Mairi Elphinstone,"Public rooms, delicate finishes, spa-area cleaning and scheduled evening resets. Grew up near Porto and moved to London in her twenties. Worked in hotel housekeeping before several years in a large family home, learning careful treatment of stone, timber and upholstery. Likes a written handover and is good at noticing a small change in a room without making a drama of it."
+susan-parker,Susan Parker,Household Linen & Laundry Attendant,Albury House,Albury House,Mairi Elphinstone,"Works alongside Denise on bedding, table linen, spa towels, stock and contractor collections; provides staggered and absence cover. From Ealing. Came through commercial laundry finishing and hotel linen rooms before private-house work. Reliable on batch control, pressing, stain assessment and checking contractor returns. Dry humour, patient with trainees and particular about returning things to the shelf they came from."
+daniel-moss,Daniel Moss,House Attendant,Albury House,Albury House,Crispin Vale,"Day and late house service, dining, meeting-room setup and studio hospitality under Crispin and Harjit. Brighton-raised. Started in restaurant service, moved into hotel banqueting and then a private members’ club. Comfortable setting a dinner table, carrying drinks and quietly turning a meeting room around. Warm and observant, with a good memory for how guests take their coffee."
+rebecca-ellis,Rebecca Ellis,Senior Night House Attendant,Albury House,Albury House,Crispin Vale,"Leads hospitality on assigned overnight shifts, handles guest needs and handovers, and escalates to the duty manager; no security command. Leeds-raised. Progressed from hotel reception into night duty supervision at a London boutique hotel, then worked late hospitality shifts in a private residence. Used to arrivals, transport changes, discreet guest requests and deciding what can wait until morning. Clear, friendly and difficult to fluster."
+michael-osei,Michael Osei,Night House Attendant,Albury House,Albury House,Crispin Vale,"Overnight hospitality, agreed late food and drinks, guest assistance and morning handover; works a rota with Rebecca and trained service relief. Raised in Croydon in a Ghanaian-British family. Worked hotel room service and evening restaurant shifts before moving into overnight guest services. Good with late arrivals and simple food service, and keeps a neat shift log. Easy company with an understated sense of humour; enjoys the quieter pace of nights."
+paul-abbott,Paul Abbott,Deputy Security Lead,Albury House,Albury House,Saskia Rooke,"Saskia’s operational deputy; shift supervision, relief planning and liaison with the house duty team. From Essex. Built his career in commercial-site security, then supervisory work at high-end residential buildings and a private estate. Experienced in shift leadership, contractor access and incident reporting. Direct and even-tempered; takes a handover seriously and avoids turning routine work into theatre."
+farah-hussain,Farah Hussain,Security Officer / Concierge,Albury House,Albury House,Saskia Rooke,"House access and concierge shifts, visitor and contractor coordination, and fixed-post relief. Slough-raised. Worked in hotel security and then a large residential development with frequent contractors and visitors. Strong on clear communication and treating unfamiliar guests courteously while checking arrangements. Friendly off duty and precise about recording what actually happened."
+stephen-doyle,Stephen Doyle,Security Officer / Concierge,Albury House,Albury House,Saskia Rooke,"Rotating day/night house-security coverage, access checks and coordination of late arrivals. From Luton. Came through venue security and residential night work before a private-house contract. Accustomed to late finishes, guest transport and calm handovers between teams. Practical and good-humoured, with none of the habit of treating a familiar face as an automatic exception."
+hannah-webb,Hannah Webb,Assistant Engineer / Studio Technician,Albury House,Albury House,Owen Llewellyn,"Session setup and assistance, routine studio and house-AV checks, and scheduled technical cover under Owen; visiting engineers retain project-specific roles. Bristol-raised. Studied audio production, then worked as a studio runner and assistant engineer in London, with additional live-sound shifts. Comfortable with session preparation, microphone setup, patching, editing and orderly file handovers. Quietly enthusiastic about recording and willing to say when a fault needs a more senior pair of hands."

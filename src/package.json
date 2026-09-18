@@ -8,6 +8,7 @@
     "build": "next build",
     "start": "next start",
     "test": "node --import tsx --test tests/*.test.ts",
+    "sync-holdings": "node --import tsx scripts/sync-aw-holdings-directory.mts",
     "sync-data": "node scripts/sync-data.mjs",
     "check-data": "node scripts/sync-data.mjs --check",
     "check": "npm run check-data && npm test && npm run build"

@@ -9,11 +9,16 @@ import {
 } from "@/lib/catalog";
 import {
   describeDataset,
+  getProperty,
+  getStaffMember,
+  listProperties,
   listDatasets,
   listDiaryPatterns,
+  listStaff,
   queryDataset,
   resolveEntity,
   resolveTargetCycle,
+  routeAwIssue,
   selectRosterCandidates,
   selectSocialCommenters,
 } from "@/lib/selectors";
@@ -109,6 +114,64 @@ const handler = createMcpHandler(
       },
       async ({ query, entity_type, limit }) =>
         result(resolveEntity({ query, entityType: entity_type, limit })),
+    );
+
+    server.tool(
+      "list_staff",
+      "Search or page through the 101-person AW Holdings directory (100 employees plus the board chair). Filter by team, work location or reporting line. Returns names, roles and operating remits from the v45 opening snapshot.",
+      {
+        query: z.string().min(1).optional().describe("Search across names, roles, teams, locations, reporting lines and remits."),
+        team: z.string().min(1).optional(),
+        location: z.string().min(1).optional(),
+        reports_to: z.string().min(1).optional(),
+        limit: z.number().int().min(1).max(100).default(20),
+        offset: z.number().int().min(0).default(0),
+      },
+      async ({ query, team, location, reports_to, limit, offset }) =>
+        result(listStaff({ query, team, location, reportsTo: reports_to, limit, offset })),
+    );
+
+    server.tool(
+      "get_staff_member",
+      "Get one AW Holdings staff member by exact staff_id or name. If the identifier is not exact, returns up to ten text matches for disambiguation.",
+      {
+        identifier: z.string().min(1).describe("Exact staff_id or name, such as adam-reiner or Adam Reiner."),
+      },
+      async ({ identifier }) => result(getStaffMember(identifier)),
+    );
+
+    server.tool(
+      "list_properties",
+      "Search or page through the AW property register, including operational homes and offices, AWPI rentals and the historical Marylebone record.",
+      {
+        query: z.string().min(1).optional().describe("Search across names, locations, types, values, management and summaries."),
+        portfolio: z.enum(["Operational", "AWPI rentals", "Historical"]).optional(),
+        status: z.string().min(1).optional(),
+        location: z.string().min(1).optional(),
+        limit: z.number().int().min(1).max(100).default(10),
+        offset: z.number().int().min(0).default(0),
+      },
+      async ({ query, portfolio, status, location, limit, offset }) =>
+        result(listProperties({ query, portfolio, status, location, limit, offset })),
+    );
+
+    server.tool(
+      "get_property",
+      "Get one AW property by exact property_id or name. If the identifier is not exact, returns up to ten text matches for disambiguation.",
+      {
+        identifier: z.string().min(1).describe("Exact property_id or name, such as albury or Albury House."),
+      },
+      async ({ identifier }) => result(getProperty(identifier)),
+    );
+
+    server.tool(
+      "route_aw_issue",
+      "Find the recorded AW Holdings staff owners and properties most relevant to an operational issue. This is text-grounded routing assistance, not invented authority.",
+      {
+        query: z.string().min(1).describe("Issue or request to route, such as press appearance, wardrobe fitting, property maintenance or contract review."),
+        limit: z.number().int().min(1).max(20).default(8),
+      },
+      async ({ query, limit }) => result(routeAwIssue({ query, limit })),
     );
 
     server.tool(

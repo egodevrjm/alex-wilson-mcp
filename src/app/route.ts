@@ -12,6 +12,7 @@ export async function GET(request: Request) {
       transport: "streamable_http",
       mcp_endpoint: `${origin}/api/mcp?key=<private-access-key>`,
       health_endpoint: `${origin}/health`,
+      directory_workbook: `${origin}/directory.xlsx?key=<private-access-key>`,
       datasets: DATASET_IDS.length,
       bundles: BUNDLE_IDS,
       note: "Reference records are not automatic story canon.",

@@ -1,6 +1,7 @@
 import {
   BUNDLES,
   DATASETS,
+  AW_DIRECTORY,
   DIARY_DATASETS,
   ROSTER_DATASETS,
   SOCIAL_DATASETS,
@@ -38,16 +39,17 @@ export const QUERY_LIMIT_MAX = 200;
  * those columns falls back to its own first five headers.
  */
 const COMPACT_PREFERENCES: string[][] = [
-  ["entity_id", "event_id", "award_show_id", "programme_id", "cycle_id", "trigger_id"],
-  ["Name", "display_name", "event_name", "award_show_name", "programme_name", "cycle_name"],
-  ["Primary Lane", "anchor_or_lane", "Legacy Link / Parentage Anchor", "Kind", "kind"],
-  ["Phoenix Hollow Slot", "Default Channel Fit", "Circuit Role", "channel_or_slot"],
+  ["entity_id", "staff_id", "property_id", "event_id", "award_show_id", "programme_id", "cycle_id", "trigger_id"],
+  ["Name", "name", "display_name", "event_name", "award_show_name", "programme_name", "cycle_name"],
+  ["role", "property_type", "Primary Lane", "anchor_or_lane", "Legacy Link / Parentage Anchor", "Kind", "kind"],
+  ["team", "portfolio", "Phoenix Hollow Slot", "Default Channel Fit", "Circuit Role", "channel_or_slot"],
   [
     "Visibility Weight",
     "Speaking Weight",
     "speaking_or_visibility_weight",
     "likelihood",
     "record_status",
+    "location",
   ],
 ];
 
@@ -87,7 +89,7 @@ export function listDatasets(bundle?: BundleId) {
     operating_rules: [
       "Load only the bundle needed for the current task.",
       "CSV rows are universal reference material, not automatic story canon.",
-      "Use entity_id as the permanent identity key.",
+      "Use each dataset's declared primary key as its stable record identity.",
     ],
   };
 }
@@ -189,6 +191,159 @@ export function resolveEntity(input: {
         )
         .map(([accountClass]) => accountClass),
     })),
+  };
+}
+
+const DIRECTORY_LIMIT_MAX = 100;
+
+function directoryMeta() {
+  return {
+    source_workbook: AW_DIRECTORY.workbook,
+    source_workbook_url: "/directory.xlsx?key=<private-access-key>",
+    snapshot_as_of: AW_DIRECTORY.asOf,
+    canon_warning: "Directory records describe the v45 opening state; story scenes can change state but not silently rewrite this reference snapshot.",
+  };
+}
+
+function boundedDirectoryRows(
+  datasetId: "aw_staff" | "aw_properties",
+  input: {
+    query?: string;
+    filters?: Record<string, string | undefined>;
+    limit?: number;
+    offset?: number;
+  },
+) {
+  const query = normalize(input.query);
+  const limit = Math.min(Math.max(input.limit ?? 20, 1), DIRECTORY_LIMIT_MAX);
+  const offset = Math.max(input.offset ?? 0, 0);
+  const filters = Object.entries(input.filters ?? {}).filter((entry): entry is [string, string] => Boolean(entry[1]));
+  const matches = loadDataset(datasetId).filter((row) => {
+    if (query && !searchableText(row).includes(query)) return false;
+    return filters.every(([field, value]) => normalize(row[field]).includes(normalize(value)));
+  });
+  const rows = matches.slice(offset, offset + limit);
+  const nextOffset = offset + rows.length;
+  return {
+    ...directoryMeta(),
+    dataset_id: datasetId,
+    matched: matches.length,
+    returned: rows.length,
+    offset,
+    truncated: nextOffset < matches.length,
+    next_offset: nextOffset < matches.length ? nextOffset : null,
+    rows,
+  };
+}
+
+export function listStaff(input: {
+  query?: string;
+  team?: string;
+  location?: string;
+  reportsTo?: string;
+  limit?: number;
+  offset?: number;
+}) {
+  return boundedDirectoryRows("aw_staff", {
+    query: input.query,
+    filters: {
+      team: input.team,
+      location: input.location,
+      reports_to: input.reportsTo,
+    },
+    limit: input.limit,
+    offset: input.offset,
+  });
+}
+
+export function getStaffMember(identifier: string) {
+  const target = normalize(identifier);
+  const rows = loadDataset("aw_staff");
+  const exact = rows.find(
+    (row) => normalize(row.staff_id) === target || normalize(row.name) === target,
+  );
+  const matches = exact ? [exact] : rows.filter((row) => searchableText(row).includes(target)).slice(0, 10);
+  return {
+    ...directoryMeta(),
+    query: identifier,
+    exact: Boolean(exact),
+    matched: matches.length,
+    staff: matches,
+  };
+}
+
+export function listProperties(input: {
+  query?: string;
+  portfolio?: string;
+  status?: string;
+  location?: string;
+  limit?: number;
+  offset?: number;
+}) {
+  return boundedDirectoryRows("aw_properties", {
+    query: input.query,
+    filters: {
+      portfolio: input.portfolio,
+      status: input.status,
+      location: input.location,
+    },
+    limit: input.limit ?? 10,
+    offset: input.offset,
+  });
+}
+
+export function getProperty(identifier: string) {
+  const target = normalize(identifier);
+  const rows = loadDataset("aw_properties");
+  const exact = rows.find(
+    (row) => normalize(row.property_id) === target || normalize(row.name) === target,
+  );
+  const matches = exact ? [exact] : rows.filter((row) => searchableText(row).includes(target)).slice(0, 10);
+  return {
+    ...directoryMeta(),
+    query: identifier,
+    exact: Boolean(exact),
+    matched: matches.length,
+    properties: matches,
+  };
+}
+
+const ROUTING_STOP_WORDS = new Set([
+  "about", "after", "again", "alex", "from", "have", "into", "need", "please", "should", "that", "their", "there", "this", "with", "would",
+]);
+
+function routingTerms(query: string): string[] {
+  return [...new Set(normalize(query).split(/[^a-z0-9]+/).filter((term) => term.length >= 3 && !ROUTING_STOP_WORDS.has(term)))];
+}
+
+function routingScore(row: DataRow, terms: string[]): number {
+  const text = searchableText(row);
+  return terms.reduce((score, term) => score + (text.includes(term) ? 1 : 0), 0);
+}
+
+export function routeAwIssue(input: { query: string; limit?: number }) {
+  const terms = routingTerms(input.query);
+  const limit = Math.min(Math.max(input.limit ?? 8, 1), 20);
+  const staff = loadDataset("aw_staff")
+    .map((row) => ({ row, score: routingScore(row, terms) }))
+    .filter((entry) => entry.score > 0)
+    .sort((a, b) => b.score - a.score || a.row.name.localeCompare(b.row.name))
+    .slice(0, limit)
+    .map(({ row, score }): Record<string, string | number> => ({ match_score: score, ...row }));
+  const properties = loadDataset("aw_properties")
+    .map((row) => ({ row, score: routingScore(row, terms) }))
+    .filter((entry) => entry.score > 0)
+    .sort((a, b) => b.score - a.score || a.row.name.localeCompare(b.row.name))
+    .slice(0, Math.min(limit, 10))
+    .map(({ row, score }): Record<string, string | number> => ({ match_score: score, ...row }));
+
+  return {
+    ...directoryMeta(),
+    query: input.query,
+    matched_terms: terms,
+    routing_rule: "Matches the issue wording against recorded names, roles, teams, locations, reporting lines, remits and property management notes; it does not invent authority.",
+    staff,
+    properties,
   };
 }
 
