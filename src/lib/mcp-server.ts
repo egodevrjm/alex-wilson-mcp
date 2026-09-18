@@ -118,7 +118,7 @@ const handler = createMcpHandler(
 
     server.tool(
       "list_staff",
-      "Search or page through the 101-person AW Holdings directory (100 employees plus the board chair). Filter by team, work location or reporting line. Returns names, roles and operating remits from the v45 opening snapshot.",
+      "Search or page through the 101-person AW Holdings directory (100 named employees plus the board chair; additional office staff are unnamed). Filter by team, work location or reporting line. Returns names, roles and operating remits from the v45 opening snapshot.",
       {
         query: z.string().min(1).optional().describe("Search across names, roles, teams, locations, reporting lines and remits."),
         team: z.string().min(1).optional(),

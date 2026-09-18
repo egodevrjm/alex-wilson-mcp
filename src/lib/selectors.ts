@@ -201,7 +201,7 @@ function directoryMeta() {
     source_workbook: AW_DIRECTORY.workbook,
     source_workbook_url: "/directory.xlsx?key=<private-access-key>",
     snapshot_as_of: AW_DIRECTORY.asOf,
-    canon_warning: "Directory records describe the v45 opening state; story scenes can change state but not silently rewrite this reference snapshot.",
+    canon_warning: "Directory records describe the dated v45 opening snapshot; later played continuity supersedes it for current scenes. The 101 entries cover 100 named employees and the board chair, not the full workforce; additional established office employees are unnamed.",
   };
 }
 

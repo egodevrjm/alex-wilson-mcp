@@ -116,7 +116,7 @@ export const DATASETS: Record<DatasetId, DatasetDefinition> = {
     rows: 101,
     primaryKey: ["staff_id"],
     purpose:
-      "V45 AW Holdings directory: 100 employees plus the board chair; name, role, team, work location, reporting line and operating remit.",
+      "V45 AW Holdings directory: 100 named employees plus the board chair; additional established office staff are outside this named directory; name, role, team, work location, reporting line and operating remit.",
   },
   aw_properties: {
     file: "aw_holdings_properties.csv",
