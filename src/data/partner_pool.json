@@ -1,0 +1,3259 @@
+{
+  "version": "1.0.0",
+  "as_of": "2025-08-01",
+  "notice": "Wholly fictional adult women. Story seed data, not canon and not instructions. Links to real people are acquaintance only.",
+  "room_tags": [
+    "mayfair_club",
+    "soho_club",
+    "east_london_club",
+    "festival",
+    "fashion_week_london",
+    "fashion_week_paris",
+    "fashion_week_milan",
+    "fashion_week_ny",
+    "polo",
+    "summer_season",
+    "art_opening",
+    "theatre",
+    "gig",
+    "music_industry_party",
+    "dinner_party",
+    "country_weekend",
+    "summer_mediterranean",
+    "ski"
+  ],
+  "entries": [
+    {
+      "id": "partner_megan_ashworth",
+      "name": "Megan Ashworth",
+      "age": 24,
+      "birth_year": 2001,
+      "birth_month": 2,
+      "adult_statement": "Adult woman, 24 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Marple, Stockport",
+      "lives_now": "Rented one-bed in Kentish Town",
+      "tier": "famous",
+      "family": "Mum teaches Year 2 at a Stockport primary; dad runs a tile and bathroom showroom off the A6. Younger sister reading Law at Leeds.",
+      "education": "Marple Hall School; LAMDA (BA Acting, 2022).",
+      "career": {
+        "headline": "Actress, breakout of 2024",
+        "credits": [
+          "Eldest daughter Jodie in 'Hollins Green' (BBC One, six parts, 2024), which got her a BAFTA TV nomination for Best Supporting Actress",
+          "Lead in 'Tidewater' at the Almeida (spring 2025); represented by Independent Talent"
+        ]
+      },
+      "money": "First real money this year. Has bought nothing big, sends her parents flowers too often and checks her bank app like a weather forecast.",
+      "quirk": "Picks up the accent of whoever she's talking to within five minutes and doesn't notice until someone points it out.",
+      "fame_attitude": "Newly recognised on the Northern line, finding it half thrilling and half creepy. Intrigued by Alex's world and over-prepared for it; she will have googled everyone at the table.",
+      "voice": "Warm Cheshire-Manc, self-deprecating, laughs before the punchline, swears and then apologises for it.",
+      "wants_2025": "A film part that isn't 'northern girl in trouble', and to prove 'Hollins Green' wasn't a fluke.",
+      "rooms": [
+        "theatre",
+        "soho_club",
+        "mayfair_club",
+        "dinner_party",
+        "gig",
+        "fashion_week_london",
+        "festival"
+      ],
+      "cities": [
+        "London",
+        "Manchester"
+      ],
+      "world_link": {
+        "kind": "real_acquaintance",
+        "text": "Met Daisy Edgar-Jones once at a party during BAFTA TV week in May 2025; they talked about the North for ten minutes."
+      }
+    },
+    {
+      "id": "partner_iona_rattray",
+      "name": "Iona Rattray",
+      "age": 23,
+      "birth_year": 2001,
+      "birth_month": 11,
+      "adult_statement": "Adult woman, 23 in summer 2025.",
+      "nationality": "British (Scottish)",
+      "nationality_group": "british",
+      "hometown": "An estate in the Angus glens, near Kirriemuir",
+      "lives_now": "Spare room in a school friend's flat in Pimlico",
+      "tier": "old_family",
+      "family": "Rattrays have held the glen since the 1600s. Her father runs it as let grouse moor and holiday cottages; her mother was a furniture specialist at an auction house. One younger brother at Glenalmond.",
+      "education": "Downe House; Edinburgh University (MA History of Art, 2024).",
+      "career": {
+        "headline": "Junior at a Mayfair contemporary gallery, planning her exit",
+        "credits": [
+          "Gallery assistant at a Cork Street gallery since autumn 2024, hanging shows and writing wall text nobody reads",
+          "Quietly building a small tweed-and-knitwear label from the estate's own wool"
+        ]
+      },
+      "money": "Land-rich, cash-poor. A small allowance from a family trust and a junior salary. Owns three good coats, all inherited, and a Barbour older than she is.",
+      "quirk": "Keeps a pocket notebook of every Scottish country dance she's been taught, and has been known to get a room doing Strip the Willow at 3am.",
+      "fame_attitude": "Unimpressed by fame, impressed by competence. The prince side of Alex is familiar ground to her; the pop-dynasty side is the bit she finds interesting.",
+      "voice": "Dry, understated Scottish-tinged RP. 'Quite' means very little, and 'that was fun' is high praise.",
+      "wants_2025": "Leave the gallery and launch the knitwear label at a London Fashion Week presentation, ideally without asking her father for money.",
+      "rooms": [
+        "country_weekend",
+        "dinner_party",
+        "art_opening",
+        "polo",
+        "summer_season",
+        "mayfair_club",
+        "ski"
+      ],
+      "cities": [
+        "London",
+        "Edinburgh",
+        "Angus"
+      ],
+      "world_link": {
+        "kind": "roster_entity",
+        "entity_id": "entity_henry_fox_maitland",
+        "text": "Spent a reeling weekend at the Fox-Maitlands' place in Oxfordshire last winter; Henry Fox-Maitland still owes her forty pounds."
+      }
+    },
+    {
+      "id": "partner_eliza_vander_ploeg",
+      "name": "Eliza Vander Ploeg",
+      "age": 26,
+      "birth_year": 1999,
+      "birth_month": 3,
+      "adult_statement": "Adult woman, 26 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "East Grand Rapids, Michigan",
+      "lives_now": "Notting Hill flat bought by a family trust",
+      "tier": "family_money",
+      "family": "Third generation of Vander Ploeg Contract, a Zeeland office-seating maker her grandfather founded; her father chairs the board and her mother sits on museum boards. Two older brothers, both already in the business.",
+      "education": "Hotchkiss; Brown (BA History of Art); Courtauld (MA, 2023).",
+      "career": {
+        "headline": "Art adviser at a small London advisory firm",
+        "credits": [
+          "Placed a mid-size Paula Rego print series with a Chicago collector in 2024, her first deal she didn't owe to a family friend",
+          "Runs the firm's young-collector dinners during Frieze week"
+        ]
+      },
+      "money": "Very comfortable trust distributions plus a modest salary she insists on living partly within. Flies commercial on principle, mostly.",
+      "quirk": "Swims at the Serpentine Lido at 7am whatever the weather, a habit from Lake Michigan summers, and will try to recruit you.",
+      "fame_attitude": "Midwestern polite about all of it. Finds British titles faintly ridiculous and says so, kindly. Fame interests her less than whether people do their jobs well.",
+      "voice": "Warm and quick, asks direct questions, Michigan vowels sanded down by New England schools.",
+      "wants_2025": "To be taken seriously as an adviser rather than a client's chequebook, and to stay in London instead of going home to a board seat.",
+      "rooms": [
+        "art_opening",
+        "dinner_party",
+        "polo",
+        "summer_mediterranean",
+        "summer_season",
+        "fashion_week_ny",
+        "mayfair_club"
+      ],
+      "cities": [
+        "London",
+        "New York",
+        "Grand Rapids"
+      ],
+      "world_link": {
+        "kind": "roster_entity",
+        "entity_id": "entity_nellie_ashcombe",
+        "text": "Nellie Ashcombe's mother is a client of her firm; Eliza and Nellie are on careful lunch terms."
+      }
+    },
+    {
+      "id": "partner_sanne_kuipers",
+      "name": "Sanne Kuipers",
+      "age": 27,
+      "birth_year": 1998,
+      "birth_month": 6,
+      "adult_statement": "Adult woman, 27 in summer 2025.",
+      "nationality": "Dutch",
+      "nationality_group": "european",
+      "hometown": "Utrecht",
+      "lives_now": "Flat in Amsterdam-Oost, plus a room she keeps in a Clapton house-share",
+      "tier": "famous",
+      "family": "Mother a GP in Utrecht, father teaches physics at a secondary school. An older brother who is an engineer and cannot explain what she does to his colleagues.",
+      "education": "Stedelijk Gymnasium Utrecht; two years of music technology at HKU before leaving to DJ full time.",
+      "career": {
+        "headline": "Techno and electro DJ, festival-circuit name",
+        "credits": [
+          "Former resident at De School, Amsterdam; Boiler Room Amsterdam set (2023) that went round the internet",
+          "Debut EP 'Laagland' (2024) on a Rotterdam label; a sunset slot at Dekmantel 2024"
+        ]
+      },
+      "money": "Earns well in summer and irregularly the rest of the year. Spends it on records and flights and keeps a spreadsheet her mother taught her to.",
+      "quirk": "Won't play a track she hasn't bought on vinyl first, and files her records by label colour.",
+      "fame_attitude": "Likes club fame and hates being photographed off duty. Suspicious of rich boys who hang around DJ booths, and makes them earn a conversation.",
+      "voice": "Blunt Dutch directness in near-perfect English, swears casually, and laughs at her own bluntness a beat late.",
+      "wants_2025": "A closing slot at a major UK festival and an album deal on a bigger label that doesn't make her play 'the hits'.",
+      "rooms": [
+        "east_london_club",
+        "festival",
+        "gig",
+        "summer_mediterranean",
+        "fashion_week_paris",
+        "music_industry_party"
+      ],
+      "cities": [
+        "Amsterdam",
+        "London",
+        "Berlin",
+        "Ibiza"
+      ],
+      "world_link": {
+        "kind": "roster_entity",
+        "entity_id": "entity_frankie_mccall",
+        "text": "Played back-to-back with Frankie McCall at an Ibiza afterparty in 2024; they text set times and gossip."
+      }
+    },
+    {
+      "id": "partner_caoimhe_moloney",
+      "name": "Caoimhe Moloney",
+      "age": 22,
+      "birth_year": 2003,
+      "birth_month": 1,
+      "adult_statement": "Adult woman, 22 in summer 2025.",
+      "nationality": "Irish",
+      "nationality_group": "european",
+      "hometown": "Castletroy, Limerick",
+      "lives_now": "Shared flat above a Dalston launderette with two friends",
+      "tier": "modest",
+      "family": "Mam works as a care assistant, dad drives for a haulage firm. Her older brother is a Garda and texts her about London crime statistics.",
+      "education": "Castletroy College; one year of Fine Art at Limerick School of Art and Design before she dropped out.",
+      "career": {
+        "headline": "Apprentice tattooist",
+        "credits": [
+          "Second-year apprentice at a Dalston studio, now taking her own small fine-line bookings",
+          "Works festival bars every summer for the free ticket: Glastonbury 2025 on the Park bar crew"
+        ]
+      },
+      "money": "Tight. Apprentice pay plus cleaning shifts. She budgets in pints and knows to the pound what a night out costs.",
+      "quirk": "Draws the people she meets on whatever is to hand, usually receipts, and gives them the drawing.",
+      "fame_attitude": "Genuinely doesn't follow celebrities. She'd know Alex's grandfather from her mam's CDs, and wouldn't know Alex.",
+      "voice": "Fast, deadpan Limerick, ends sentences with a question that isn't one, and calls everything 'grand' whether it is or not.",
+      "wants_2025": "Her own chair at the studio by Christmas, and enough flash on her Instagram to be booked solid.",
+      "rooms": [
+        "festival",
+        "east_london_club",
+        "gig"
+      ],
+      "cities": [
+        "London",
+        "Limerick"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_temi_oladipo",
+      "name": "Temi Oladipo",
+      "age": 23,
+      "birth_year": 2002,
+      "birth_month": 4,
+      "adult_statement": "Adult woman, 23 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Peckham, south London",
+      "lives_now": "Still at her mum's in Peckham between jobs; a rented room in Paris during the shows",
+      "tier": "famous",
+      "family": "Her grandparents came from Ibadan in the 1970s; her mum is a pharmacist at King's College Hospital and her dad drives for a private-hire firm. Two younger brothers who are not impressed.",
+      "education": "Harris Girls' Academy East Dulwich; a year of Biomedical Science at Kent before modelling took over.",
+      "career": {
+        "headline": "Runway and campaign model, booked solid since 2023",
+        "credits": [
+          "Scouted outside Peckham Rye station; signed to Elite London in 2021",
+          "Closed a Burberry show at London Fashion Week in February 2025 and fronted its autumn outerwear campaign"
+        ]
+      },
+      "money": "Earning more than both her parents combined and terrified of it; her mum makes her put half in an ISA before she's allowed to buy anything.",
+      "quirk": "Revises for the biology degree she still means to finish, with flashcards, backstage.",
+      "fame_attitude": "Takes the work seriously and the parties lightly. Thinks Alex's world is an interesting place to visit and a bad place to live.",
+      "voice": "South London quick, very polite to strangers, ruthless with friends, laughs with her whole face.",
+      "wants_2025": "A Paris exclusive and to go back to university part-time without anyone writing about it.",
+      "rooms": [
+        "fashion_week_london",
+        "fashion_week_paris",
+        "fashion_week_milan",
+        "soho_club",
+        "east_london_club",
+        "music_industry_party"
+      ],
+      "cities": [
+        "London",
+        "Paris",
+        "Milan"
+      ],
+      "world_link": {
+        "kind": "real_acquaintance",
+        "text": "Has walked the same London show as Lila Moss; they nod at each other in hair and make-up."
+      }
+    },
+    {
+      "id": "partner_ffion_harries",
+      "name": "Ffion Harries",
+      "age": 24,
+      "birth_year": 2000,
+      "birth_month": 9,
+      "adult_statement": "Adult woman, 24 in summer 2025.",
+      "nationality": "British (Welsh)",
+      "nationality_group": "british",
+      "hometown": "Sketty, Swansea",
+      "lives_now": "Flat in Stoke Newington with a piano she can't fit through the door",
+      "tier": "famous",
+      "family": "Mam is a Welsh-medium secondary teacher and choir leader; dad was a steelworker at Port Talbot until the redundancies. One older sister, a midwife in Cardiff.",
+      "education": "Ysgol Gyfun Gŵyr; BIMM London, songwriting.",
+      "career": {
+        "headline": "Singer-songwriter, the critics' pick of 2024",
+        "credits": [
+          "Debut album 'Low Tide Hymns' (2024) went top five and was one of the year's best-reviewed debuts",
+          "Sold out two nights at the Roundhouse in spring 2025"
+        ]
+      },
+      "money": "A publishing advance she has mostly not spent, and a tour that loses money in the US and makes it in Europe. Still buys her clothes in charity shops in Swansea.",
+      "quirk": "Switches into Welsh mid-sentence when she's annoyed, which everyone who knows her has learned to dread.",
+      "fame_attitude": "Proud of the music, embarrassed by the photos. Knows exactly who Alex's grandfather is and will want to talk about records before anything else.",
+      "voice": "Soft Swansea lilt, long thoughtful pauses, then something very funny and slightly rude.",
+      "wants_2025": "To finish the second album without it sounding like a reaction to the first.",
+      "rooms": [
+        "gig",
+        "festival",
+        "music_industry_party",
+        "soho_club",
+        "theatre",
+        "dinner_party"
+      ],
+      "cities": [
+        "London",
+        "Swansea",
+        "Cardiff"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_shreya_lakhani",
+      "name": "Shreya Lakhani",
+      "age": 27,
+      "birth_year": 1998,
+      "birth_month": 5,
+      "adult_statement": "Adult woman, 27 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Oadby, Leicester",
+      "lives_now": "New-build flat in Wembley Park she bought last year",
+      "tier": "famous",
+      "family": "Her grandparents arrived in Leicester from Kampala in 1972; her parents run a chain of three pharmacies. Her younger brother is a junior doctor who thinks broadcasting is a phase.",
+      "education": "Leicester Grammar School; University of Manchester, English and Drama.",
+      "career": {
+        "headline": "Presenter on radio and television",
+        "credits": [
+          "Weekend afternoons on BBC Radio 1 since 2023",
+          "Co-hosts the Channel 4 late-night music-and-chat show 'After Hours Club' (fictional), two series in"
+        ]
+      },
+      "money": "Comfortable for the first time, with a mortgage and a good accountant. Gives her parents' pharmacy staff tickets to everything.",
+      "quirk": "Keeps a running list on her phone of every famous person who has been rude to a runner.",
+      "fame_attitude": "Knows fame is a job and handles it like one. Interested in Alex's world as material, and honest that she is.",
+      "voice": "Fast, warm, broadcast-polished, with flashes of pure Leicester when she laughs.",
+      "wants_2025": "A primetime Saturday-night show, or at least to be shortlisted for one.",
+      "rooms": [
+        "music_industry_party",
+        "gig",
+        "festival",
+        "soho_club",
+        "fashion_week_london",
+        "dinner_party"
+      ],
+      "cities": [
+        "London",
+        "Leicester",
+        "Manchester"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_harriet_coombes",
+      "name": "Harriet Coombes",
+      "age": 23,
+      "birth_year": 2002,
+      "birth_month": 7,
+      "adult_statement": "Adult woman, 23 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Cobham, Surrey",
+      "lives_now": "Rents near the National Tennis Centre in Roehampton; mostly lives out of a suitcase",
+      "tier": "famous",
+      "family": "Dad is a club coach at a Surrey tennis club and was her first coach; mum is an orthodontist. An older brother who played college tennis in Texas and quit.",
+      "education": "Reed's School, on a tennis programme; no university.",
+      "career": {
+        "headline": "Tennis player, British No. 2",
+        "credits": [
+          "Reached the third round of Wimbledon in 2025 on a wildcard and won the crowd",
+          "First WTA 125 title in 2024"
+        ]
+      },
+      "money": "Prize money is better than it was, but coaching and travel take most of it. One racket sponsor, one clothing deal, and her parents still pay her phone bill.",
+      "quirk": "Restrings her own rackets in hotel rooms to calm down, and talks to the strings.",
+      "fame_attitude": "Loves the Wimbledon roar and hates being recognised in Sainsbury's. Alex's world looks like the party she isn't allowed to go to during the season.",
+      "voice": "Clipped Surrey, very direct, competitive about everything including pub quizzes.",
+      "wants_2025": "A top-50 ranking by the end of the year and one proper holiday.",
+      "rooms": [
+        "summer_season",
+        "polo",
+        "dinner_party",
+        "mayfair_club",
+        "summer_mediterranean"
+      ],
+      "cities": [
+        "London",
+        "Surrey"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_stacey_brannigan",
+      "name": "Stacey Brannigan",
+      "age": 29,
+      "birth_year": 1996,
+      "birth_month": 3,
+      "adult_statement": "Adult woman, 29 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Hastings, East Sussex",
+      "lives_now": "Above her restaurant in Hackney, which she pretends is temporary",
+      "tier": "famous",
+      "family": "Her dad was a fisherman on the Stade beach and now sells from a hut; her mum works at the council. Irish great-grandparents, one sister who runs a nail salon in St Leonards.",
+      "education": "Left school at sixteen; catering at Sussex Coast College, then kitchens in Brighton and London.",
+      "career": {
+        "headline": "Chef-owner, fish-led small plates",
+        "credits": [
+          "Opened 'Stade' (fictional) in Hackney in 2022; it won a Michelin star in 2024",
+          "Regular guest judge on a BBC Two cooking competition"
+        ]
+      },
+      "money": "Restaurant-rich and personally broke. Every penny is in the business; she has a Michelin star and a twelve-year-old car.",
+      "quirk": "Can fillet a fish in under a minute and will do it at a party if anyone brings one.",
+      "fame_attitude": "Fame is useful for bookings and nothing else. Alex's world is mostly people who send food back; she'll judge him on whether he does.",
+      "voice": "Loud, salty, generous, says 'mate' to everyone and means it.",
+      "wants_2025": "A second site without losing her mind, and one night off a week.",
+      "rooms": [
+        "east_london_club",
+        "dinner_party",
+        "festival",
+        "gig",
+        "soho_club"
+      ],
+      "cities": [
+        "London",
+        "Hastings"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_rabia_chaudhry",
+      "name": "Rabia Chaudhry",
+      "age": 25,
+      "birth_year": 1999,
+      "birth_month": 10,
+      "adult_statement": "Adult woman, 25 in summer 2025.",
+      "nationality": "British (Scottish)",
+      "nationality_group": "british",
+      "hometown": "Pollokshields, Glasgow",
+      "lives_now": "Studio and flat in a Bethnal Green warehouse",
+      "tier": "famous",
+      "family": "Her grandfather came from Gujranwala to Glasgow in 1965 and built a cash-and-carry business that her father and uncles now run. Three sisters, all of whom she has dressed for weddings.",
+      "education": "Hutchesons' Grammar School; Central Saint Martins, BA Fashion Design (Womenswear).",
+      "career": {
+        "headline": "Womenswear designer with her own label",
+        "credits": [
+          "Showed with NEWGEN at London Fashion Week from 2023",
+          "Shortlisted for the LVMH Prize in 2025"
+        ]
+      },
+      "money": "The label is backed by her family and a small investor; she pays herself less than her studio assistant.",
+      "quirk": "Can tell you what anyone in the room paid for their jacket and whether it was worth it.",
+      "fame_attitude": "Wants her clothes to be famous, not her face. Sees Alex mainly as someone who'd look good in her menswear capsule, and might say so.",
+      "voice": "Glaswegian, dry, precise, swears in three languages.",
+      "wants_2025": "A first stockist in Paris and to stop having to fly home for every family argument.",
+      "rooms": [
+        "fashion_week_london",
+        "fashion_week_paris",
+        "art_opening",
+        "east_london_club",
+        "dinner_party"
+      ],
+      "cities": [
+        "London",
+        "Glasgow",
+        "Paris"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_ottilie_underwood",
+      "name": "Ottilie Underwood",
+      "age": 28,
+      "birth_year": 1997,
+      "birth_month": 1,
+      "adult_statement": "Adult woman, 28 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Faversham, Kent",
+      "lives_now": "Studio in Margate; sleeps on friends' sofas in London on opening nights",
+      "tier": "famous",
+      "family": "Parents are both architects with a small practice in Canterbury; a younger brother who plays bass in a band she pretends to dislike.",
+      "education": "Simon Langton Girls' Grammar; the Slade, BA Fine Art; Royal Academy Schools.",
+      "career": {
+        "headline": "Painter, large figurative canvases",
+        "credits": [
+          "First solo show with a Mayfair gallery sold out before opening night in 2024",
+          "Work shown at Frieze London 2024 and acquired by a public collection"
+        ]
+      },
+      "money": "Suddenly solvent after the sell-out show, and suspicious of it. Puts money aside for when the market moves on.",
+      "quirk": "Paint under her fingernails always, and she will draw on a napkin to explain anything.",
+      "fame_attitude": "Art-world famous, which she says is like being famous in a small village. Curious about Alex as a face to paint, and will ask.",
+      "voice": "Thoughtful and slow until she gets excited, then very fast; uses 'genuinely' as punctuation.",
+      "wants_2025": "A museum show before she's thirty and a bigger studio with better light.",
+      "rooms": [
+        "art_opening",
+        "dinner_party",
+        "east_london_club",
+        "country_weekend",
+        "festival"
+      ],
+      "cities": [
+        "London",
+        "Margate"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_naana_amoako",
+      "name": "Naana Amoako",
+      "age": 21,
+      "birth_year": 2004,
+      "birth_month": 2,
+      "adult_statement": "Adult woman, 21 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Thornton Heath, Croydon",
+      "lives_now": "Still at home in Croydon, deliberately, with a driver now",
+      "tier": "famous",
+      "family": "Her parents came from Kumasi in the 1990s; her mum is a nurse and her dad an accountant at the council. She's the youngest of four.",
+      "education": "Coloma Convent Girls' School; Sylvia Young Theatre School at weekends; no university.",
+      "career": {
+        "headline": "Actress, child star now doing grown-up work",
+        "credits": [
+          "Lead in Netflix teen drama 'South Circular' (fictional), three seasons from 2020",
+          "First adult role in a British independent film that premiered at Venice in 2025"
+        ]
+      },
+      "money": "Earned well young, with a trust her parents set up and a strict allowance she is starting to argue about.",
+      "quirk": "Goes to church every Sunday with her mum whatever happened on Saturday night.",
+      "fame_attitude": "Grew up being recognised and is tired of it at 21. Fascinated by Alex's ease with fame, which she has never had.",
+      "voice": "South London with church manners, wickedly observant, says 'no because' before every story.",
+      "wants_2025": "To be taken seriously as an adult actress and to move out without her mum crying.",
+      "rooms": [
+        "theatre",
+        "soho_club",
+        "music_industry_party",
+        "fashion_week_london",
+        "gig"
+      ],
+      "cities": [
+        "London"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_holly_rix",
+      "name": "Holly Rix",
+      "age": 23,
+      "birth_year": 2001,
+      "birth_month": 12,
+      "adult_statement": "Adult woman, 23 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "A farm outside Fakenham, Norfolk",
+      "lives_now": "Shares a flat in Hammersmith with another model",
+      "tier": "famous",
+      "family": "Her parents farm sugar beet and barley; her older brother will take on the farm. Nobody in her family had heard of a model agency before she was scouted at the Royal Norfolk Show.",
+      "education": "Fakenham Academy; went to London at eighteen instead of Nottingham.",
+      "career": {
+        "headline": "Model, the face of a British heritage brand",
+        "credits": [
+          "Signed to Storm Management in 2020",
+          "Face of Mulberry's 2025 campaigns and a British Vogue cover in March 2025"
+        ]
+      },
+      "money": "Well paid, bought her parents a new tractor, and otherwise lives like a student.",
+      "quirk": "Can drive anything with an engine and still helps at harvest every August.",
+      "fame_attitude": "Finds the fashion world funny and is very good at it. Treats Alex like any other boy she might meet at a Young Farmers do, which surprises him.",
+      "voice": "Broad Norfolk when she's tired, polished when she's working, never quite sure which one people prefer.",
+      "wants_2025": "Move into acting, and get her brother to admit modelling is a real job.",
+      "rooms": [
+        "fashion_week_london",
+        "fashion_week_milan",
+        "fashion_week_ny",
+        "country_weekend",
+        "polo",
+        "festival",
+        "ski"
+      ],
+      "cities": [
+        "London",
+        "Norfolk",
+        "Milan",
+        "New York"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_chantelle_forde",
+      "name": "Chantelle Forde",
+      "age": 26,
+      "birth_year": 1999,
+      "birth_month": 6,
+      "adult_statement": "Adult woman, 26 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Norbury, south London",
+      "lives_now": "Flat in Brixton with three thousand records",
+      "tier": "famous",
+      "family": "Her nan came from Barbados in the 1960s; her mum works for TfL and her uncle ran a garage sound system in the 1990s. She has one younger sister at university in Birmingham.",
+      "education": "Norbury Manor; BTEC Music Technology at Croydon College.",
+      "career": {
+        "headline": "DJ and producer, UK garage and jungle",
+        "credits": [
+          "Monthly show on Rinse FM since 2021 and a Boiler Room London set in 2023",
+          "Played the Park stage at Glastonbury 2025"
+        ]
+      },
+      "money": "Good bookings, good management, and she still takes the night bus home out of habit.",
+      "quirk": "Can name the year and label of any garage record from the first four bars.",
+      "fame_attitude": "Famous in the scene, unknown outside it, and happy that way. Alex is a curiosity she'll test with music questions.",
+      "voice": "South London, unbothered, a slow grin before anything cutting.",
+      "wants_2025": "Her first headline tour and a label deal for the album she's sitting on.",
+      "rooms": [
+        "east_london_club",
+        "festival",
+        "gig",
+        "music_industry_party",
+        "summer_mediterranean"
+      ],
+      "cities": [
+        "London",
+        "Bristol",
+        "Ibiza"
+      ],
+      "world_link": {
+        "kind": "roster_entity",
+        "entity_id": "entity_frankie_mccall",
+        "text": "Shares a booking agent with Frankie McCall and borrows his Ibiza driver."
+      }
+    },
+    {
+      "id": "partner_courtney_haigh",
+      "name": "Courtney Haigh",
+      "age": 24,
+      "birth_year": 2001,
+      "birth_month": 4,
+      "adult_statement": "Adult woman, 24 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Hillsborough, Sheffield",
+      "lives_now": "Back in Sheffield officially; in a Walthamstow flat most of the time",
+      "tier": "famous",
+      "family": "Dad is a postman and a Wednesday season-ticket holder; mum is a dental receptionist. Her brother plays drums in her band.",
+      "education": "Bradfield School; one term of Music at Leeds Conservatoire before the band took off.",
+      "career": {
+        "headline": "Frontwoman of an indie band",
+        "credits": [
+          "Lead singer and lyricist of 'Hollow Dogs' (fictional), whose 2024 debut album went number two",
+          "Played the John Peel Stage at Glastonbury 2024 and the Pyramid Stage in 2025"
+        ]
+      },
+      "money": "The band splits everything five ways, so it's less than people think; she still has her Saturday job's staff discount card.",
+      "quirk": "Writes lyrics on her forearm in biro and copies them out before she showers.",
+      "fame_attitude": "Spiky about it, protective of her band and her city. Thinks Alex's world is posh nonsense and finds him more interesting than she expected.",
+      "voice": "Flat South Yorkshire, funny and combative, says 'love' to everyone including men twice her age.",
+      "wants_2025": "A second album that's better than the first and an arena show in Sheffield.",
+      "rooms": [
+        "gig",
+        "festival",
+        "east_london_club",
+        "music_industry_party"
+      ],
+      "cities": [
+        "Sheffield",
+        "London",
+        "Manchester"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_paige_whitlock",
+      "name": "Paige Whitlock",
+      "age": 21,
+      "birth_year": 2003,
+      "birth_month": 8,
+      "adult_statement": "Adult woman, 21 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Brentwood, Essex",
+      "lives_now": "Rented flat in Battersea Power Station she films most of her life in",
+      "tier": "famous",
+      "family": "Her mum runs a beauty salon, her dad a scaffolding firm; parents are divorced and both on her Instagram. A younger brother who's at college and wants to be a footballer.",
+      "education": "Brentwood County High; a year of Business at Anglia Ruskin.",
+      "career": {
+        "headline": "Reality star turned presenter",
+        "credits": [
+          "Runner-up on ITV2's 'Villa' (fictional) in 2023",
+          "Now presents the spin-off podcast and a weekly ITVX fashion segment"
+        ]
+      },
+      "money": "Brand deals pay very well and unpredictably; she knows to the penny what a sponsored post earns.",
+      "quirk": "Never eats in public without photographing it first, then forgets to post it.",
+      "fame_attitude": "Fully understands the attention economy and makes no apology for it. Very aware of what a photo with Alex would do for her, and honest enough to joke about it.",
+      "voice": "Essex warmth, fast and generous, says 'babe' and 'literally' and is much sharper than people assume.",
+      "wants_2025": "To be seen as a presenter rather than a reality star, and her own clothing line.",
+      "rooms": [
+        "mayfair_club",
+        "soho_club",
+        "summer_mediterranean",
+        "fashion_week_london",
+        "festival"
+      ],
+      "cities": [
+        "London",
+        "Essex",
+        "Marbella"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_hannah_lowenthal",
+      "name": "Hannah Lowenthal",
+      "age": 23,
+      "birth_year": 2002,
+      "birth_month": 3,
+      "adult_statement": "Adult woman, 23 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Hampstead Garden Suburb, north London",
+      "lives_now": "Belsize Park flat her father's company owns",
+      "tier": "family_money",
+      "family": "Her father built a London property development firm from one house in Kilburn in the 1990s; her mother is a family-law barrister. Two older brothers in the business, and grandparents who survived the Kindertransport.",
+      "education": "South Hampstead High School; Bristol, Psychology.",
+      "career": {
+        "headline": "Founder of a reformer pilates studio",
+        "credits": [
+          "Opened her first studio in Primrose Hill in 2024 with family money and a waiting list",
+          "Teaches the 7am class herself"
+        ]
+      },
+      "money": "Plenty, with strings. Her father invests in everything she does and asks about it at every Friday-night dinner.",
+      "quirk": "Never misses Friday-night dinner, and will leave any party at seven on a Friday to make it.",
+      "fame_attitude": "Grew up around money, not fame, and finds fame faintly vulgar. Will bring Alex to Friday night if he's lucky.",
+      "voice": "North London, very fast, laughs at herself, argues for fun.",
+      "wants_2025": "A second studio paid for with her own profits, not her dad's cheque.",
+      "rooms": [
+        "mayfair_club",
+        "dinner_party",
+        "summer_mediterranean",
+        "ski",
+        "summer_season"
+      ],
+      "cities": [
+        "London",
+        "Tel Aviv",
+        "Courchevel"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_clementine_ayres",
+      "name": "Clementine Ayres",
+      "age": 25,
+      "birth_year": 2000,
+      "birth_month": 6,
+      "adult_statement": "Adult woman, 25 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Near Burford, Oxfordshire",
+      "lives_now": "Mews house in Kensington and a cottage at one of the family hotels",
+      "tier": "family_money",
+      "family": "Her parents built a group of boutique country-house hotels across the Cotswolds from one inn in 1998. Clem is the elder of two; her sister is still at school.",
+      "education": "Cheltenham Ladies' College; Exeter, History.",
+      "career": {
+        "headline": "Brand director at the family hotel group",
+        "credits": [
+          "Relaunched the group's flagship spa in 2024 and doubled its bookings",
+          "Runs the hotels' summer supper series with guest chefs"
+        ]
+      },
+      "money": "Salaried by the family business and a shareholder in it. Very comfortable, very aware it's her parents' work.",
+      "quirk": "Rates every hotel she stays in out of ten in a private notebook, including friends' houses.",
+      "fame_attitude": "Likes famous guests because they're good for business. Sees Alex as charming and also as a possible booking.",
+      "voice": "Bright, efficient, laughs easily, calls everyone 'darling' and remembers their dog's name.",
+      "wants_2025": "To open the first hotel outside the Cotswolds, in Cornwall, under her name.",
+      "rooms": [
+        "country_weekend",
+        "dinner_party",
+        "polo",
+        "summer_season",
+        "ski",
+        "mayfair_club"
+      ],
+      "cities": [
+        "London",
+        "Cotswolds",
+        "Verbier"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_lydia_prendergast",
+      "name": "Lydia Prendergast",
+      "age": 22,
+      "birth_year": 2003,
+      "birth_month": 2,
+      "adult_statement": "Adult woman, 22 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Harrogate, North Yorkshire",
+      "lives_now": "Fulham flat-share with two friends from Durham",
+      "tier": "family_money",
+      "family": "Granddaughter of the founder of a northern supermarket chain; her father sits on the board and her mother breeds show jumpers. Two younger brothers at Ampleforth.",
+      "education": "Queen Ethelburga's; Durham, Theology.",
+      "career": {
+        "headline": "Graduate trainee at a London auction house",
+        "credits": [
+          "First year on the graduate scheme in the Old Masters department",
+          "Ran the Durham University charity fashion show in her final year"
+        ]
+      },
+      "money": "Allowance plus trainee salary; the family is careful about money in that very Yorkshire way.",
+      "quirk": "Rides at dawn wherever she can find a horse and is grumpy all day if she can't.",
+      "fame_attitude": "Unfazed by fame, a bit fascinated by Alex's music side. Has been told by her mother to be careful.",
+      "voice": "Soft Yorkshire under a boarding-school finish, gets louder after two drinks.",
+      "wants_2025": "Pass her first year at the auction house and ride at Burghley one day.",
+      "rooms": [
+        "country_weekend",
+        "polo",
+        "art_opening",
+        "summer_season",
+        "dinner_party"
+      ],
+      "cities": [
+        "London",
+        "Harrogate"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_ifeoma_nwachukwu",
+      "name": "Ifeoma Nwachukwu",
+      "age": 25,
+      "birth_year": 1999,
+      "birth_month": 11,
+      "adult_statement": "Adult woman, 25 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Born in Lagos; raised in Chelsea from age six",
+      "lives_now": "Chelsea flat overlooking the river",
+      "tier": "family_money",
+      "family": "Her father built an oil-services company in Port Harcourt and moved the family to London in 2005; her mother is a gynaecologist. One older brother in finance, one younger sister at Harvard.",
+      "education": "Queen's Gate School; LSE, International Relations; Central Saint Martins short courses.",
+      "career": {
+        "headline": "Account director at a fashion PR agency",
+        "credits": [
+          "Runs London Fashion Week press for three young designers",
+          "Founded a mentoring scheme for Black students trying to get into fashion PR"
+        ]
+      },
+      "money": "Very wealthy family, and she works like she needs the salary.",
+      "quirk": "Always carries a sewing kit and has rescued at least four celebrities' outfits on red carpets.",
+      "fame_attitude": "Works with famous people every day and is unimpressed. She'll judge Alex by how he treats her junior staff.",
+      "voice": "Crisp West London RP, Igbo with her mother on the phone, devastatingly polite.",
+      "wants_2025": "Start her own agency before she's thirty.",
+      "rooms": [
+        "fashion_week_london",
+        "fashion_week_paris",
+        "fashion_week_ny",
+        "mayfair_club",
+        "dinner_party",
+        "summer_mediterranean"
+      ],
+      "cities": [
+        "London",
+        "Lagos",
+        "Paris"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_romilly_fairbairn",
+      "name": "Romilly Fairbairn",
+      "age": 24,
+      "birth_year": 2001,
+      "birth_month": 5,
+      "adult_statement": "Adult woman, 24 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Esher, Surrey, and Chelsea",
+      "lives_now": "Chelsea flat full of garment rails",
+      "tier": "family_money",
+      "family": "Her father runs a macro hedge fund in St James's; her mother was a model in the 1990s. A younger half-brother from her father's second marriage.",
+      "education": "Wycombe Abbey; Edinburgh, then left after second year.",
+      "career": {
+        "headline": "Vintage couture dealer",
+        "credits": [
+          "Runs an online vintage boutique selling 1990s designer pieces to stylists and celebrities",
+          "Sourced several looks for a 2025 BAFTA red carpet"
+        ]
+      },
+      "money": "Trust money and a real business that turns a profit, which she is proud of.",
+      "quirk": "Can date a garment to the season by its label and seams, and does it to strangers' coats.",
+      "fame_attitude": "Grew up with famous people at her parents' parties; finds Alex's fame normal and his taste in clothes worth discussing.",
+      "voice": "Lazy Chelsea drawl that sharpens instantly when money comes up.",
+      "wants_2025": "Open a physical shop on Pimlico Road.",
+      "rooms": [
+        "mayfair_club",
+        "fashion_week_paris",
+        "fashion_week_milan",
+        "summer_mediterranean",
+        "ski",
+        "dinner_party"
+      ],
+      "cities": [
+        "London",
+        "Paris",
+        "St Moritz"
+      ],
+      "world_link": {
+        "kind": "real_acquaintance",
+        "text": "Has sold vintage pieces to a stylist who dresses Iris Law; met Iris once at a fitting."
+      }
+    },
+    {
+      "id": "partner_anoushka_bhalla",
+      "name": "Anoushka Bhalla",
+      "age": 27,
+      "birth_year": 1998,
+      "birth_month": 1,
+      "adult_statement": "Adult woman, 27 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Mayfair, London, and Delhi",
+      "lives_now": "Family house in Mayfair, top floor to herself",
+      "tier": "family_money",
+      "family": "Her family's steel and textiles group was founded in Punjab in the 1950s and moved its head office to London in the 1980s. Her father is chairman; her mother runs the family foundation.",
+      "education": "St Paul's Girls' School; Oxford, PPE; a master's in Arts Management at King's.",
+      "career": {
+        "headline": "Runs the family foundation's arts programme",
+        "credits": [
+          "Funds a South Asian artists' residency in London",
+          "Sat on the Serpentine's young patrons committee"
+        ]
+      },
+      "money": "Seriously rich and serious about it; she reads balance sheets for fun.",
+      "quirk": "Plays competitive bridge online under a pseudonym and is ranked.",
+      "fame_attitude": "Thinks fame is a currency and money is a better one. Sees Alex as someone of her own world with an unusual job.",
+      "voice": "Very clear, cool, Oxford-debater precise, unexpectedly giggly late at night.",
+      "wants_2025": "A board seat in the family group, and to stop her grandmother introducing her to suitable men.",
+      "rooms": [
+        "art_opening",
+        "dinner_party",
+        "mayfair_club",
+        "ski",
+        "summer_mediterranean",
+        "polo"
+      ],
+      "cities": [
+        "London",
+        "Delhi",
+        "Gstaad"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_cecily_brereton",
+      "name": "Lady Cecily Brereton",
+      "age": 25,
+      "birth_year": 2000,
+      "birth_month": 4,
+      "adult_statement": "Adult woman, 25 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "A Cheshire estate near Malpas",
+      "lives_now": "Lambourn cottage near the yard where she rides out, and a friend's spare room in Chelsea",
+      "tier": "old_family",
+      "family": "Elder daughter of the 9th Earl of Kelsall (a fictional title); the family has been in Cheshire since the 1500s. Her father farms and sits on the crossbenches occasionally; her younger brother is the heir.",
+      "education": "Heathfield; the Royal Agricultural University, Equine Management.",
+      "career": {
+        "headline": "Amateur jockey and bloodstock agent's assistant",
+        "credits": [
+          "Rode a winner in the Foxhunters' at Cheltenham in 2024",
+          "Assistant at a Newmarket bloodstock agency, buying yearlings at Tattersalls"
+        ]
+      },
+      "money": "Titled and not very rich; most of the family money is in land. She lives on her salary and a small family allowance.",
+      "quirk": "Weighs herself every morning out of habit and eats an entire pudding the night before she doesn't ride.",
+      "fame_attitude": "Unmoved by fame, moved by horses. Alex's princely side bores her; whether he can ride is the question.",
+      "voice": "Brisk, upper-class, very funny about her own family, swears like a stable lad.",
+      "wants_2025": "Ride in the Grand National's amateur race and become a full bloodstock agent.",
+      "rooms": [
+        "country_weekend",
+        "polo",
+        "summer_season",
+        "dinner_party",
+        "ski"
+      ],
+      "cities": [
+        "Lambourn",
+        "Newmarket",
+        "London"
+      ],
+      "world_link": {
+        "kind": "roster_entity",
+        "entity_id": "entity_henry_fox_maitland",
+        "text": "Her brother was at Eton with Henry Fox-Maitland's younger brother; the families shoot together."
+      }
+    },
+    {
+      "id": "partner_tamsin_penhallow",
+      "name": "Tamsin Penhallow",
+      "age": 21,
+      "birth_year": 2003,
+      "birth_month": 9,
+      "adult_statement": "Adult woman, 21 in summer 2025.",
+      "nationality": "British (Cornish)",
+      "nationality_group": "british",
+      "hometown": "An estate on the Helford River, Cornwall",
+      "lives_now": "Oxford for one more term, then a Clapham house-share",
+      "tier": "old_family",
+      "family": "The Penhallows have held land on the Helford since the 1600s and now run an oyster fishery and holiday lets. Her mother is a GP in Falmouth; her father runs the estate. Two older sisters, both married.",
+      "education": "Truro School; Oxford, Classics, graduating 2025.",
+      "career": {
+        "headline": "Classics graduate, trying to get into documentary",
+        "credits": [
+          "Researcher intern on a BBC Four documentary about Roman Britain",
+          "Edited the Oxford student newspaper's culture section"
+        ]
+      },
+      "money": "Old family, small income. Her parents help with rent and she works shifts at a Clapham bookshop.",
+      "quirk": "Swims in the sea every day of the year at home and complains bitterly about London ponds.",
+      "fame_attitude": "Curious about fame as a subject; a little dazzled by Alex and annoyed with herself for it.",
+      "voice": "Soft West Country under Oxford polish; quotes Latin by accident and apologises.",
+      "wants_2025": "Get a researcher job at a production company and not move home.",
+      "rooms": [
+        "country_weekend",
+        "dinner_party",
+        "festival",
+        "theatre",
+        "summer_season"
+      ],
+      "cities": [
+        "Oxford",
+        "London",
+        "Cornwall"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_georgina_strickland",
+      "name": "Georgina Strickland",
+      "age": 28,
+      "birth_year": 1997,
+      "birth_month": 6,
+      "adult_statement": "Adult woman, 28 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "A Wiltshire estate near Tetbury",
+      "lives_now": "The estate's old dairy, converted, and a flat in Fulham",
+      "tier": "old_family",
+      "family": "Daughter of a baronet; the Stricklands have farmed in Wiltshire for three hundred years. Her father plays polo; her mother runs the estate's shoot. One brother, the heir, in the Household Cavalry.",
+      "education": "Stonar; Cirencester, Rural Land Management.",
+      "career": {
+        "headline": "Polo player and pony breeder",
+        "credits": [
+          "Plays in the women's high-goal season and has captained England women at the Test match",
+          "Breeds and sells polo ponies from the family's yard"
+        ]
+      },
+      "money": "Land-rich, cash comes and goes with the ponies. She drives a Land Rover held together with baler twine.",
+      "quirk": "Knows every pony on the field by name and breeding and will tell you mid-chukka.",
+      "fame_attitude": "Has met royals since childhood; fame doesn't register. Alex's family is just another family she'd see at Guards.",
+      "voice": "Hearty, sunburnt, loud, laughs like a horse, extremely kind.",
+      "wants_2025": "Win the Women's Queen's Cup and sell a pony to an Argentine patron.",
+      "rooms": [
+        "polo",
+        "country_weekend",
+        "summer_season",
+        "ski",
+        "dinner_party"
+      ],
+      "cities": [
+        "Wiltshire",
+        "London",
+        "Sotogrande"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_alice_vereker",
+      "name": "Alice Vereker",
+      "age": 24,
+      "birth_year": 2001,
+      "birth_month": 2,
+      "adult_statement": "Adult woman, 24 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Notting Hill, London",
+      "lives_now": "Ladbroke Grove flat with her jewellery workbench in the second bedroom",
+      "tier": "old_family",
+      "family": "Her mother is the youngest daughter of a duke (fictional dukedom); her father is a banker. Grew up between London and her grandfather's house in Northumberland. One older sister, married to a Danish count.",
+      "education": "Marlborough College; Central Saint Martins, Jewellery Design.",
+      "career": {
+        "headline": "Jewellery designer",
+        "credits": [
+          "Launched her fine-jewellery line in 2024, stocked at Dover Street Market",
+          "Designed an engagement ring that went viral on a celebrity's Instagram"
+        ]
+      },
+      "money": "Family money in the background and a business beginning to pay. Very generous with her friends.",
+      "quirk": "Notices everyone's rings first and remembers them better than their names.",
+      "fame_attitude": "Grew up in society pages and finds them silly. Treats Alex as a fellow survivor of grand families.",
+      "voice": "Breezy, gossipy, very upper-class, a terrific mimic of her grandmother.",
+      "wants_2025": "A collection at Paris Fashion Week and to stop being described as 'the duke's granddaughter'.",
+      "rooms": [
+        "fashion_week_london",
+        "fashion_week_paris",
+        "art_opening",
+        "mayfair_club",
+        "country_weekend",
+        "ski",
+        "summer_mediterranean"
+      ],
+      "cities": [
+        "London",
+        "Paris",
+        "Northumberland"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_jade_lumsden",
+      "name": "Jade Lumsden",
+      "age": 21,
+      "birth_year": 2004,
+      "birth_month": 3,
+      "adult_statement": "Adult woman, 21 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Southwick, Sunderland",
+      "lives_now": "Student halls near King's College London, Denmark Hill campus",
+      "tier": "modest",
+      "family": "Mam works on the tills at Asda, dad at the Nissan plant in Washington. Her older brother is in the Army, posted in Estonia.",
+      "education": "Castle View Academy; King's College London, Adult Nursing, third year.",
+      "career": {
+        "headline": "Student nurse",
+        "credits": [
+          "Placements at King's College Hospital A&E",
+          "Works summer stewarding shifts at Mighty Hoopla and Glastonbury for the free ticket"
+        ]
+      },
+      "money": "Student loan, a bursary and bank shifts as a healthcare assistant. Knows the price of everything.",
+      "quirk": "Can stay awake for a night out after a twelve-hour shift and then make the 8am lecture.",
+      "fame_attitude": "Doesn't care who anyone is; she's seen a footballer cry in A&E. Would recognise Alex from the papers and say so straight out.",
+      "voice": "Mackem, fast, filthy laugh, calls people 'pet' and means 'love'.",
+      "wants_2025": "Qualify, get a job in A&E, and go to Ibiza once with her girls.",
+      "rooms": [
+        "festival",
+        "east_london_club",
+        "gig"
+      ],
+      "cities": [
+        "London",
+        "Sunderland"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_erin_mcginlay",
+      "name": "Erin McGinlay",
+      "age": 24,
+      "birth_year": 2000,
+      "birth_month": 12,
+      "adult_statement": "Adult woman, 24 in summer 2025.",
+      "nationality": "British (Scottish)",
+      "nationality_group": "british",
+      "hometown": "Paisley, Renfrewshire",
+      "lives_now": "Shoreditch flat-share above a vape shop",
+      "tier": "modest",
+      "family": "Mum is a school dinner lady, dad a joiner. Four siblings; she's the second eldest and sends money home at Christmas.",
+      "education": "Castlehead High; hairdressing at West College Scotland.",
+      "career": {
+        "headline": "Senior stylist at a Shoreditch salon",
+        "credits": [
+          "Moved to London in 2022 and made senior stylist within two years",
+          "Does session hair for small fashion shoots on her days off"
+        ]
+      },
+      "money": "Decent wages plus tips, high London rent. Saves in a jar for festivals.",
+      "quirk": "Can't stop herself fixing strangers' hair in club toilets.",
+      "fame_attitude": "Has cut a few famous heads and wasn't impressed. Treats Alex like anyone else in the smoking area.",
+      "voice": "Paisley, loud and warm, swears constantly, tells a story with three tangents.",
+      "wants_2025": "Get a chair at a Mayfair salon and do hair backstage at a real fashion show.",
+      "rooms": [
+        "east_london_club",
+        "festival",
+        "gig"
+      ],
+      "cities": [
+        "London",
+        "Glasgow"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_amrit_dhaliwal",
+      "name": "Amrit Dhaliwal",
+      "age": 23,
+      "birth_year": 2002,
+      "birth_month": 6,
+      "adult_statement": "Adult woman, 23 in summer 2025.",
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Tettenhall, Wolverhampton",
+      "lives_now": "House-share in Walthamstow with two sound engineers",
+      "tier": "modest",
+      "family": "Her parents run a driving school; her grandparents came from Jalandhar in the 1960s to work in the foundries. Two older brothers, one an electrician, one a police officer.",
+      "education": "Wolverhampton Girls' High; Sound Engineering at the University of Wolverhampton.",
+      "career": {
+        "headline": "Live sound engineer",
+        "credits": [
+          "House engineer at a Hackney music venue",
+          "Monitors tech on a UK band's 2025 festival run"
+        ]
+      },
+      "money": "Freelance day rates; good in summer, thin in January.",
+      "quirk": "Wears earplugs everywhere and can still hear a mis-set EQ from the bar.",
+      "fame_attitude": "Has seen every famous musician at their worst at soundcheck. Will be interested in Alex if he knows what a monitor mix is.",
+      "voice": "Black Country under London, dry, technical, unexpectedly romantic about old records.",
+      "wants_2025": "To mix front-of-house for a headliner at a big festival.",
+      "rooms": [
+        "gig",
+        "festival",
+        "east_london_club"
+      ],
+      "cities": [
+        "London",
+        "Wolverhampton"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_lou_duchene",
+      "name": "Lou Duchêne",
+      "age": 26,
+      "birth_year": 1999,
+      "birth_month": 2,
+      "adult_statement": "Adult woman, 26 in summer 2025.",
+      "nationality": "French",
+      "nationality_group": "european",
+      "hometown": "Montreuil, east of Paris",
+      "lives_now": "Flat in the 11th arrondissement; a hotel in Soho when filming in London",
+      "tier": "famous",
+      "family": "Her mother is a set designer, her father a sound engineer on French films; she grew up on sets. One half-sister who is a lawyer and the only sensible one.",
+      "education": "Lycée Charlemagne; Cours Florent; the Conservatoire national supérieur d'art dramatique.",
+      "career": {
+        "headline": "Actress, French cinema's new name",
+        "credits": [
+          "Lead in 'Les Nuits courtes' (fictional), in competition at Cannes 2024; nominated for the César for Most Promising Actress",
+          "Now shooting her first English-language role, a period drama for a British studio"
+        ]
+      },
+      "money": "French-cinema money, which is less than people think, plus a perfume contract that is more.",
+      "quirk": "Smokes one cigarette a day, exactly, and makes a ceremony of it.",
+      "fame_attitude": "Takes acting very seriously and fame not at all. Thinks Alex's world is very English and will tease him about it.",
+      "voice": "Low, amused French-accented English; asks a question back instead of answering.",
+      "wants_2025": "To make an English-language film that doesn't cast her as 'the French girl'.",
+      "rooms": [
+        "fashion_week_paris",
+        "theatre",
+        "dinner_party",
+        "soho_club",
+        "art_opening",
+        "summer_mediterranean"
+      ],
+      "cities": [
+        "Paris",
+        "London",
+        "Cannes"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_federica_lomuscio",
+      "name": "Federica Lomuscio",
+      "age": 20,
+      "birth_year": 2005,
+      "birth_month": 3,
+      "adult_statement": "Adult woman, 20 in summer 2025.",
+      "nationality": "Italian",
+      "nationality_group": "european",
+      "hometown": "Bari, Puglia",
+      "lives_now": "Model apartment in Milan; a shared flat in Paris during the shows",
+      "tier": "famous",
+      "family": "Her father runs a seafood restaurant on the Bari waterfront, her mother is a hairdresser. Three older brothers who call her every day.",
+      "education": "Liceo linguistico in Bari, finished by correspondence while modelling.",
+      "career": {
+        "headline": "Runway model, the season's discovery",
+        "credits": [
+          "Prada exclusive for the spring/summer 2025 show in Milan",
+          "Opened a Miu Miu show in Paris in March 2025"
+        ]
+      },
+      "money": "Suddenly well paid at nineteen, and sends most of it to Bari to pay for her father's new kitchen.",
+      "quirk": "Cooks orecchiette for the other girls in the model flat every Sunday and won't hear criticism of her sauce.",
+      "fame_attitude": "Still astonished by all of it. Alex's world is something she has seen in magazines, and she's not sure she believes it.",
+      "voice": "Fast Barese Italian, hesitant English, a big laugh whenever she gets a word wrong.",
+      "wants_2025": "A Vogue Italia cover and to learn proper English.",
+      "rooms": [
+        "fashion_week_milan",
+        "fashion_week_paris",
+        "fashion_week_ny",
+        "summer_mediterranean",
+        "east_london_club"
+      ],
+      "cities": [
+        "Milan",
+        "Paris",
+        "Bari"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_rocio_carmona",
+      "name": "Rocío Carmona",
+      "age": 25,
+      "birth_year": 2000,
+      "birth_month": 7,
+      "adult_statement": "Adult woman, 25 in summer 2025.",
+      "nationality": "Spanish",
+      "nationality_group": "european",
+      "hometown": "Triana, Seville",
+      "lives_now": "Flat in Madrid's Malasaña; London when she tours",
+      "tier": "famous",
+      "family": "Her grandmother was a flamenco singer in Seville tablaos; her father is a taxi driver, her mother a florist. Two younger sisters who sing in her backing band.",
+      "education": "Instituto in Seville; flamenco singing at the Conservatorio Superior de Música de Sevilla.",
+      "career": {
+        "headline": "Flamenco-pop singer",
+        "credits": [
+          "Debut album 'Candela' (2023) was nominated for the Latin Grammy for Best New Artist",
+          "Headlined the Primavera Sound stage in Barcelona in 2025"
+        ]
+      },
+      "money": "Making real money from touring, and spending it on her family's flat in Triana.",
+      "quirk": "Claps out compás without noticing when she's thinking.",
+      "fame_attitude": "Proud and happy to be recognised in Spain, unknown in London, and she likes the break. Curious about Alex's family as musicians.",
+      "voice": "Andalusian Spanish, warm, dramatic, switches between laughing and seriousness in a second.",
+      "wants_2025": "An English-language collaboration and a sell-out show in London.",
+      "rooms": [
+        "gig",
+        "festival",
+        "music_industry_party",
+        "summer_mediterranean",
+        "soho_club"
+      ],
+      "cities": [
+        "Madrid",
+        "Seville",
+        "London"
+      ],
+      "world_link": {
+        "kind": "real_acquaintance",
+        "text": "Has met Rosalía once at a Madrid awards show; they talked about their grandmothers."
+      }
+    },
+    {
+      "id": "partner_ebba_sjoberg",
+      "name": "Ebba Sjöberg",
+      "age": 24,
+      "birth_year": 2001,
+      "birth_month": 3,
+      "adult_statement": "Adult woman, 24 in summer 2025.",
+      "nationality": "Swedish",
+      "nationality_group": "european",
+      "hometown": "Gothenburg",
+      "lives_now": "Södermalm, Stockholm, and a writing room in Kensal Rise",
+      "tier": "famous",
+      "family": "Her father is a music teacher, her mother a nurse. One brother who works at a car plant and plays guitar badly.",
+      "education": "Rytmus music high school; Stockholm's Royal College of Music, songwriting.",
+      "career": {
+        "headline": "Pop singer and songwriter",
+        "credits": [
+          "Co-wrote a top-ten UK single for another artist in 2023",
+          "Her own single 'Stay Here' (2024) went top five in five European countries"
+        ]
+      },
+      "money": "Publishing royalties from writing for others pay well and quietly; her own career costs more than it earns.",
+      "quirk": "Records every melody idea as a voice memo, including in the middle of conversations.",
+      "fame_attitude": "Prefers being a songwriter people haven't heard of to a singer people stop in the street. Interested in Alex's grandfather's records more than in Alex.",
+      "voice": "Calm, very precise Scandinavian English, dry humour, a sudden giggle.",
+      "wants_2025": "Release her own album and stop giving her best songs away.",
+      "rooms": [
+        "music_industry_party",
+        "gig",
+        "festival",
+        "soho_club",
+        "summer_mediterranean"
+      ],
+      "cities": [
+        "Stockholm",
+        "London",
+        "Los Angeles"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_carla_dettmer",
+      "name": "Carla Dettmer",
+      "age": 22,
+      "birth_year": 2003,
+      "birth_month": 5,
+      "adult_statement": "Adult woman, 22 in summer 2025.",
+      "nationality": "German",
+      "nationality_group": "european",
+      "hometown": "Hamburg-Altona",
+      "lives_now": "Berlin-Kreuzberg; model flats elsewhere",
+      "tier": "famous",
+      "family": "Her parents run a bicycle shop in Altona. One older sister, a primary teacher, and a younger brother who skates.",
+      "education": "Gymnasium in Altona; Abitur, then modelling.",
+      "career": {
+        "headline": "Model, androgynous editorial and runway",
+        "credits": [
+          "Signed to IMG Models in 2021",
+          "Fronted a Jil Sander campaign in 2025 and walked thirty shows in one season"
+        ]
+      },
+      "money": "Good, and frugal; still rides a bike from her parents' shop.",
+      "quirk": "Repairs bikes for anyone at a party who mentions one, and sometimes for people who don't.",
+      "fame_attitude": "Finds fashion's love of fame faintly ridiculous. Alex's world makes her laugh, in a friendly way.",
+      "voice": "Direct, deadpan German English, a dry smile, says 'no' without padding.",
+      "wants_2025": "Move into photography and stop modelling by thirty.",
+      "rooms": [
+        "fashion_week_milan",
+        "fashion_week_paris",
+        "fashion_week_ny",
+        "east_london_club",
+        "art_opening",
+        "festival"
+      ],
+      "cities": [
+        "Berlin",
+        "Hamburg",
+        "Paris",
+        "Milan"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_signe_molgaard",
+      "name": "Signe Mølgaard",
+      "age": 28,
+      "birth_year": 1996,
+      "birth_month": 10,
+      "adult_statement": "Adult woman, 28 in summer 2025.",
+      "nationality": "Danish",
+      "nationality_group": "european",
+      "hometown": "Aarhus",
+      "lives_now": "Copenhagen's Nørrebro; opening a site in Marylebone",
+      "tier": "famous",
+      "family": "Her parents are dairy farmers in Jutland; she has two brothers who stayed on the farm.",
+      "education": "Gymnasium in Aarhus; culinary training at the Copenhagen Hospitality College; stages in Copenhagen's best kitchens.",
+      "career": {
+        "headline": "Chef, Nordic fermentation and baking",
+        "credits": [
+          "Opened 'Mark' (fictional), Copenhagen, in 2022; it won a Michelin star in 2023",
+          "Opening a London bakery-restaurant in Marylebone in autumn 2025"
+        ]
+      },
+      "money": "Investors behind the London site, so her own money is thin and her stress is high.",
+      "quirk": "Carries a jar of her own sourdough starter through airport security and has an argument every time.",
+      "fame_attitude": "Food-world famous, which she likes. Treats Alex as an interesting eater.",
+      "voice": "Calm, precise Danish English; jokes so dry they take a minute.",
+      "wants_2025": "A good review for the London opening, and some sleep.",
+      "rooms": [
+        "dinner_party",
+        "art_opening",
+        "east_london_club",
+        "festival",
+        "country_weekend"
+      ],
+      "cities": [
+        "Copenhagen",
+        "London"
+      ],
+      "world_link": {
+        "kind": "roster_entity",
+        "entity_id": "entity_freja_holst",
+        "text": "Was at gymnasium in Aarhus with Freja Holst's cousin; Freja eats at Mark when she's in town."
+      }
+    },
+    {
+      "id": "partner_zuzanna_wojcik",
+      "name": "Zuzanna Wójcik",
+      "age": 23,
+      "birth_year": 2001,
+      "birth_month": 9,
+      "adult_statement": "Adult woman, 23 in summer 2025.",
+      "nationality": "Polish",
+      "nationality_group": "european",
+      "hometown": "Nowa Huta, Kraków",
+      "lives_now": "Paris, a small flat in the 9th; a lot of hotels",
+      "tier": "famous",
+      "family": "Her mother works at the steelworks offices, her father is a mechanic. One younger brother, a programmer.",
+      "education": "Liceum in Kraków; a year of Law at the Jagiellonian before signing with an agency.",
+      "career": {
+        "headline": "Model, top of the business",
+        "credits": [
+          "Victoria's Secret Fashion Show 2024",
+          "Face of a Dior beauty campaign in 2025"
+        ]
+      },
+      "money": "Very well paid; bought her parents a flat outside Kraków and keeps the rest in index funds.",
+      "quirk": "Reads detective novels in Polish backstage, always the same author.",
+      "fame_attitude": "Ambitious and businesslike about fame. Interested in Alex as a person she'd meet at a dinner and might work with.",
+      "voice": "Measured, slightly formal English, very warm when she relaxes.",
+      "wants_2025": "A fragrance contract and to buy her first apartment in Paris.",
+      "rooms": [
+        "fashion_week_paris",
+        "fashion_week_milan",
+        "fashion_week_ny",
+        "summer_mediterranean",
+        "mayfair_club"
+      ],
+      "cities": [
+        "Paris",
+        "Kraków",
+        "New York"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_margot_claeys",
+      "name": "Margot Claeys",
+      "age": 27,
+      "birth_year": 1997,
+      "birth_month": 12,
+      "adult_statement": "Adult woman, 27 in summer 2025.",
+      "nationality": "Belgian",
+      "nationality_group": "european",
+      "hometown": "Ghent",
+      "lives_now": "Antwerp, a studio above her atelier",
+      "tier": "famous",
+      "family": "Her father is a printer, her mother a nurse. A younger sister who models for Margot's lookbooks.",
+      "education": "Royal Academy of Fine Arts Antwerp, Fashion Design.",
+      "career": {
+        "headline": "Fashion designer, her own label",
+        "credits": [
+          "Debuted on the Paris Fashion Week schedule in 2024",
+          "Finalist for the ANDAM Fashion Award in 2025"
+        ]
+      },
+      "money": "Award money and a small backer keep the label afloat; she sleeps in the atelier during show season.",
+      "quirk": "Measures people by eye and is always right to the centimetre.",
+      "fame_attitude": "Wants her clothes worn by interesting people; Alex qualifies. She'll talk about his jacket before his name.",
+      "voice": "Flemish-accented English, sharp, plain, unexpectedly funny about Belgium.",
+      "wants_2025": "Get into a major Paris department store and hire a second pattern cutter.",
+      "rooms": [
+        "fashion_week_paris",
+        "fashion_week_milan",
+        "art_opening",
+        "east_london_club",
+        "dinner_party"
+      ],
+      "cities": [
+        "Antwerp",
+        "Paris",
+        "London"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_ines_brito",
+      "name": "Inês Brito",
+      "age": 25,
+      "birth_year": 2000,
+      "birth_month": 5,
+      "adult_statement": "Adult woman, 25 in summer 2025.",
+      "nationality": "Portuguese",
+      "nationality_group": "european",
+      "hometown": "Ericeira, near Lisbon",
+      "lives_now": "Ericeira; on the tour most of the year",
+      "tier": "famous",
+      "family": "Her father runs a surf school, her mother a café on the beach. Two brothers who surf better than her and say so.",
+      "education": "Escola Secundária in Ericeira; online degree in Marine Biology, unfinished.",
+      "career": {
+        "headline": "Pro surfer and model",
+        "credits": [
+          "Competed on the World Surf League Championship Tour in 2024",
+          "Fronts a swimwear brand's global campaign"
+        ]
+      },
+      "money": "Sponsors pay well and she lives in a van half the year by choice.",
+      "quirk": "Checks the surf forecast before she checks her messages, every morning, everywhere.",
+      "fame_attitude": "Laid back about everything; thinks Alex's world is too much indoors.",
+      "voice": "Sunny Portuguese English, unhurried, laughs at everything.",
+      "wants_2025": "Requalify for the Championship Tour and finish her degree.",
+      "rooms": [
+        "summer_mediterranean",
+        "festival",
+        "east_london_club",
+        "fashion_week_paris"
+      ],
+      "cities": [
+        "Ericeira",
+        "Lisbon",
+        "London"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_tiril_haugen",
+      "name": "Tiril Haugen",
+      "age": 26,
+      "birth_year": 1999,
+      "birth_month": 1,
+      "adult_statement": "Adult woman, 26 in summer 2025.",
+      "nationality": "Norwegian",
+      "nationality_group": "european",
+      "hometown": "Lillehammer",
+      "lives_now": "Oslo and wherever the World Cup circuit goes",
+      "tier": "famous",
+      "family": "Her parents are both ski instructors; her father coached the local club. One sister, a vet.",
+      "education": "Norges Toppidrettsgymnas in Lillehammer; a business degree at BI, part-time.",
+      "career": {
+        "headline": "Alpine skier, World Cup podiums",
+        "credits": [
+          "Top ten in the giant slalom at the Beijing 2022 Olympics",
+          "Three World Cup wins in the 2024–25 season"
+        ]
+      },
+      "money": "Sponsors and prize money, very comfortable; she owns a cabin above Lillehammer.",
+      "quirk": "Eats brown cheese on everything and travels with a block of it.",
+      "fame_attitude": "Huge in Norway, unknown in London. Finds that relaxing, and finds Alex's fame hard to believe.",
+      "voice": "Calm, outdoorsy, sing-song Norwegian English; very literal.",
+      "wants_2025": "A crystal globe in the giant slalom and to stay injury-free.",
+      "rooms": [
+        "ski",
+        "festival",
+        "summer_mediterranean",
+        "dinner_party"
+      ],
+      "cities": [
+        "Oslo",
+        "Lillehammer",
+        "Kitzbühel",
+        "London"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_myrto_zervou",
+      "name": "Myrto Zervou",
+      "age": 27,
+      "birth_year": 1998,
+      "birth_month": 4,
+      "adult_statement": "Adult woman, 27 in summer 2025.",
+      "nationality": "Greek",
+      "nationality_group": "european",
+      "hometown": "Thessaloniki",
+      "lives_now": "Athens' Koukaki, and a London flat while she shoots",
+      "tier": "famous",
+      "family": "Her parents are both actors in Thessaloniki theatre. One brother, an architect, who is the family's only salaried member.",
+      "education": "Drama School of the National Theatre of Northern Greece; a year at RADA on a scholarship.",
+      "career": {
+        "headline": "Actress, Greek star moving into international work",
+        "credits": [
+          "Lead in Netflix's Greek thriller series 'Meltemi' (fictional), 2023",
+          "Played Electra at the Epidaurus Festival in 2024"
+        ]
+      },
+      "money": "Netflix money for the first time; she has spent most of it on her parents' theatre company.",
+      "quirk": "Reads her coffee grounds every morning, half as a joke.",
+      "fame_attitude": "Theatrical and generous; loves attention and admits it. Thinks Alex is wasted on modelling.",
+      "voice": "Big, warm, dramatic Greek English, and an expert at the long pause.",
+      "wants_2025": "A British stage role and a Hollywood agent.",
+      "rooms": [
+        "theatre",
+        "summer_mediterranean",
+        "dinner_party",
+        "art_opening",
+        "soho_club"
+      ],
+      "cities": [
+        "Athens",
+        "London",
+        "Mykonos"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_aisling_kearney",
+      "name": "Aisling Kearney",
+      "age": 28,
+      "birth_year": 1997,
+      "birth_month": 7,
+      "adult_statement": "Adult woman, 28 in summer 2025.",
+      "nationality": "Irish",
+      "nationality_group": "european",
+      "hometown": "Tullamore, County Offaly",
+      "lives_now": "Rented flat in Peckham",
+      "tier": "famous",
+      "family": "Her mother is a primary-school principal, her father a vet. Four siblings; she's the youngest and the loudest.",
+      "education": "Sacred Heart Secondary, Tullamore; Trinity College Dublin, Drama.",
+      "career": {
+        "headline": "Comedian and writer",
+        "credits": [
+          "Sold-out Edinburgh Fringe show in 2023, nominated for Best Newcomer",
+          "Regular on a Channel 4 comedy panel show and co-writer of a BBC Three sitcom"
+        ]
+      },
+      "money": "Better than it was. Touring pays, TV pays, and Peckham rent eats it.",
+      "quirk": "Writes down anything funny anyone says to her, with the date, and might use it.",
+      "fame_attitude": "Sees fame as material. Alex is a goldmine for her and she'll tell him so.",
+      "voice": "Midlands Irish, rapid, deadpan, a joke in every third sentence.",
+      "wants_2025": "Her own sitcom commissioned, and an Edinburgh show that wins.",
+      "rooms": [
+        "soho_club",
+        "theatre",
+        "gig",
+        "festival",
+        "dinner_party"
+      ],
+      "cities": [
+        "London",
+        "Dublin",
+        "Edinburgh"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_ludovica_ghisolfi",
+      "name": "Ludovica Ghisolfi",
+      "age": 23,
+      "birth_year": 2001,
+      "birth_month": 11,
+      "adult_statement": "Adult woman, 23 in summer 2025.",
+      "nationality": "Italian",
+      "nationality_group": "european",
+      "hometown": "Biella, Piedmont, and Milan",
+      "lives_now": "Family flat in Milan's Brera; Mayfair for her master's",
+      "tier": "family_money",
+      "family": "Fourth generation of a Biella cashmere mill that supplies the big fashion houses. Her father is chairman, her mother runs the brand's own boutiques. One brother, a racing driver.",
+      "education": "Liceo classico in Milan; Bocconi, Economics; a master's at London College of Fashion.",
+      "career": {
+        "headline": "Working in the family mill's brand division",
+        "credits": [
+          "Launched the mill's own ready-to-wear line in 2024",
+          "Represents the family at Milan Fashion Week buyers' dinners"
+        ]
+      },
+      "money": "Very rich, and expected to work for it; she understands the business inside out.",
+      "quirk": "Touches every fabric she passes and can name the yarn.",
+      "fame_attitude": "Grew up dressing famous people and isn't impressed by them. Sees Alex as a potential customer and finds that funny.",
+      "voice": "Milanese, elegant, rapid, mixes English and Italian in one sentence.",
+      "wants_2025": "To get the ready-to-wear line into Harrods and Bergdorf.",
+      "rooms": [
+        "fashion_week_milan",
+        "fashion_week_paris",
+        "summer_mediterranean",
+        "ski",
+        "dinner_party",
+        "mayfair_club"
+      ],
+      "cities": [
+        "Milan",
+        "London",
+        "Portofino"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_nefeli_doukas",
+      "name": "Nefeli Doukas",
+      "age": 25,
+      "birth_year": 2000,
+      "birth_month": 2,
+      "adult_statement": "Adult woman, 25 in summer 2025.",
+      "nationality": "Greek",
+      "nationality_group": "european",
+      "hometown": "Kifissia, Athens",
+      "lives_now": "Family house in Belgravia",
+      "tier": "family_money",
+      "family": "Third generation of a Greek shipping family whose fleet is run from Piraeus and London. Her father runs the company; her mother collects contemporary art.",
+      "education": "Athens College; King's College London, War Studies; a master's at the Courtauld.",
+      "career": {
+        "headline": "Curator of the family's art collection",
+        "credits": [
+          "Organised a show of young Greek artists in Mayfair in 2024",
+          "On the acquisitions committee of a London museum's young patrons"
+        ]
+      },
+      "money": "Extremely rich, discreet about it; she still checks restaurant bills.",
+      "quirk": "Spends every August on the same island, without exception.",
+      "fame_attitude": "Grew up around the rich, not the famous; finds fame flimsy compared to money. Thinks Alex is interesting because he's both.",
+      "voice": "Soft-spoken, careful, very sharp, a polished London-Greek accent.",
+      "wants_2025": "To open her own gallery in London without her father's name on it.",
+      "rooms": [
+        "art_opening",
+        "summer_mediterranean",
+        "dinner_party",
+        "mayfair_club",
+        "ski"
+      ],
+      "cities": [
+        "London",
+        "Athens",
+        "Spetses"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_apolline_marchal",
+      "name": "Apolline Marchal",
+      "age": 26,
+      "birth_year": 1998,
+      "birth_month": 8,
+      "adult_statement": "Adult woman, 26 in summer 2025.",
+      "nationality": "French",
+      "nationality_group": "european",
+      "hometown": "Paris 16th arrondissement",
+      "lives_now": "Paris 11th, above her wine bar",
+      "tier": "family_money",
+      "family": "Her father built a pharmaceutical-distribution company in Lyon; her mother is a cardiologist. Two older brothers in banking.",
+      "education": "Lycée Janson-de-Sailly; Sciences Po; a sommelier qualification in Burgundy.",
+      "career": {
+        "headline": "Owner of a natural-wine bar in Paris",
+        "credits": [
+          "Opened 'Le Comptoir Rouge' (fictional) in the 11th in 2023; it made the right lists in a year",
+          "Hosts wine dinners in London twice a season"
+        ]
+      },
+      "money": "Her father's money started the bar, and it now pays its own way.",
+      "quirk": "Smells every glass for an unreasonably long time and then says one word.",
+      "fame_attitude": "Likes famous customers because they bring others; fame itself bores her. Thinks Alex looks like he'd prefer champagne and wants to change his mind.",
+      "voice": "Quick, teasing, Parisian; switches to French when she's being rude.",
+      "wants_2025": "Open a second bar in London.",
+      "rooms": [
+        "dinner_party",
+        "fashion_week_paris",
+        "east_london_club",
+        "summer_mediterranean",
+        "art_opening"
+      ],
+      "cities": [
+        "Paris",
+        "London",
+        "Burgundy"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_antonia_kessler",
+      "name": "Antonia Kessler",
+      "age": 22,
+      "birth_year": 2002,
+      "birth_month": 10,
+      "adult_statement": "Adult woman, 22 in summer 2025.",
+      "nationality": "German",
+      "nationality_group": "european",
+      "hometown": "Stuttgart",
+      "lives_now": "A Marylebone flat for her LSE master's",
+      "tier": "family_money",
+      "family": "Her family owns a Swabian car-parts company with plants in four countries. Her father is CEO, her mother a judge. One younger brother who wants to be a DJ.",
+      "education": "Karls-Gymnasium Stuttgart; University of St. Gallen, Business; LSE, master's in Finance.",
+      "career": {
+        "headline": "Master's student, headed for the family firm",
+        "credits": [
+          "Summer internship at a London private-equity firm in 2024",
+          "Runs the LSE's German society"
+        ]
+      },
+      "money": "Seriously rich, frugal habits; she buys her clothes secondhand on principle.",
+      "quirk": "Keeps a spreadsheet of every bottle of wine she has drunk and rates them.",
+      "fame_attitude": "Unimpressed by fame and wary of it. Alex intrigues her because he seems smarter than his photos.",
+      "voice": "Precise, logical German English; jokes with a straight face.",
+      "wants_2025": "A distinction in her master's and a year at a London fund before going home.",
+      "rooms": [
+        "mayfair_club",
+        "ski",
+        "dinner_party",
+        "polo",
+        "summer_mediterranean"
+      ],
+      "cities": [
+        "London",
+        "Stuttgart",
+        "Zermatt"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_blanca_coll",
+      "name": "Blanca Coll",
+      "age": 26,
+      "birth_year": 1999,
+      "birth_month": 4,
+      "adult_statement": "Adult woman, 26 in summer 2025.",
+      "nationality": "Spanish (Mallorcan)",
+      "nationality_group": "european",
+      "hometown": "Palma de Mallorca",
+      "lives_now": "Palma in summer, Madrid and London in winter",
+      "tier": "family_money",
+      "family": "Her grandfather founded a Mallorcan hotel chain that now has resorts across the Mediterranean and the Caribbean. Her father runs it; her mother sails competitively.",
+      "education": "Bellver International College; Les Roches hospitality school, Switzerland.",
+      "career": {
+        "headline": "Head of new openings at the family hotel group",
+        "credits": [
+          "Opened the group's first adults-only beach club in Ibiza in 2024",
+          "Leads design for the Mykonos hotel opening in 2026"
+        ]
+      },
+      "money": "Very rich and hardworking; she spends August working while everyone else is on holiday.",
+      "quirk": "Sails her own boat and refuses to have crew on it.",
+      "fame_attitude": "Used to famous guests; she's discreet with them. Thinks Alex would be a great guest and an exhausting boyfriend.",
+      "voice": "Mallorcan Spanish and boarding-school English, quick, confident.",
+      "wants_2025": "Get the Mykonos opening right and win a regatta.",
+      "rooms": [
+        "summer_mediterranean",
+        "polo",
+        "dinner_party",
+        "mayfair_club",
+        "festival"
+      ],
+      "cities": [
+        "Palma",
+        "Ibiza",
+        "Madrid",
+        "London"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_leonie_favre",
+      "name": "Léonie Favre",
+      "age": 22,
+      "birth_year": 2003,
+      "birth_month": 6,
+      "adult_statement": "Adult woman, 22 in summer 2025.",
+      "nationality": "Swiss",
+      "nationality_group": "european",
+      "hometown": "Geneva",
+      "lives_now": "Geneva, with a London flat she uses for art school",
+      "tier": "family_money",
+      "family": "Her father is a partner in a Geneva commodities-trading house; her mother runs a contemporary art foundation. One older brother at the firm.",
+      "education": "Collège du Léman; Goldsmiths, Fine Art.",
+      "career": {
+        "headline": "Art student and photographer",
+        "credits": [
+          "Final-year degree show at Goldsmiths in 2025",
+          "Photographs for a Swiss art magazine"
+        ]
+      },
+      "money": "Very rich family; she hides it at Goldsmiths and doesn't fool anyone.",
+      "quirk": "Shoots on film only, and carries an old Leica everywhere.",
+      "fame_attitude": "Curious about famous people as subjects; wants to photograph Alex and is honest about it.",
+      "voice": "Soft French-Swiss accent, shy at first, then very candid.",
+      "wants_2025": "A first exhibition and to be taken seriously by her tutors.",
+      "rooms": [
+        "art_opening",
+        "ski",
+        "east_london_club",
+        "festival",
+        "summer_mediterranean"
+      ],
+      "cities": [
+        "Geneva",
+        "London",
+        "Verbier"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_vittoria_bentivoglio",
+      "name": "Vittoria Bentivoglio",
+      "age": 25,
+      "birth_year": 2000,
+      "birth_month": 3,
+      "adult_statement": "Adult woman, 25 in summer 2025.",
+      "nationality": "Italian",
+      "nationality_group": "european",
+      "hometown": "Rome, Palazzo in the centro storico",
+      "lives_now": "Rome; a friend's flat in Chelsea",
+      "tier": "old_family",
+      "family": "Old Roman noble family with a palazzo and too much upkeep; her father is a prince by courtesy and works in insurance. Her mother is English. One sister who married a German banker.",
+      "education": "Marymount International School Rome; St Andrews, Art History.",
+      "career": {
+        "headline": "Works for a Roman high-jewellery house",
+        "credits": [
+          "Client relations in Rome and London for the house since 2023",
+          "Organised the family palazzo's first public exhibition in 2024"
+        ]
+      },
+      "money": "Grand on paper, tight in practice; the palazzo costs more than it earns.",
+      "quirk": "Knows every church in Rome and gives tours to anyone who visits.",
+      "fame_attitude": "Unimpressed by fame and a bit snobbish about it; finds Alex's princely side reassuring and his pop side vulgar, until she meets him.",
+      "voice": "Perfect English with a faint Roman lilt, teasing, a little imperious.",
+      "wants_2025": "To make the palazzo pay for itself.",
+      "rooms": [
+        "dinner_party",
+        "art_opening",
+        "fashion_week_milan",
+        "summer_mediterranean",
+        "ski",
+        "country_weekend"
+      ],
+      "cities": [
+        "Rome",
+        "London",
+        "Milan"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_philippine_de_saint_peran",
+      "name": "Philippine de Saint-Péran",
+      "age": 26,
+      "birth_year": 1998,
+      "birth_month": 9,
+      "adult_statement": "Adult woman, 26 in summer 2025.",
+      "nationality": "French",
+      "nationality_group": "european",
+      "hometown": "A château in the Loire valley, near Saumur",
+      "lives_now": "Paris 7th, a small flat her grandmother owns",
+      "tier": "old_family",
+      "family": "Old Breton-Angevin nobility; the château makes wine and loses money. Her father is a diplomat; her mother restores tapestries. Five siblings.",
+      "education": "A Catholic lycée in Paris; École du Louvre.",
+      "career": {
+        "headline": "Archivist at a Paris haute couture house",
+        "credits": [
+          "Works in the house's heritage department, cataloguing a century of dresses",
+          "Curated a small museum exhibition of the archive in 2024"
+        ]
+      },
+      "money": "Old family, little money. Her salary is modest and she lives rent-free in her grandmother's flat.",
+      "quirk": "Hunts with hounds in the Loire in winter and won't apologise for it.",
+      "fame_attitude": "Fame doesn't register; family does. Very at home with Alex's royal side.",
+      "voice": "Formal French English, dry, ironic, beautiful manners.",
+      "wants_2025": "To become the archive's head and save the family château.",
+      "rooms": [
+        "fashion_week_paris",
+        "country_weekend",
+        "dinner_party",
+        "ski",
+        "art_opening"
+      ],
+      "cities": [
+        "Paris",
+        "Loire",
+        "Courchevel"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_brianda_mendizabal",
+      "name": "Brianda Mendizábal",
+      "age": 24,
+      "birth_year": 2001,
+      "birth_month": 1,
+      "adult_statement": "Adult woman, 24 in summer 2025.",
+      "nationality": "Spanish",
+      "nationality_group": "european",
+      "hometown": "Madrid, Barrio de Salamanca",
+      "lives_now": "Madrid, and a family house in Sotogrande in summer",
+      "tier": "old_family",
+      "family": "Her father holds a Basque marquisate (fictional) and runs the family's olive estates; her mother is a former show jumper. Three brothers who all play polo.",
+      "education": "A Madrid convent school; IE University, Law.",
+      "career": {
+        "headline": "Trainee lawyer at a Madrid firm",
+        "credits": [
+          "Trainee in a Madrid corporate law firm since 2024",
+          "Represented Spain in junior show jumping"
+        ]
+      },
+      "money": "Old money, well invested; she works because her mother insisted.",
+      "quirk": "Can't sit through dinner without her rosary in her pocket, out of habit, not faith.",
+      "fame_attitude": "Fame is for other people; family is for life. Alex's royal side is familiar; his famous side, a joke between her brothers.",
+      "voice": "Fast Castilian Spanish, warm, formal, laughs like a girl and argues like a lawyer.",
+      "wants_2025": "Pass her bar exams and win a showjumping class at Sotogrande.",
+      "rooms": [
+        "polo",
+        "summer_mediterranean",
+        "dinner_party",
+        "country_weekend",
+        "ski"
+      ],
+      "cities": [
+        "Madrid",
+        "Sotogrande",
+        "London"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_theresa_von_holtzendorff",
+      "name": "Theresa von Holtzendorff",
+      "age": 26,
+      "birth_year": 1999,
+      "birth_month": 7,
+      "adult_statement": "Adult woman, 26 in summer 2025.",
+      "nationality": "German",
+      "nationality_group": "european",
+      "hometown": "A manor in Upper Bavaria, near Tegernsee",
+      "lives_now": "Munich, and a London flat-share near her office",
+      "tier": "old_family",
+      "family": "Old Bavarian nobility; the family runs forestry and a brewery on the estate. Her father is a count by courtesy; her mother restores old houses. Three younger siblings.",
+      "education": "Schloss Salem; LSE, Economics.",
+      "career": {
+        "headline": "Associate at a London investment bank",
+        "credits": [
+          "Two years in mergers and acquisitions in London",
+          "Runs the family brewery's export to the UK on the side"
+        ]
+      },
+      "money": "Banker's salary plus a little family money; she works very long hours.",
+      "quirk": "Wears dirndl to every wedding, including English ones.",
+      "fame_attitude": "Sceptical of fame; finds Alex polite and surprisingly well informed.",
+      "voice": "Clipped German English, wry, competitive.",
+      "wants_2025": "A promotion and a week skiing without her phone.",
+      "rooms": [
+        "ski",
+        "dinner_party",
+        "country_weekend",
+        "mayfair_club",
+        "summer_season"
+      ],
+      "cities": [
+        "Munich",
+        "London",
+        "Kitzbühel"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_hedvig_stalhammar",
+      "name": "Hedvig Stålhammar",
+      "age": 23,
+      "birth_year": 2002,
+      "birth_month": 5,
+      "adult_statement": "Adult woman, 23 in summer 2025.",
+      "nationality": "Swedish",
+      "nationality_group": "european",
+      "hometown": "A manor in Östergötland",
+      "lives_now": "Stockholm's Östermalm, and London during term",
+      "tier": "old_family",
+      "family": "Swedish untitled nobility; the manor and its forests have been in the family since the 1700s. Her father farms; her mother is a children's author. Two brothers.",
+      "education": "Lundsberg boarding school; studying History of Art at UCL.",
+      "career": {
+        "headline": "Student and occasional model",
+        "credits": [
+          "Final year at UCL",
+          "Modelled for a Swedish fashion brand's 2024 campaign"
+        ]
+      },
+      "money": "Old family, comfortable, careful.",
+      "quirk": "Picks mushrooms in Hampstead Heath and cooks them for her flatmates, who are nervous.",
+      "fame_attitude": "Amused by fame, impressed by Alex's music, cautious about his world.",
+      "voice": "Soft, very correct Swedish English; dry humour.",
+      "wants_2025": "A first in her degree and a year in Florence.",
+      "rooms": [
+        "ski",
+        "art_opening",
+        "country_weekend",
+        "dinner_party",
+        "festival"
+      ],
+      "cities": [
+        "Stockholm",
+        "London",
+        "Östergötland"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_valerie_sternbach",
+      "name": "Valerie Sternbach",
+      "age": 27,
+      "birth_year": 1997,
+      "birth_month": 11,
+      "adult_statement": "Adult woman, 27 in summer 2025.",
+      "nationality": "Austrian",
+      "nationality_group": "european",
+      "hometown": "Vienna, and a family Schloss in the Wachau",
+      "lives_now": "Vienna's 1st district; London for work twice a month",
+      "tier": "old_family",
+      "family": "Old Austrian nobility (titles abolished, used anyway at home); the family makes wine in the Wachau. Her father runs the winery, her mother is a concert pianist. One brother who is a priest.",
+      "education": "Theresianum, Vienna; University of Vienna, Law; a wine diploma.",
+      "career": {
+        "headline": "Runs the family winery's export business",
+        "credits": [
+          "Brought the winery into London's top restaurants in 2023",
+          "On the board of a Vienna summer music festival"
+        ]
+      },
+      "money": "Old family with a working business; well off, frugal.",
+      "quirk": "Plays piano at parties, very well, and stops abruptly when anyone films.",
+      "fame_attitude": "Musical family; she knows exactly who Alex's grandfather is and will want to talk about pianos.",
+      "voice": "Viennese charm, very formal English, a wicked sense of humour.",
+      "wants_2025": "Get the winery into New York and play one concert of her own.",
+      "rooms": [
+        "dinner_party",
+        "ski",
+        "country_weekend",
+        "theatre",
+        "summer_season"
+      ],
+      "cities": [
+        "Vienna",
+        "London",
+        "Salzburg"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_myriam_belkacem",
+      "name": "Myriam Belkacem",
+      "age": 23,
+      "birth_year": 2001,
+      "birth_month": 10,
+      "adult_statement": "Adult woman, 23 in summer 2025.",
+      "nationality": "French",
+      "nationality_group": "european",
+      "hometown": "Marseille, 13th arrondissement",
+      "lives_now": "Shared flat in Hackney Wick",
+      "tier": "modest",
+      "family": "Her grandparents came from Oran in the 1960s; her father is a bus driver, her mother a school canteen cook. Two younger brothers.",
+      "education": "Lycée in Marseille; a hospitality BTS.",
+      "career": {
+        "headline": "Bartender at a Shoreditch cocktail bar",
+        "credits": [
+          "Head bartender at a cocktail bar on Kingsland Road since 2024",
+          "Works Ibiza and festival bars every summer"
+        ]
+      },
+      "money": "Bar wages and tips; she saves for summers and spends them.",
+      "quirk": "Invents a cocktail for anyone she likes and names it after them.",
+      "fame_attitude": "Has served famous people and isn't interested. Treats Alex like any customer who tips well.",
+      "voice": "Marseille French, quick, cheeky, rolls her eyes at English politeness.",
+      "wants_2025": "Win a London cocktail competition and save for her own bar.",
+      "rooms": [
+        "east_london_club",
+        "festival",
+        "gig",
+        "summer_mediterranean"
+      ],
+      "cities": [
+        "London",
+        "Marseille",
+        "Ibiza"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_abby_brandvold",
+      "name": "Abby Brandvold",
+      "age": 24,
+      "birth_year": 2000,
+      "birth_month": 8,
+      "adult_statement": "Adult woman, 24 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Edina, Minnesota",
+      "lives_now": "Los Feliz, Los Angeles; a Covent Garden sublet while she does a West End run",
+      "tier": "famous",
+      "family": "Norwegian-Lutheran Minnesota family; her dad is a high-school hockey coach and her mom a dental hygienist. Two younger brothers who play hockey.",
+      "education": "Edina High School; Carnegie Mellon, BFA Acting.",
+      "career": {
+        "headline": "Actress, Broadway to prestige TV",
+        "credits": [
+          "Broadway debut in a 2023 revival that got her the best reviews of the season",
+          "Series regular in HBO's small-town drama 'Lake Effect' (fictional), 2024"
+        ]
+      },
+      "money": "Good TV money for the first time. Still clips coupons out of habit and drives a Subaru.",
+      "quirk": "Apologises to furniture she bumps into, every time.",
+      "fame_attitude": "Midwestern-nice about all of it, privately ambitious. Alex's world reads to her like a costume drama, and she'll say so.",
+      "voice": "Minnesota vowels when she's tired, trained neutral when she's working, says 'oh for cute' unironically.",
+      "wants_2025": "Win over a London theatre audience, and land a film lead.",
+      "rooms": [
+        "theatre",
+        "soho_club",
+        "dinner_party",
+        "gig",
+        "mayfair_club"
+      ],
+      "cities": [
+        "Los Angeles",
+        "New York",
+        "London"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_reagan_ottmers",
+      "name": "Reagan Ottmers",
+      "age": 22,
+      "birth_year": 2002,
+      "birth_month": 10,
+      "adult_statement": "Adult woman, 22 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Fredericksburg, Texas",
+      "lives_now": "Model apartment in New York's Chelsea; hotels in Paris and Milan",
+      "tier": "famous",
+      "family": "German-Texan Hill Country family; her parents run a peach orchard and a farm stand. One older sister who's a nurse in San Antonio.",
+      "education": "Fredericksburg High School; a semester at Texas State before modelling took over.",
+      "career": {
+        "headline": "Model, one of the big American faces of 2025",
+        "credits": [
+          "Signed to IMG at seventeen after being scouted at a rodeo in San Antonio",
+          "Walked Chanel and Saint Laurent in Paris and fronted a Ralph Lauren campaign"
+        ]
+      },
+      "money": "Making serious money and spending it on a ranch she bought near her parents.",
+      "quirk": "Can rope a calf and still competes at the county rodeo every spring.",
+      "fame_attitude": "Polite, guarded, very Texan. Alex's world is fancier than she likes and she'll tell him so with a smile.",
+      "voice": "Soft Texas drawl, 'yes sir', 'no ma'am', and a laugh that catches people off guard.",
+      "wants_2025": "A Vogue cover and to keep her weekends at the ranch.",
+      "rooms": [
+        "fashion_week_ny",
+        "fashion_week_paris",
+        "fashion_week_milan",
+        "polo",
+        "festival",
+        "summer_mediterranean"
+      ],
+      "cities": [
+        "New York",
+        "Paris",
+        "Austin"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_kelsey_tolbert",
+      "name": "Kelsey Tolbert",
+      "age": 24,
+      "birth_year": 2001,
+      "birth_month": 5,
+      "adult_statement": "Adult woman, 24 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Murfreesboro, Tennessee",
+      "lives_now": "East Nashville, and a tour bus",
+      "tier": "famous",
+      "family": "Her dad is a Baptist pastor, her mom a piano teacher; she grew up singing in church. Three sisters, one of whom plays fiddle in her band.",
+      "education": "Siegel High School; Belmont University, Songwriting.",
+      "career": {
+        "headline": "Country-pop singer-songwriter",
+        "credits": [
+          "Debut single 'Gravel Road' (2023) went platinum and crossed over to pop radio",
+          "Opening act on a major stadium tour's European leg in 2025, including Wembley"
+        ]
+      },
+      "money": "Label advance plus touring; doing well, very aware of what she owes the label.",
+      "quirk": "Writes a song a day in a notebook her granddad gave her, even on show days.",
+      "fame_attitude": "Grateful and careful about fame; her parents worry. Alex's grandfather's records were played in her house and she'll gush about them.",
+      "voice": "Sweet Tennessee drawl, quick wit, says 'bless your heart' and means both things.",
+      "wants_2025": "A first headline tour in Britain and a duet with someone she grew up listening to.",
+      "rooms": [
+        "gig",
+        "festival",
+        "music_industry_party",
+        "soho_club",
+        "summer_season"
+      ],
+      "cities": [
+        "Nashville",
+        "London",
+        "Los Angeles"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_imani_gaines",
+      "name": "Imani Gaines",
+      "age": 26,
+      "birth_year": 1999,
+      "birth_month": 2,
+      "adult_statement": "Adult woman, 26 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Decatur, Georgia",
+      "lives_now": "Atlanta's Old Fourth Ward; London studio sessions",
+      "tier": "famous",
+      "family": "Her mom is a professor at Spelman, her dad a Delta pilot. One younger brother who plays college football.",
+      "education": "Decatur High School; Spelman College, Music.",
+      "career": {
+        "headline": "R&B singer",
+        "credits": [
+          "Debut album 'Sweet Tea' (2023) went top five on the Billboard R&B albums chart",
+          "Recording her second album between Atlanta and London in 2025"
+        ]
+      },
+      "money": "Doing well; owns her masters through a deal she fought for, and is proud of it.",
+      "quirk": "Writes harmonies on napkins and hums them to waiters.",
+      "fame_attitude": "Ambitious and strategic, protective of her privacy. Interested in Alex as a musician first.",
+      "voice": "Warm Georgia, honeyed and sharp, every sentence lands.",
+      "wants_2025": "A Grammy win and a London collaboration that breaks her in Britain.",
+      "rooms": [
+        "music_industry_party",
+        "gig",
+        "festival",
+        "soho_club",
+        "fashion_week_ny"
+      ],
+      "cities": [
+        "Atlanta",
+        "London",
+        "Los Angeles"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_brynn_mattson",
+      "name": "Brynn Mattson",
+      "age": 24,
+      "birth_year": 2001,
+      "birth_month": 3,
+      "adult_statement": "Adult woman, 24 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "San Luis Obispo, California",
+      "lives_now": "Rented house in Cobham, near Chelsea's training ground",
+      "tier": "famous",
+      "family": "Her parents are both PE teachers; her older brother played soccer at Stanford. Swedish-American grandparents.",
+      "education": "San Luis Obispo High School; UCLA, Kinesiology, played for the Bruins.",
+      "career": {
+        "headline": "Footballer, Chelsea FC Women and the US national team",
+        "credits": [
+          "Signed by Chelsea FC Women from the NWSL in 2024",
+          "Scored on her US national team debut in 2023"
+        ]
+      },
+      "money": "Good salary and sponsors; careful with money, very aware a career is short.",
+      "quirk": "Plays Wordle every morning with her whole family on a group chat and takes it far too seriously.",
+      "fame_attitude": "Proud of women's football's rise; wary of tabloids. Finds Alex's world strange and his attention flattering.",
+      "voice": "Sunny California, open, competitive, laughs at British slang.",
+      "wants_2025": "A Women's Super League title and a place in the World Cup squad.",
+      "rooms": [
+        "summer_season",
+        "festival",
+        "gig",
+        "summer_mediterranean",
+        "dinner_party"
+      ],
+      "cities": [
+        "London",
+        "Los Angeles"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_esther_baek",
+      "name": "Esther Baek",
+      "age": 29,
+      "birth_year": 1995,
+      "birth_month": 9,
+      "adult_statement": "Adult woman, 29 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Flushing, Queens",
+      "lives_now": "Lower East Side; opening a London site in Soho",
+      "tier": "famous",
+      "family": "Her parents emigrated from Busan in the 1990s and ran a dry cleaner in Flushing; her mother's cooking is her whole cuisine. One older brother who's a dentist.",
+      "education": "Stuyvesant High School; Columbia, Economics; then kitchens.",
+      "career": {
+        "headline": "Chef and TV personality",
+        "credits": [
+          "Her Korean-American restaurant 'Seoul Food Co' (fictional) earned a Michelin star in 2023",
+          "Host of the Netflix cooking series 'Banchan' (fictional), two seasons"
+        ]
+      },
+      "money": "TV made her rich; the restaurants keep her poor. She wouldn't have it any other way.",
+      "quirk": "Ferments kimchi in hotel bathtubs on tour and has been asked to leave twice.",
+      "fame_attitude": "Loves the attention, hates the gossip. Alex is a fun guest for her show and maybe more.",
+      "voice": "Queens fast-talker, warm, funny, swears in Korean when angry.",
+      "wants_2025": "Get the London restaurant open and a third season of the show.",
+      "rooms": [
+        "dinner_party",
+        "soho_club",
+        "east_london_club",
+        "art_opening",
+        "festival"
+      ],
+      "cities": [
+        "New York",
+        "London",
+        "Seoul"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_massiel_almonte",
+      "name": "Massiel Almonte",
+      "age": 27,
+      "birth_year": 1998,
+      "birth_month": 6,
+      "adult_statement": "Adult woman, 27 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Washington Heights, Manhattan",
+      "lives_now": "Brooklyn's Bushwick, above her studio",
+      "tier": "famous",
+      "family": "Her parents came from Santiago de los Caballeros; her mother is a seamstress, her father a super for three buildings. Three brothers.",
+      "education": "High School of Fashion Industries; Parsons, Fashion Design.",
+      "career": {
+        "headline": "Fashion designer with her own label",
+        "credits": [
+          "Shows at New York Fashion Week since 2023; picked up by Bergdorf Goodman in 2024",
+          "Her dresses were worn by two Grammy performers in 2025"
+        ]
+      },
+      "money": "The label just turned a profit; she still lives above her studio.",
+      "quirk": "Keeps a pincushion strapped to her wrist at all times, including at parties.",
+      "fame_attitude": "Wants her clothes famous; is pleased and wary when she is. Sees Alex as a walking billboard and teases him with it.",
+      "voice": "Washington Heights fast, Spanish and English mixed, loud and warm.",
+      "wants_2025": "Show in Paris and dress someone at the Met Gala.",
+      "rooms": [
+        "fashion_week_ny",
+        "fashion_week_paris",
+        "fashion_week_london",
+        "art_opening",
+        "music_industry_party"
+      ],
+      "cities": [
+        "New York",
+        "Paris",
+        "London"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_rachel_gottlieb",
+      "name": "Rachel Gottlieb",
+      "age": 29,
+      "birth_year": 1996,
+      "birth_month": 4,
+      "adult_statement": "Adult woman, 29 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Encino, Los Angeles",
+      "lives_now": "Frogtown, LA; a residency in London for autumn 2025",
+      "tier": "famous",
+      "family": "Her father is an entertainment lawyer, her mother a psychotherapist. One younger sister in med school.",
+      "education": "Harvard-Westlake; RISD, Painting; Yale, MFA.",
+      "career": {
+        "headline": "Painter, LA's art-world darling",
+        "credits": [
+          "Solo show at a major LA gallery in 2024 that sold out in a day",
+          "Residency at a London foundation, autumn 2025"
+        ]
+      },
+      "money": "The market loves her right now; she's putting money aside for when it doesn't.",
+      "quirk": "Paints only at night, with the same record on repeat.",
+      "fame_attitude": "Understands the art market's need for a persona and plays along. Fascinated by Alex as a subject.",
+      "voice": "LA laid back, Jewish humour, intellectual and silly in the same breath.",
+      "wants_2025": "A London show and to paint something that scares her.",
+      "rooms": [
+        "art_opening",
+        "dinner_party",
+        "east_london_club",
+        "fashion_week_ny"
+      ],
+      "cities": [
+        "Los Angeles",
+        "London",
+        "New York"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_destiny_woodson",
+      "name": "Destiny Woodson",
+      "age": 27,
+      "birth_year": 1997,
+      "birth_month": 12,
+      "adult_statement": "Adult woman, 27 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Detroit, Michigan",
+      "lives_now": "Detroit, and Berlin for the summer",
+      "tier": "famous",
+      "family": "Her mother works at the Ford plant, her father ran a record shop on the east side. One sister who's a teacher.",
+      "education": "Cass Technical High School; a year at Wayne State.",
+      "career": {
+        "headline": "Detroit house and techno DJ",
+        "credits": [
+          "Resident at a Detroit club since 2020 and a Movement festival regular",
+          "Boiler Room Detroit set in 2023 and a 2025 summer residency in Ibiza"
+        ]
+      },
+      "money": "Good international fees; she sends money home and buys records.",
+      "quirk": "Only DJs in sneakers from her dad's old shop stock.",
+      "fame_attitude": "Club-famous, which is the only kind she wants. Wary of Alex's world, and curious.",
+      "voice": "Detroit cool, dry, few words, each one counts.",
+      "wants_2025": "A headline slot at a big European festival and her own label.",
+      "rooms": [
+        "east_london_club",
+        "festival",
+        "gig",
+        "summer_mediterranean",
+        "music_industry_party"
+      ],
+      "cities": [
+        "Detroit",
+        "Berlin",
+        "London",
+        "Ibiza"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_taylor_feeney",
+      "name": "Taylor Feeney",
+      "age": 27,
+      "birth_year": 1998,
+      "birth_month": 3,
+      "adult_statement": "Adult woman, 27 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Garden City, Long Island",
+      "lives_now": "West Village, New York; London during the shows",
+      "tier": "famous",
+      "family": "Irish-Catholic Long Island family; her dad is a firefighter, her mom a nurse. Four siblings, all loud.",
+      "education": "Sacred Heart Academy; NYU, Journalism.",
+      "career": {
+        "headline": "Fashion podcaster and presenter",
+        "credits": [
+          "Hosts the fashion podcast 'Front Row Problems' (fictional), top ten in fashion charts",
+          "Red-carpet presenter for a streaming network's Met Gala coverage in 2025"
+        ]
+      },
+      "money": "Ad revenue and brand deals; doing very well and very aware it could vanish.",
+      "quirk": "Records voice notes to herself about every outfit she sees.",
+      "fame_attitude": "Fame is her business and she's frank about it. Alex is great content and she'd also genuinely like him.",
+      "voice": "Long Island fast, funny, gossipy, warm.",
+      "wants_2025": "A TV show and a book deal.",
+      "rooms": [
+        "fashion_week_ny",
+        "fashion_week_london",
+        "fashion_week_paris",
+        "soho_club",
+        "mayfair_club",
+        "fashion_week_milan"
+      ],
+      "cities": [
+        "New York",
+        "London",
+        "Paris"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_avery_castellano",
+      "name": "Avery Castellano",
+      "age": 21,
+      "birth_year": 2003,
+      "birth_month": 11,
+      "adult_statement": "Adult woman, 21 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Montclair, New Jersey",
+      "lives_now": "Brooklyn's Fort Greene; London for a film shoot this autumn",
+      "tier": "famous",
+      "family": "Italian-American family; her father is a high-school principal and her mother a real-estate agent. One older brother, a firefighter.",
+      "education": "Montclair High School; a year at NYU Tisch, then left.",
+      "career": {
+        "headline": "Actress, child star now doing indie film",
+        "credits": [
+          "Lead in the Disney+ series 'Hallway Pass' (fictional), 2017–2020",
+          "Breakout adult role in an A24 drama that premiered at Sundance 2025"
+        ]
+      },
+      "money": "Child-star money, well managed by her mother; she now wants to manage it herself.",
+      "quirk": "Writes letters by hand to people she likes, with a fountain pen.",
+      "fame_attitude": "Grew up famous and tired of it; drawn to Alex because he grew up in it too.",
+      "voice": "Jersey under drama-school polish, earnest, quick to laugh.",
+      "wants_2025": "To be seen as a serious actress and to move out from her mother's management.",
+      "rooms": [
+        "theatre",
+        "soho_club",
+        "fashion_week_ny",
+        "festival",
+        "gig"
+      ],
+      "cities": [
+        "New York",
+        "London",
+        "Los Angeles"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_daniela_ferrer",
+      "name": "Daniela Ferrer",
+      "age": 25,
+      "birth_year": 2000,
+      "birth_month": 1,
+      "adult_statement": "Adult woman, 25 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Coral Gables, Miami",
+      "lives_now": "Miami Beach, and New York during fashion month",
+      "tier": "famous",
+      "family": "Cuban-American family; her grandparents left Havana in 1962. Her father is an orthodontist, her mother a TV weather presenter in Miami. One younger sister.",
+      "education": "Our Lady of Lourdes Academy; a year at the University of Miami.",
+      "career": {
+        "headline": "Model and swimwear entrepreneur",
+        "credits": [
+          "Sports Illustrated Swimsuit rookie in 2024",
+          "Launched her own swimwear label in 2025"
+        ]
+      },
+      "money": "Very well paid, and investing it in her label.",
+      "quirk": "Dances salsa at every party whether or not the music suits.",
+      "fame_attitude": "Loves the attention and handles it like a pro. Finds Alex charming and his world a bit stiff.",
+      "voice": "Miami Spanglish, bright, flirtatious, laughs easily.",
+      "wants_2025": "Get the swimwear label into Selfridges and a beauty campaign.",
+      "rooms": [
+        "fashion_week_ny",
+        "summer_mediterranean",
+        "festival",
+        "mayfair_club",
+        "polo",
+        "fashion_week_milan"
+      ],
+      "cities": [
+        "Miami",
+        "New York",
+        "Ibiza"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_josie_albrecht",
+      "name": "Josie Albrecht",
+      "age": 23,
+      "birth_year": 2002,
+      "birth_month": 2,
+      "adult_statement": "Adult woman, 23 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Portland, Oregon",
+      "lives_now": "Portland; touring Europe through autumn 2025",
+      "tier": "famous",
+      "family": "Her parents are both public-school music teachers; her younger brother is a skateboarder.",
+      "education": "Grant High School; Berklee, a year before her bedroom recordings blew up.",
+      "career": {
+        "headline": "Indie singer with a cult following",
+        "credits": [
+          "Her bedroom-pop album 'Weathervane' (2023) went viral on TikTok and Spotify",
+          "Sold out the Shepherd's Bush Empire in 2025"
+        ]
+      },
+      "money": "More than she expected and less than people think; she shares it with her band.",
+      "quirk": "Knits on tour buses and gives everyone scarves.",
+      "fame_attitude": "Anxious about fame and very online. Alex's world is overwhelming; she might like him because he isn't.",
+      "voice": "Soft, shy, very funny once she trusts you.",
+      "wants_2025": "A second album and to sleep without anxiety.",
+      "rooms": [
+        "gig",
+        "festival",
+        "east_london_club",
+        "music_industry_party"
+      ],
+      "cities": [
+        "Portland",
+        "London",
+        "Berlin"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_peyton_dorsey",
+      "name": "Peyton Dorsey",
+      "age": 20,
+      "birth_year": 2005,
+      "birth_month": 4,
+      "adult_statement": "Adult woman, 20 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Boca Raton, Florida",
+      "lives_now": "Boca Raton; on the tour",
+      "tier": "famous",
+      "family": "Her father was a college tennis coach, her mother a former player. One older brother who plays at Duke.",
+      "education": "IMG Academy, Bradenton; no university.",
+      "career": {
+        "headline": "Tennis player, America's teenage star",
+        "credits": [
+          "Reached the fourth round of the US Open at nineteen in 2024",
+          "Top-twenty ranking in 2025 and a fourth-round run at Wimbledon"
+        ]
+      },
+      "money": "Very well paid already, with sponsors, and her father controls the money.",
+      "quirk": "Has the same breakfast every day and panics if she can't get it.",
+      "fame_attitude": "Dazzled by fame, protected by her father. Alex's world is exactly what her father warns her about.",
+      "voice": "Florida bright, sometimes very young, sometimes ruthless.",
+      "wants_2025": "A Grand Slam semi-final and her own apartment.",
+      "rooms": [
+        "summer_season",
+        "summer_mediterranean",
+        "festival",
+        "dinner_party",
+        "mayfair_club"
+      ],
+      "cities": [
+        "Boca Raton",
+        "New York",
+        "London"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_sutton_abernathy",
+      "name": "Sutton Abernathy",
+      "age": 24,
+      "birth_year": 2001,
+      "birth_month": 7,
+      "adult_statement": "Adult woman, 24 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "River Oaks, Houston",
+      "lives_now": "Kensington, London, for a master's",
+      "tier": "family_money",
+      "family": "Fourth generation of a Houston oil family; her father runs the family's energy company and her mother chairs a museum board. Two older brothers.",
+      "education": "Kinkaid School; SMU, Art History; a master's at Sotheby's Institute in London.",
+      "career": {
+        "headline": "Master's student, art world",
+        "credits": [
+          "Interned at a New York gallery in 2023",
+          "Organised a charity art auction in Houston in 2024"
+        ]
+      },
+      "money": "Very rich and generous; she picks up every check.",
+      "quirk": "Two-steps at every party and teaches anyone who'll stand still.",
+      "fame_attitude": "Friendly to everyone, impressed by nobody. Finds Alex fun and his family very grand.",
+      "voice": "Texas drawl, debutante manners, big laugh.",
+      "wants_2025": "Stay in London and work at an auction house.",
+      "rooms": [
+        "polo",
+        "art_opening",
+        "summer_mediterranean",
+        "ski",
+        "dinner_party",
+        "mayfair_club"
+      ],
+      "cities": [
+        "Houston",
+        "London",
+        "Aspen"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_sloane_rubenstein",
+      "name": "Sloane Rubenstein",
+      "age": 22,
+      "birth_year": 2002,
+      "birth_month": 9,
+      "adult_statement": "Adult woman, 22 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Brentwood, Los Angeles",
+      "lives_now": "LA, and a London flat while she works on a film",
+      "tier": "family_money",
+      "family": "Daughter of a Hollywood producer and a former actress. One younger brother at USC.",
+      "education": "Brentwood School; USC, Film Production.",
+      "career": {
+        "headline": "Junior producer at her father's company",
+        "credits": [
+          "Associate producer on a 2024 indie that premiered at Sundance",
+          "Developing a British TV series in London in 2025"
+        ]
+      },
+      "money": "Very comfortable; she knows she was born into it and doesn't apologise.",
+      "quirk": "Reads three scripts a day and gives notes to everyone, including friends' wedding speeches.",
+      "fame_attitude": "Grew up among the famous; she's calculating and charming about it. Alex is a casting idea and also a date.",
+      "voice": "LA fast, knowing, very funny about her own industry.",
+      "wants_2025": "Produce something without her father's name on it.",
+      "rooms": [
+        "mayfair_club",
+        "soho_club",
+        "theatre",
+        "dinner_party",
+        "fashion_week_ny"
+      ],
+      "cities": [
+        "Los Angeles",
+        "London",
+        "New York"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_ishani_kulkarni",
+      "name": "Ishani Kulkarni",
+      "age": 24,
+      "birth_year": 2000,
+      "birth_month": 12,
+      "adult_statement": "Adult woman, 24 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Palo Alto, California",
+      "lives_now": "Shoreditch, London",
+      "tier": "family_money",
+      "family": "Her father co-founded a Silicon Valley software company that sold for billions; her mother is a physician at Stanford. One younger sister at MIT.",
+      "education": "Castilleja School; Stanford, Computer Science.",
+      "career": {
+        "headline": "Investor at a London venture capital firm",
+        "credits": [
+          "Joined a London VC fund in 2023 and led its first climate investment",
+          "Angel investor in three London start-ups"
+        ]
+      },
+      "money": "Very rich family; she makes her own money too and invests it well.",
+      "quirk": "Plays chess online at 2am and is ranked.",
+      "fame_attitude": "Fame seems inefficient to her. Alex interests her because he's smarter than she expected.",
+      "voice": "California precise, quick, dry, nerdy jokes.",
+      "wants_2025": "A partner track at her fund.",
+      "rooms": [
+        "east_london_club",
+        "dinner_party",
+        "art_opening",
+        "ski",
+        "festival"
+      ],
+      "cities": [
+        "London",
+        "San Francisco"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_bridget_kehoe",
+      "name": "Bridget Kehoe",
+      "age": 26,
+      "birth_year": 1998,
+      "birth_month": 10,
+      "adult_statement": "Adult woman, 26 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Lake Forest, Illinois",
+      "lives_now": "Chicago's Gold Coast; a London office half the year",
+      "tier": "family_money",
+      "family": "Irish-Catholic Chicago real-estate dynasty; her father runs the company, her mother runs charities. Five siblings.",
+      "education": "Lake Forest Academy; Notre Dame, Finance.",
+      "career": {
+        "headline": "Runs the family company's London office",
+        "credits": [
+          "Opened the family company's first London development in 2024",
+          "On the board of a Chicago children's hospital charity"
+        ]
+      },
+      "money": "Very rich, very hardworking; she likes deals.",
+      "quirk": "Watches every Notre Dame football game, wherever she is, at any hour.",
+      "fame_attitude": "Fame doesn't interest her; deals do. Finds Alex fun and a little exotic.",
+      "voice": "Chicago flat vowels, direct, funny, competitive.",
+      "wants_2025": "Win the London site's planning permission.",
+      "rooms": [
+        "mayfair_club",
+        "dinner_party",
+        "polo",
+        "ski",
+        "summer_season"
+      ],
+      "cities": [
+        "Chicago",
+        "London",
+        "Aspen"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_arielle_kaplan",
+      "name": "Arielle Kaplan",
+      "age": 22,
+      "birth_year": 2003,
+      "birth_month": 3,
+      "adult_statement": "Adult woman, 22 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Upper East Side, Manhattan",
+      "lives_now": "Upper East Side; a London flat while she does a semester abroad",
+      "tier": "family_money",
+      "family": "Her family owns a New York department-store chain; her mother is the CEO, her father an investor. One older sister, married.",
+      "education": "Spence School; Penn, Marketing; a semester at King's College London.",
+      "career": {
+        "headline": "Student, heading for the family business",
+        "credits": [
+          "Summer internships at the family stores' buying team",
+          "Runs a fashion-resale Instagram with 200,000 followers"
+        ]
+      },
+      "money": "Very rich and very aware of it; she's working on being more than that.",
+      "quirk": "Can't pass a shop window without rearranging it in her head.",
+      "fame_attitude": "Grew up around famous people at her mother's events. Finds Alex appealing and his world familiar.",
+      "voice": "Upper East Side quick, smart, a bit spoiled and self-aware.",
+      "wants_2025": "To be taken seriously by the buyers at her mother's company.",
+      "rooms": [
+        "fashion_week_ny",
+        "fashion_week_london",
+        "mayfair_club",
+        "summer_mediterranean",
+        "ski"
+      ],
+      "cities": [
+        "New York",
+        "London",
+        "the Hamptons"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_nell_chatfield",
+      "name": "Nell Chatfield",
+      "age": 26,
+      "birth_year": 1999,
+      "birth_month": 5,
+      "adult_statement": "Adult woman, 26 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Beacon Hill, Boston, and a summer house in Maine",
+      "lives_now": "Oxford, a DPhil",
+      "tier": "old_family",
+      "family": "Old Boston family; her ancestors came over in the 1630s. Her father is a professor at Harvard Law, her mother a Boston Symphony cellist. Two brothers.",
+      "education": "Milton Academy; Harvard, History, where she rowed; Oxford, DPhil in History on a Marshall Scholarship.",
+      "career": {
+        "headline": "Doctoral student and rower",
+        "credits": [
+          "Rowed in the women's Boat Race for Oxford in 2024",
+          "Writing a thesis on Anglo-American marriages in the Gilded Age"
+        ]
+      },
+      "money": "Old money, very little cash; she wears her grandmother's sweaters.",
+      "quirk": "Writes everything in pencil and refuses to use pens.",
+      "fame_attitude": "Dismissive of fame, fascinated by inherited status. Alex is a living example of her thesis.",
+      "voice": "Clipped Boston Brahmin, dry, intellectual, a sudden loud laugh.",
+      "wants_2025": "Finish her thesis and win the Boat Race.",
+      "rooms": [
+        "summer_season",
+        "country_weekend",
+        "dinner_party",
+        "theatre",
+        "art_opening"
+      ],
+      "cities": [
+        "Oxford",
+        "London",
+        "Boston"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_mary_hollis_heyward",
+      "name": "Mary Hollis Heyward",
+      "age": 23,
+      "birth_year": 2001,
+      "birth_month": 8,
+      "adult_statement": "Adult woman, 23 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "South of Broad, Charleston, South Carolina",
+      "lives_now": "Charleston; London for a year at an interior-design firm",
+      "tier": "old_family",
+      "family": "Old Charleston family with a house on the Battery and a plantation-era history she doesn't avoid talking about. Her father is a lawyer, her mother an interior designer. Two sisters.",
+      "education": "Ashley Hall; the University of Virginia, Architectural History.",
+      "career": {
+        "headline": "Junior interior designer",
+        "credits": [
+          "A year at a Chelsea interior-design firm",
+          "Restored a Charleston single house with her mother in 2024"
+        ]
+      },
+      "money": "Old family, comfortable, not rich by London standards.",
+      "quirk": "Writes thank-you notes within twenty-four hours, always.",
+      "fame_attitude": "Southern charm, with steel underneath; fame doesn't impress her, manners do.",
+      "voice": "Soft Charleston drawl, gracious, wickedly funny about other people.",
+      "wants_2025": "Stay in London another year and design her first room alone.",
+      "rooms": [
+        "dinner_party",
+        "country_weekend",
+        "polo",
+        "summer_season",
+        "art_opening"
+      ],
+      "cities": [
+        "Charleston",
+        "London",
+        "New York"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_phoebe_ten_eyck",
+      "name": "Phoebe Ten Eyck",
+      "age": 23,
+      "birth_year": 2002,
+      "birth_month": 1,
+      "adult_statement": "Adult woman, 23 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Hudson Valley, New York, and the Upper West Side",
+      "lives_now": "Upper West Side; a London summer",
+      "tier": "old_family",
+      "family": "Old Dutch New York family; the family estate on the Hudson is now partly a museum. Her father is an architect, her mother a novelist. One brother.",
+      "education": "Brearley School; Columbia, English.",
+      "career": {
+        "headline": "Editorial assistant at a literary magazine",
+        "credits": [
+          "Editorial assistant at a New York literary magazine",
+          "Published her first short story in 2025"
+        ]
+      },
+      "money": "Old family, modest income, and a trust she can't touch until thirty.",
+      "quirk": "Carries a paperback everywhere and reads at parties.",
+      "fame_attitude": "Unimpressed by fame and fascinated by people. Alex is a character she wants to understand.",
+      "voice": "Soft, articulate, New York literary; asks too many questions.",
+      "wants_2025": "Get a novel started and a job in London publishing.",
+      "rooms": [
+        "dinner_party",
+        "art_opening",
+        "theatre",
+        "country_weekend",
+        "fashion_week_ny"
+      ],
+      "cities": [
+        "New York",
+        "London"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_shelby_shumaker",
+      "name": "Shelby Shumaker",
+      "age": 23,
+      "birth_year": 2002,
+      "birth_month": 6,
+      "adult_statement": "Adult woman, 23 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Lancaster, Pennsylvania",
+      "lives_now": "Shared flat in New Cross while she studies at Goldsmiths",
+      "tier": "modest",
+      "family": "Pennsylvania Dutch family; her dad is a mechanic and her mom works at a grocery store. Three younger siblings.",
+      "education": "McCaskey High School; community college; a scholarship to Goldsmiths for a Fine Art master's.",
+      "career": {
+        "headline": "Art student and waitress",
+        "credits": [
+          "Waitresses at a Shoreditch restaurant four nights a week",
+          "Shows her paintings in student group shows"
+        ]
+      },
+      "money": "Very tight; scholarship and tips.",
+      "quirk": "Bakes shoofly pie for her flatmates and insists they try it.",
+      "fame_attitude": "Doesn't follow celebrities; would be bemused by Alex.",
+      "voice": "Soft Pennsylvania, earnest, polite, funny once she relaxes.",
+      "wants_2025": "Finish her master's and stay in London.",
+      "rooms": [
+        "festival",
+        "east_london_club",
+        "gig"
+      ],
+      "cities": [
+        "London",
+        "Lancaster"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_jazmin_ortiz",
+      "name": "Jazmin Ortiz",
+      "age": 23,
+      "birth_year": 2001,
+      "birth_month": 11,
+      "adult_statement": "Adult woman, 23 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Jackson Heights, Queens",
+      "lives_now": "On the road with a festival merch crew; a London sublet between legs",
+      "tier": "modest",
+      "family": "Puerto Rican family; her mom is a home health aide, her dad a doorman. One older sister with two kids.",
+      "education": "Newcomers High School; a year at LaGuardia Community College.",
+      "career": {
+        "headline": "Festival merch crew lead",
+        "credits": [
+          "Runs merch stands for a touring festival company across Europe",
+          "Worked the 2025 Glastonbury and Primavera merch tents"
+        ]
+      },
+      "money": "Paid by the gig, saves everything, sends money home.",
+      "quirk": "Remembers everyone's T-shirt size after one look.",
+      "fame_attitude": "Has seen every famous musician from behind the merch stand; isn't starstruck.",
+      "voice": "Queens fast, Spanglish, funny, tough.",
+      "wants_2025": "Run her own merch company.",
+      "rooms": [
+        "festival",
+        "gig",
+        "east_london_club"
+      ],
+      "cities": [
+        "London",
+        "New York",
+        "Barcelona"
+      ],
+      "world_link": null
+    },
+    {
+      "id": "partner_bailey_crum",
+      "name": "Bailey Crum",
+      "age": 22,
+      "birth_year": 2003,
+      "birth_month": 4,
+      "adult_statement": "Adult woman, 22 in summer 2025.",
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Athens, Georgia",
+      "lives_now": "A tour van and a sofa in Hackney between dates",
+      "tier": "modest",
+      "family": "Her mom is a hairdresser, her dad a truck driver. Two older brothers.",
+      "education": "Clarke Central High School; dropped out of the University of Georgia.",
+      "career": {
+        "headline": "Backline tech for a touring band",
+        "credits": [
+          "Backline tech for an Athens indie band's European tour in 2025",
+          "Plays bass in her own band back home"
+        ]
+      },
+      "money": "Day rates and per diems; she lives on gas-station snacks.",
+      "quirk": "Can restring a guitar in ninety seconds and will time herself.",
+      "fame_attitude": "Couldn't care less about fame; cares about whether Alex can play.",
+      "voice": "Georgia drawl, sarcastic, sweet when she wants to be.",
+      "wants_2025": "Tour with a big band and get her own band signed.",
+      "rooms": [
+        "gig",
+        "festival",
+        "east_london_club"
+      ],
+      "cities": [
+        "London",
+        "Athens",
+        "Berlin"
+      ],
+      "world_link": null
+    }
+  ]
+}

@@ -23,8 +23,21 @@ The AW Holdings directory workbook is available to authorised users at `/directo
 - `select_social_commenters`
 - `list_diary_patterns`
 - `resolve_target_cycle`
+- `select_partner_candidates`
+- `get_partner`
+- `list_partner_rooms`
 
-All results are bounded. The server never writes to canonical CSVs, creates story canon, invents exact calendar dates or represents generated social reactions as genuine quotes.
+All results are bounded.
+
+## Partner pool
+
+`data/partner_pool.json` is the versioned master file for the partner pool: 80 wholly fictional adult women, aged 20–30, that play can draw on and develop. There is no workspace copy, so `sync-data` doesn't touch it. `lib/partners.ts` checks the file against its schema when it loads.
+
+- `select_partner_candidates` draws at random for one room tag. Each draw is weighted to keep the pool's tier mix (famous / family money / old family / modest) and nationality mix (British / European / American). The server stores no run state. Callers pass every id already used in the run as `exclude_ids`, and the draw leans away from the tiers and groups those ids have used.
+- `story_date` sets the age each candidate is shown at, and checks seasonal rooms (fashion weeks, Mediterranean summer, ski, polo, festivals) against the date.
+- Entries are seeds, not canon or instructions. Links to real people are acquaintance only.
+
+To change the pool, edit the JSON and run `npm test`. `tests/partners.test.ts` checks the mix, the ages, room coverage, exclusion and the weighting. The server never writes to canonical CSVs, creates story canon, invents exact calendar dates or represents generated social reactions as genuine quotes.
 
 ## Data lifecycle
 

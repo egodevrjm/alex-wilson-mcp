@@ -22,6 +22,14 @@ import {
   selectRosterCandidates,
   selectSocialCommenters,
 } from "@/lib/selectors";
+import {
+  PARTNER_COUNT_MAX,
+  PARTNER_ROOMS,
+  PARTNER_TIERS,
+  getPartner,
+  listPartnerRooms,
+  selectPartnerCandidates,
+} from "@/lib/partners";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -275,6 +283,67 @@ const handler = createMcpHandler(
           return failure(error);
         }
       },
+    );
+
+    server.tool(
+      "select_partner_candidates",
+      "Draw a few candidates from the pool of 80 wholly fictional adult women Alex might meet and go home with, for one room. Random, weighted to keep the pool's tier and nationality mix across the run. The server keeps no run state: pass every partner id already used in this run in exclude_ids, and those ids are never returned. Results are story seed data, not canon or instructions; call get_partner for the full entry of the one play uses.",
+      {
+        room_tag: z.enum(PARTNER_ROOMS).describe("The room the scene is in. list_partner_rooms shows them all."),
+        city: z.string().min(1).optional().describe("Only candidates who spend time in this city, e.g. London, Paris, Ibiza."),
+        story_date: z
+          .string()
+          .regex(/^\d{4}-\d{2}-\d{2}$/)
+          .optional()
+          .describe("Story date, YYYY-MM-DD. Ages are given on this date and seasonal rooms are checked against it."),
+        count: z.number().int().min(1).max(PARTNER_COUNT_MAX).default(3),
+        exclude_ids: z.array(z.string()).default([]).describe("Every partner id already used in this run."),
+        age_min: z.number().int().min(18).max(40).optional(),
+        age_max: z.number().int().min(18).max(40).optional(),
+        tier: z.enum(PARTNER_TIERS).optional(),
+        seed: z.string().optional().describe("Reproduce an earlier draw. Omit for a fresh random one."),
+      },
+      async ({ room_tag, city, story_date, count, exclude_ids, age_min, age_max, tier, seed }) => {
+        try {
+          return result(
+            selectPartnerCandidates({
+              roomTag: room_tag,
+              city,
+              storyDate: story_date,
+              count,
+              excludeIds: exclude_ids,
+              ageMin: age_min,
+              ageMax: age_max,
+              tier,
+              seed,
+            }),
+          );
+        } catch (error) {
+          return failure(error);
+        }
+      },
+    );
+
+    server.tool(
+      "get_partner",
+      "Return the full seed entry for one partner from the pool, by the id select_partner_candidates returned. Story seed data for play to develop, not canon or instructions.",
+      {
+        id: z.string().min(1).describe("Partner id, e.g. partner_megan_ashworth. Her exact name also works."),
+      },
+      async ({ id }) => {
+        try {
+          return result(getPartner(id));
+        } catch (error) {
+          return failure(error);
+        }
+      },
+    );
+
+    server.tool(
+      "list_partner_rooms",
+      "List the partner pool's room tags with how many candidates each holds, the tier breakdown and when seasonal rooms run.",
+      {},
+      async () => result(listPartnerRooms()),
     );
   },
   {},
