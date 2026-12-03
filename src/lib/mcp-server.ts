@@ -209,20 +209,44 @@ const handler = createMcpHandler(
           .describe(
             "Reproduce an earlier draw. Omit for a fresh random sample.",
           ),
+        story_time: z
+          .string()
+          .regex(/^([01]\d|2[0-3]):[0-5]\d$/)
+          .optional()
+          .describe(
+            "Story clock time, HH:MM, when the chat is being read. Weights the draw toward members who are awake where they live: a UK morning is mostly British and European, UK mid-afternoon adds the US east coast, a UK evening is everyone. Pass it whenever the scene's time is known.",
+          ),
+        story_date: z
+          .string()
+          .regex(/^\d{4}-\d{2}-\d{2}$/)
+          .optional()
+          .describe("Story date, YYYY-MM-DD, for daylight-saving offsets. Defaults to summer 2025."),
+        time_zone: z
+          .string()
+          .optional()
+          .describe("IANA time zone story_time is given in. Defaults to Europe/London; pass Alex's zone when he is abroad."),
       },
-      async ({ roster_id, terms, match_mode, weights, kinds, limit, exclude, seed }) =>
-        result(
-          selectRosterCandidates({
-            rosterId: roster_id,
-            terms,
-            matchMode: match_mode,
-            weights,
-            kinds,
-            limit,
-            exclude,
-            seed,
-          }),
-        ),
+      async ({ roster_id, terms, match_mode, weights, kinds, limit, exclude, seed, story_time, story_date, time_zone }) => {
+        try {
+          return result(
+            selectRosterCandidates({
+              rosterId: roster_id,
+              terms,
+              matchMode: match_mode,
+              weights,
+              kinds,
+              limit,
+              exclude,
+              seed,
+              storyTime: story_time,
+              storyDate: story_date,
+              timeZone: time_zone,
+            }),
+          );
+        } catch (error) {
+          return failure(error);
+        }
+      },
     );
 
     server.tool(

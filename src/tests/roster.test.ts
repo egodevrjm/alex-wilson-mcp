@@ -4,6 +4,7 @@ import test from "node:test";
 import { ROSTER_DATASETS } from "../lib/catalog";
 import { loadDataset, normalize } from "../lib/data-store";
 import { resolveEntity, selectRosterCandidates } from "../lib/selectors";
+import { localTime, placeZone, zonedInstant } from "../lib/time-of-day";
 
 type RosterId = keyof typeof ROSTER_DATASETS;
 const ROSTERS = Object.keys(ROSTER_DATASETS) as RosterId[];
@@ -96,4 +97,65 @@ test("Sarah Dawson Wilson resolves, and is in Phoenix Hollow", () => {
   assert.equal(sarah.entity_id, "entity_sarah_dawson_wilson");
   assert.deepEqual(sarah.roster_memberships.map((m) => m.roster_id), ["phoenix_hollow_100"]);
   assert.ok(members("phoenix_hollow_100").some((row) => row.entity_id === "entity_sarah_dawson_wilson"));
+});
+
+const zoneGroup = (zone: string | null) =>
+  !zone ? "unmapped" : zone.startsWith("Europe/") ? "europe" : zone.startsWith("America/") ? "americas" : "other";
+
+function regionShares(roster: RosterId, storyTime: string | undefined, draws = 600) {
+  const counts: Record<string, number> = {};
+  let total = 0;
+  for (let i = 0; i < draws; i += 1) {
+    const { candidates } = selectRosterCandidates({ rosterId: roster, limit: 8, storyTime, storyDate: "2025-08-13" });
+    for (const c of candidates) {
+      const group = zoneGroup(placeZone(c["Base / Region"] ?? c["Core Hubs"]));
+      counts[group] = (counts[group] ?? 0) + 1;
+      total += 1;
+    }
+  }
+  return (group: string) => (counts[group] ?? 0) / total;
+}
+
+test("every roster member has a home base the time-of-day weighting can place", () => {
+  for (const roster of ROSTERS) {
+    const unplaced = members(roster)
+      .filter((row) => !placeZone(row["Base / Region"] ?? row["Core Hubs"]))
+      .map((row) => row.entity_id);
+    assert.deepEqual(unplaced, [], `${roster}: no mappable base`);
+  }
+});
+
+test("a UK morning draws mostly Europe; UK small hours draw mostly the Americas", () => {
+  for (const roster of ROSTERS) {
+    const untimed = regionShares(roster, undefined);
+    const morning = regionShares(roster, "09:00");
+    const night = regionShares(roster, "02:00");
+    assert.ok(morning("europe") > 0.72, `${roster} 09:00 europe ${morning("europe").toFixed(2)}`);
+    assert.ok(morning("europe") > untimed("europe") + 0.1, `${roster}: morning should lean further into Europe`);
+    assert.ok(night("americas") > 0.7, `${roster} 02:00 americas ${night("americas").toFixed(2)}`);
+  }
+});
+
+test("a UK evening is close to the untimed mix", () => {
+  for (const roster of ROSTERS) {
+    const untimed = regionShares(roster, undefined);
+    const evening = regionShares(roster, "20:00");
+    const gap = Math.abs(evening("europe") - untimed("europe"));
+    assert.ok(gap < 0.08, `${roster}: evening europe share differs by ${gap.toFixed(2)}`);
+  }
+});
+
+test("timed draws report each candidate's local time, with daylight saving", () => {
+  const summer = zonedInstant("2025-08-13", "20:00", "Europe/London");
+  assert.equal(localTime(summer, "America/New_York").label, "15:00");
+  assert.equal(localTime(summer, "America/Los_Angeles").label, "12:00");
+  // 1 November 2025: the UK left summer time on 26 October, the US not until 2 November.
+  const gapWeek = zonedInstant("2025-11-01", "20:00", "Europe/London");
+  assert.equal(localTime(gapWeek, "America/New_York").label, "16:00");
+
+  const draw = selectRosterCandidates({ rosterId: "legacy_100", storyTime: "09:00", storyDate: "2025-08-13" });
+  assert.equal(draw.time_of_day?.time_zone, "Europe/London");
+  for (const c of draw.candidates) assert.match(c["Local Time"], /^\d{2}:\d{2}$/);
+  assert.equal("Local Time" in selectRosterCandidates({ rosterId: "legacy_100" }).candidates[0], false);
+  assert.throws(() => selectRosterCandidates({ rosterId: "legacy_100", storyTime: "09:00", timeZone: "Mars/Olympus" }), /Unknown time zone/);
 });

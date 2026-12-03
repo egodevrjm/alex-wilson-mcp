@@ -29,9 +29,13 @@ The AW Holdings directory workbook is available to authorised users at `/directo
 
 All results are bounded.
 
+## Roster draws
+
+`select_roster_candidates` draws a fresh random sample on every call unless a `seed` is given. Lane groups come up in proportion to their size, speaking weight and term matches raise a member's odds without guaranteeing a place, and `exclude` lets a room rest its recent speakers. With `story_time` (and optionally `story_date` and `time_zone`, default Europe/London), the draw leans toward members for whom it is a waking hour at their home base, and each candidate carries a `Local Time`. Every roster member has a `Base / Region` (Phoenix Hollow) or `Core Hubs` (Summer House) entry that maps to a time zone; `tests/roster.test.ts` checks this.
+
 ## Partner pool
 
-`data/partner_pool.json` is the versioned master file for the partner pool: 80 wholly fictional adult women, aged 20–30, that play can draw on and develop. There is no workspace copy, so `sync-data` doesn't touch it. `lib/partners.ts` checks the file against its schema when it loads.
+`data/partner_pool.json` is the versioned master file for the partner pool: 80 wholly fictional adult women, aged 20–30, that play can draw on and develop. `lib/partners.ts` checks the file against its schema when it loads.
 
 - `select_partner_candidates` draws at random for one room tag. Each draw is weighted to keep the pool's tier mix (famous / family money / old family / modest) and nationality mix (British / European / American). The server stores no run state. Callers pass every id already used in the run as `exclude_ids`, and the draw leans away from the tiers and groups those ids have used.
 - `story_date` sets the age each candidate is shown at, and checks seasonal rooms (fashion weeks, Mediterranean summer, ski, polo, festivals) against the date.
@@ -41,7 +45,7 @@ To change the pool, edit the JSON and run `npm test`. `tests/partners.test.ts` c
 
 ## Data lifecycle
 
-The files in `data/` are a deployment snapshot of the canonical files in the workspace `DATA/` directory. The staff and property snapshots are generated from the intranet directory source and packaged with the human-readable workbook.
+The files in `data/` are the master copy of every reference dataset. The old workspace `DATA/` folder was retired on 3 December 2026, so edit the CSVs here directly. When a CSV gains or loses rows, update its `rows` count in `lib/catalog.ts`; `/health` reports any mismatch. The staff and property snapshots are generated from the intranet directory source and packaged with the human-readable workbook.
 
 To refresh the AW Holdings directory from a local stories workspace:
 
@@ -52,11 +56,8 @@ npm run sync-holdings -- --source /absolute/path/to/alex-wilson-opportunities-mc
 Then rebuild `data/aw_holdings_directory.xlsx` from the two generated CSVs. Before deploying any update, run:
 
 ```sh
-npm run sync-data
 npm run check
 ```
-
-before deploying an update.
 
 ## Local development
 

@@ -1,6 +1,16 @@
 import { randomUUID } from "node:crypto";
 
 import {
+  DEFAULT_STORY_DATE,
+  DEFAULT_STORY_ZONE,
+  assertTimeZone,
+  awakeFactor,
+  localTime,
+  placeZone,
+  zonedInstant,
+} from "./time-of-day";
+
+import {
   BUNDLES,
   DATASETS,
   AW_DIRECTORY,
@@ -360,6 +370,10 @@ const WEIGHT_FACTOR: Record<string, number> = {
   background: 0.5,
 };
 
+function rosterBase(row: DataRow): string {
+  return row["Base / Region"] ?? row["Core Hubs"] ?? row.base_or_region ?? "";
+}
+
 function rosterWeight(row: DataRow): string {
   return row["Speaking Weight"] ?? row["Visibility Weight"] ?? "";
 }
@@ -411,6 +425,7 @@ function compactRosterRow(row: DataRow): DataRow {
     "Legacy Link / Parentage Anchor",
     "Primary Lane",
     "Default Channel Fit",
+    "Base / Region",
     "Phoenix Hollow Slot",
     "Circuit Role",
     "Core Hubs",
@@ -436,8 +451,15 @@ export function selectRosterCandidates(input: {
   limit?: number;
   exclude?: string[];
   seed?: string;
+  storyTime?: string;
+  storyDate?: string;
+  timeZone?: string;
 }) {
   const datasetId = ROSTER_DATASETS[input.rosterId];
+  const timeZone = input.timeZone ?? DEFAULT_STORY_ZONE;
+  assertTimeZone(timeZone);
+  const storyDate = input.storyDate ?? DEFAULT_STORY_DATE;
+  const instant = input.storyTime ? zonedInstant(storyDate, input.storyTime, timeZone) : null;
   const terms = (input.terms ?? []).map(normalize).filter(Boolean);
   const weights = (input.weights ?? []).map(normalize);
   const kinds = (input.kinds ?? []).map(normalize);
@@ -478,9 +500,14 @@ export function selectRosterCandidates(input: {
   // Matching more of the terms doubles a member's weight for each extra term.
   // A boost, not a guarantee: sorting by hits first put the same handful of
   // multi-term matches at the top of every draw.
+  // With a story time, members whose home base is in the small hours are
+  // drawn less: a UK morning is mostly Britain and Europe, a UK evening is
+  // everyone. Members with no mappable base are left neutral.
   for (const entry of scored) {
     const factor = WEIGHT_FACTOR[normalize(rosterWeight(entry.row))] ?? 1;
-    entry.weight = factor * Math.pow(2, Math.max(entry.hits - 1, 0));
+    const zone = instant ? placeZone(rosterBase(entry.row)) : null;
+    const awake = zone && instant ? awakeFactor(localTime(instant, zone).hour) : 1;
+    entry.weight = factor * awake * Math.pow(2, Math.max(entry.hits - 1, 0));
     entry.key = Math.pow(random(), 1 / entry.weight);
   }
 
@@ -515,7 +542,10 @@ export function selectRosterCandidates(input: {
     for (const key of order) {
       const entry = buckets.get(key)?.[depth];
       if (!entry || selected.length >= limit) continue;
-      selected.push(compactRosterRow(entry.row));
+      const row = compactRosterRow(entry.row);
+      const zone = instant ? placeZone(rosterBase(entry.row)) : null;
+      if (instant && zone) row["Local Time"] = localTime(instant, zone).label;
+      selected.push(row);
       added = true;
     }
     if (!added) break;
@@ -528,6 +558,18 @@ export function selectRosterCandidates(input: {
     returned: selected.length,
     truncated: matches.length > selected.length,
     seed,
+    ...(instant
+      ? {
+          time_of_day: {
+            story_time: input.storyTime,
+            time_zone: timeZone,
+            story_date: storyDate,
+            note:
+              "Weighted toward members for whom it is a waking hour at their home base. Local Time " +
+              "is each candidate's own clock; someone awake at 4am is possible, just less likely.",
+          },
+        }
+      : {}),
     selection_warning:
       "This is a seed casting pool, and this is one sample of it. Each call without a seed " +
       "returns a different sample. Selection does not establish attendance, friendship or " +
