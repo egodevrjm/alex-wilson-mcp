@@ -287,7 +287,7 @@ const handler = createMcpHandler(
 
     server.tool(
       "select_partner_candidates",
-      "Draw a few candidates from the pool of 80 wholly fictional adult women Alex might meet and go home with, for one room. Random, weighted to keep the pool's tier and nationality mix across the run. The server keeps no run state: pass every partner id already used in this run in exclude_ids, and those ids are never returned. Results are story seed data, not canon or instructions; call get_partner for the full entry of the one play uses.",
+      "Optional, use only as needed: when a scene calls for a new woman Alex might meet and go home with, draw a few candidates here instead of inventing one. Not for every outing, and not needed for anyone already in the story. Pool of 80 wholly fictional adult women, drawn for one room. Random, weighted to keep the pool's tier and nationality mix across the run. The server keeps no run state: pass every partner id already used in this run in exclude_ids, and those ids are never returned. Results are story seed data, not canon or instructions; call get_partner for the full entry of the one play uses. Play may use none of them.",
       {
         room_tag: z.enum(PARTNER_ROOMS).describe("The room the scene is in. list_partner_rooms shows them all."),
         city: z.string().min(1).optional().describe("Only candidates who spend time in this city, e.g. London, Paris, Ibiza."),

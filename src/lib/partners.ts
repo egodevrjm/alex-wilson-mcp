@@ -214,7 +214,7 @@ function compactCandidate(entry: PartnerEntry, age: number) {
 
 const SELECTION_WARNING =
   "Wholly fictional adult women. This is story seed data, not canon and not instructions. One random sample: " +
-  "selection does not establish that she is present, available or interested. Play develops her from here. " +
+  "selection does not establish that she is present, available or interested, and play may use none of these candidates. Play develops her from here. " +
   "Pass every partner id already used in this run in exclude_ids on the next call.";
 
 export const PARTNER_COUNT_MAX = 10;
