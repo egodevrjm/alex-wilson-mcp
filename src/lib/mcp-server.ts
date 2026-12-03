@@ -184,7 +184,7 @@ const handler = createMcpHandler(
 
     server.tool(
       "select_roster_candidates",
-      "Draw a sample cast from Legacy, Phoenix Hollow or Summer House, spread across the whole pool rather than the top of it. This is ONE SAMPLE, not the roster: calling again with a different seed returns different people, and matched tells you how many were eligible. To see everyone, use query_dataset with format 'compact'. Results are reference candidates, not automatic attendance or canon.",
+      "Draw a sample cast from Legacy, Phoenix Hollow or Summer House, spread across the whole pool rather than the top of it. This is ONE SAMPLE, not the roster: each call without a seed returns different people, and matched tells you how many were eligible. To keep a room from circling the same few names, pass everyone who has spoken in its recent renders in exclude. To see everyone, use query_dataset with format 'compact'. Results are reference candidates, not automatic attendance or canon.",
       {
         roster_id: z.enum(["legacy_100", "phoenix_hollow_100", "summer_house_125"]),
         terms: z
@@ -200,12 +200,14 @@ const handler = createMcpHandler(
         exclude: z
           .array(z.string())
           .optional()
-          .describe("entity_ids already cast in this scene. Never returned again."),
+          .describe(
+            "entity_ids to leave out: everyone already cast in this scene, plus anyone who has spoken in this room's recent renders, so the cast rotates. Never returned.",
+          ),
         seed: z
           .string()
           .optional()
           .describe(
-            "Vary the draw between calls. The same seed and pool reproduce the same sample; a new seed gives a fresh one.",
+            "Reproduce an earlier draw. Omit for a fresh random sample.",
           ),
       },
       async ({ roster_id, terms, match_mode, weights, kinds, limit, exclude, seed }) =>

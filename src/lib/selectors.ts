@@ -1,3 +1,5 @@
+import { randomUUID } from "node:crypto";
+
 import {
   BUNDLES,
   DATASETS,
@@ -347,12 +349,15 @@ export function routeAwIssue(input: { query: string; limit?: number }) {
   };
 }
 
-const WEIGHT_RANK: Record<string, number> = {
-  active: 0,
-  moderate: 1,
-  occasional: 1,
-  rare: 2,
-  background: 3,
+// How much more often a member of each speaking weight is drawn than a rare
+// one. A weight, not a rank: sorting by rank put every active member ahead of
+// every rare one, so the same dozen voices led every draw.
+const WEIGHT_FACTOR: Record<string, number> = {
+  active: 3,
+  moderate: 2,
+  occasional: 1.5,
+  rare: 1,
+  background: 0.5,
 };
 
 function rosterWeight(row: DataRow): string {
@@ -393,15 +398,6 @@ function seededRandom(seed: string): () => number {
     t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
-}
-
-function seededShuffle<T>(items: T[], random: () => number): T[] {
-  const output = items.slice();
-  for (let index = output.length - 1; index > 0; index -= 1) {
-    const swap = Math.floor(random() * (index + 1));
-    [output[index], output[swap]] = [output[swap], output[index]];
-  }
-  return output;
 }
 
 function compactRosterRow(row: DataRow): DataRow {
@@ -448,7 +444,9 @@ export function selectRosterCandidates(input: {
   const matchMode = input.matchMode ?? "any";
   const limit = Math.min(Math.max(input.limit ?? 8, 1), SELECT_LIMIT_MAX);
   const exclude = new Set(input.exclude ?? []);
-  const seed = input.seed ?? (terms.join(",") || "default");
+  // No seed means a fresh draw. Defaulting to the search terms returned the
+  // same cast for the same scene every time.
+  const seed = input.seed ?? randomUUID();
   const random = seededRandom(`${input.rosterId}:${seed}`);
 
   const matches = loadDataset(datasetId).filter((row) => {
@@ -471,9 +469,20 @@ export function selectRosterCandidates(input: {
   const scored = matches.map((row) => ({
     row,
     hits: terms.length === 0 ? 0 : terms.filter((term) => searchableText(row).includes(term)).length,
-    rank: WEIGHT_RANK[normalize(rosterWeight(row))] ?? 99,
-    jitter: random(),
+    // Weighted random key (Efraimidis–Spirakis): higher weights tend to sort
+    // first, but any member can lead.
+    weight: 0,
+    key: 0,
   }));
+
+  // Matching more of the terms doubles a member's weight for each extra term.
+  // A boost, not a guarantee: sorting by hits first put the same handful of
+  // multi-term matches at the top of every draw.
+  for (const entry of scored) {
+    const factor = WEIGHT_FACTOR[normalize(rosterWeight(entry.row))] ?? 1;
+    entry.weight = factor * Math.pow(2, Math.max(entry.hits - 1, 0));
+    entry.key = Math.pow(random(), 1 / entry.weight);
+  }
 
   const field = diversifyField(matches[0]);
   const buckets = new Map<string, typeof scored>();
@@ -484,16 +493,22 @@ export function selectRosterCandidates(input: {
     else buckets.set(key, [entry]);
   }
   for (const bucket of buckets.values()) {
-    bucket.sort((a, b) => b.hits - a.hits || a.rank - b.rank || a.jitter - b.jitter);
+    bucket.sort((a, b) => b.key - a.key);
   }
 
   // Round-robin across buckets, the same balancing shape
-  // select_social_commenters already uses across account classes. With terms,
-  // the most relevant bucket leads; without them, seeded order decides.
-  const order = seededShuffle([...buckets.keys()], random);
-  if (terms.length) {
-    order.sort((a, b) => (buckets.get(b)![0]?.hits ?? 0) - (buckets.get(a)![0]?.hits ?? 0));
-  }
+  // select_social_commenters already uses across account classes.
+  // Buckets lead in a weighted random order, weighted by their members'
+  // combined draw weight. An even shuffle gave a two-person lane as many
+  // first-round places as a forty-person one, so small lanes crowded every
+  // draw while members of big lanes were rarely seen.
+  const bucketKey = new Map(
+    [...buckets.entries()].map(([key, entries]) => {
+      const mass = entries.reduce((sum, entry) => sum + entry.weight, 0);
+      return [key, Math.pow(random(), 1 / mass)] as const;
+    }),
+  );
+  const order = [...buckets.keys()].sort((a, b) => bucketKey.get(b)! - bucketKey.get(a)!);
   const selected: DataRow[] = [];
   for (let depth = 0; selected.length < limit; depth += 1) {
     let added = false;
@@ -514,9 +529,9 @@ export function selectRosterCandidates(input: {
     truncated: matches.length > selected.length,
     seed,
     selection_warning:
-      "This is a seed casting pool, and this is one sample of it. Calling again with a " +
-      "different seed returns a different sample. Selection does not establish attendance, " +
-      "friendship or story canon.",
+      "This is a seed casting pool, and this is one sample of it. Each call without a seed " +
+      "returns a different sample. Selection does not establish attendance, friendship or " +
+      "story canon. To rotate the cast, pass recent speakers in exclude on the next call.",
     candidates: selected,
   };
 }
