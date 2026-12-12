@@ -47,6 +47,8 @@ const PLACE_ZONES: Record<string, string> = {
   "puerto rico": "America/Puerto_Rico",
   nashville: "America/Chicago",
   houston: "America/Chicago",
+  texas: "America/Chicago",
+  austin: "America/Chicago",
   "mexico city": "America/Mexico_City",
   idaho: "America/Boise",
   aspen: "America/Denver",

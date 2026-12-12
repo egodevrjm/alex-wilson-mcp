@@ -34,13 +34,13 @@ export interface DatasetDefinition {
 export const DATASETS: Record<DatasetId, DatasetDefinition> = {
   entity_registry: {
     file: "entity_registry.csv",
-    rows: 691,
+    rows: 778,
     primaryKey: ["entity_id"],
     purpose: "Stable identity registry for every person and organisation.",
   },
   roster_memberships: {
     file: "roster_memberships.csv",
-    rows: 511,
+    rows: 602,
     primaryKey: ["roster_id", "entity_id"],
     purpose: "Reference-only membership overlay for the three large casting pools.",
   },
@@ -52,10 +52,10 @@ export const DATASETS: Record<DatasetId, DatasetDefinition> = {
   },
   phoenix_hollow_roster: {
     file: "phoenix_hollow_100_person_roster.csv",
-    rows: 286,
+    rows: 377,
     primaryKey: ["entity_id"],
     purpose:
-      "Phoenix Hollow 286-person cultural-room seed pool: founders, godfamily and parent layer, music, production and engineering, broadcast, classical, film, theatre, comedy, fashion, food and hospitality, art and architecture, letters, sport, racing, dance and industry. Includes the parent of every Legacy member whose anchor names a living public figure, and a counterpart for most professions named in the Legacy parentage anchors.",
+      "Phoenix Hollow 377-person cultural-room seed pool: founders, godfamily and parent layer, music (Rosie's own generation included), production and engineering, broadcast, classical, film, theatre, British and American comedy, fashion, New York society, Kentucky, food and hospitality, art and architecture, letters, sport, racing, dance and industry. Includes the parent of every Legacy member whose anchor names a living public figure, and a counterpart for most professions named in the Legacy parentage anchors.",
   },
   summer_house_roster: {
     file: "summer_house_125_person_roster.csv",
