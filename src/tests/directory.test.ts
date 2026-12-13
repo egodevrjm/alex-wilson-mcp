@@ -48,5 +48,5 @@ test("v45 directory retains 48 household staff, stable IDs and current property 
  assert.ok(places.every(p => !p.opening_value.includes("$")));
  assert.match(places.find(p => p.property_id === "cedars")?.summary ?? "", /future staff house/);
  assert.match(places.find(p => p.property_id === "villa-serena")?.summary ?? "", /gifted it in 2021/);
- assert.equal(loadDataset("phoenix_hollow_roster").length, 286);
+ assert.equal(loadDataset("phoenix_hollow_roster").length, 377);
 });
