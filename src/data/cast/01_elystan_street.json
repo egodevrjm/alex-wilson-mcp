@@ -1,0 +1,266 @@
+{
+  "group": {
+    "id": "group_elystan_street",
+    "name": "The Elystan Street lot",
+    "summary": "A Chelsea set in their twenties built round Clemmie Cardrew's flat off Elystan Street: two titled families, a wine merchant, a supper-club cook, a barrister in pupillage and a gallery man. Old money and new money in the same kitchen, mostly getting on.",
+    "how_they_met": "Clemmie and Octavia were at Downe House together; Barnaby is Rupert's oldest friend from Eton; Saoirse shared a Trinity Dublin house with Octavia's cousin; Jasper sold Clemmie's mother a drawing in 2023 and was asked to dinner.",
+    "where_they_go": "Kitchen suppers at Elystan Street, the Cadogan Arms, Sunday lunch in Wiltshire at Wexcombe, the polo at Guards, Annabel's on birthdays, a villa in the Luberon for a week each August.",
+    "cities": ["London", "Wiltshire"]
+  },
+  "members": [
+    {
+      "id": "cast_clementine_cardrew",
+      "name": "Lady Clementine Cardrew",
+      "known_as": "Clemmie Cardrew",
+      "sex": "female",
+      "birth_year": 2002,
+      "birth_month": 4,
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Wexcombe Park, near Marlborough, Wiltshire",
+      "lives_now": "Her own two-bedroom flat off Elystan Street, Chelsea, bought by her grandmother's trust; Octavia rents the second room",
+      "tier": "old_family",
+      "family": "Younger child of the 9th Earl of Wexcombe and his wife Fiona, a garden designer with a waiting list. One brother, Rupert. The family is land-rich and careful with cash; the house leaks and the Gainsboroughs are insured for more than the roof.",
+      "education": "Downe House; History of Art at Edinburgh (2:1, 2024).",
+      "work": {
+        "headline": "Junior cataloguer, Old Master Drawings, at Christie's King Street",
+        "now": "Writes lot notes, chases provenance and carries drawings very carefully between rooms. Hoping for a junior specialist post by 2027.",
+        "history": ["Summer internship at a Bond Street dealer, 2023", "Joined Christie's on the graduate programme, September 2024"]
+      },
+      "society": {
+        "register": "debretts",
+        "styled": "Lady Clementine Cardrew",
+        "entry": "WEXCOMBE, EARL OF (Cardrew) (Earl GB 1714). Hugo Anthony Peregrine Cardrew; 9th Earl; b 1962; s father 2004; ed Eton, Ch Ch Oxford; m 1991, Fiona Margaret, da of Maj James Ross-Lyle, of Fettercairn, Kincardineshire; Heir s, Viscount Morfield. SON LIVING: Rupert Hugo James (Viscount Morfield), b 1999. DAUGHTER LIVING: Lady Clementine Fiona Rose, b 2002. Seat: Wexcombe Park, Marlborough, Wiltshire."
+      },
+      "looks": {
+        "height_cm": 172,
+        "build": "Long and narrow, rider's posture",
+        "hair": "Dark blonde, worn long and usually twisted up with a pencil through it at work",
+        "eyes": "Grey-blue",
+        "dress": "Her mother's old Céline and Margaret Howell, flat Belgian loafers, one good gold signet ring; dresses up properly about four times a year and enjoys it"
+      },
+      "voice": "Quick, dry and very well spoken; says 'mm, no' when she disagrees and 'that's so kind' when she means 'absolutely not'.",
+      "temperament": "Organised, loyal and privately competitive; the one who remembers birthdays and quietly keeps score at board games.",
+      "quirk": "Cannot walk past a junk shop without going in, and owns eleven unattributed eighteenth-century drawings she is certain are better than their price tags.",
+      "interests": ["Old Master drawings", "eventing (rode at Pony Club level, still hunts at Christmas)", "Agatha Christie audiobooks", "cooking for eight"],
+      "wants_2025": "To be taken seriously at work as more than a name on the letterhead, and to get her parents to let her catalogue the Wexcombe drawings before the insurers do.",
+      "rooms": ["dinner_party", "country_weekend", "polo", "art_opening", "mayfair_club", "summer_season", "pub"],
+      "cities": ["London", "Wiltshire"],
+      "partner_eligible": true,
+      "ties": [
+        { "to": "cast_rupert_cardrew", "how": "Her brother; she manages him more than he knows" },
+        { "to": "cast_octavia_hale", "how": "School best friend and flatmate" },
+        { "to": "cast_jasper_oduya", "how": "Talks drawings with him for hours; the others tease them" }
+      ],
+      "world_link": null
+    },
+    {
+      "id": "cast_rupert_cardrew",
+      "name": "Rupert Cardrew, Viscount Morfield",
+      "known_as": "Rupert Morfield",
+      "sex": "male",
+      "birth_year": 1999,
+      "birth_month": 9,
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Wexcombe Park, near Marlborough, Wiltshire",
+      "lives_now": "The estate's old dairy cottage at Wexcombe four nights a week; Clemmie's sofa or a friend's spare room in London the rest",
+      "tier": "old_family",
+      "family": "Heir to the 9th Earl of Wexcombe. Clemmie's older brother. Gets on with his father by talking about drains and woodland.",
+      "education": "Eton; Rural Land Management at the Royal Agricultural University, Cirencester (2021).",
+      "work": {
+        "headline": "Runs the rewilding and farm side of the Wexcombe estate",
+        "now": "Taking 400 acres out of arable into wood pasture and wetland, with a Natural England scheme and a herd of Tamworth pigs. Fighting the neighbours about beavers.",
+        "history": ["Two years as an assistant land agent with a Cirencester firm", "Took over the farm side from the estate manager in 2023"]
+      },
+      "society": {
+        "register": "debretts",
+        "styled": "Viscount Morfield (courtesy title as heir to the Earl of Wexcombe)",
+        "entry": "Rupert Hugo James Cardrew, Viscount Morfield; b 1999; ed Eton, RAU Cirencester. Heir apparent to the Earldom of Wexcombe (see WEXCOMBE, EARL OF)."
+      },
+      "looks": {
+        "height_cm": 186,
+        "build": "Broad, outdoors, a cricketer's arms",
+        "hair": "Sandy, always needing a cut",
+        "eyes": "Blue",
+        "dress": "Moleskins, frayed shirts, a Barbour that was his grandfather's; one navy suit for weddings and funerals"
+      },
+      "voice": "Booming, cheerful, a bit slow to land a joke and delighted when he does; talks about soil the way other men talk about football.",
+      "temperament": "Easy, kind, stubborn about land and nothing else.",
+      "quirk": "Names every pig after a former Chancellor of the Exchequer.",
+      "interests": ["rewilding and beavers", "village cricket", "polo (3-goal at best, plays for a Wiltshire club side)", "old Land Rovers"],
+      "wants_2025": "A licence to release beavers on the Wexcombe brook, and to persuade his father the estate can earn more from nature than from wheat.",
+      "rooms": ["country_weekend", "polo", "pub", "dinner_party", "summer_season", "football_match"],
+      "cities": ["Wiltshire", "London"],
+      "partner_eligible": false,
+      "ties": [
+        { "to": "cast_clementine_cardrew", "how": "His younger sister" },
+        { "to": "cast_barnaby_tressider", "how": "Best friend since their first half at Eton" }
+      ],
+      "world_link": null
+    },
+    {
+      "id": "cast_barnaby_tressider",
+      "name": "Barnaby Tressider",
+      "sex": "male",
+      "birth_year": 1999,
+      "birth_month": 12,
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Trenance, near Padstow, Cornwall",
+      "lives_now": "Shares a flat in Fulham with two old Etonians and a lot of wine in the hall cupboard",
+      "tier": "old_family",
+      "family": "Only son and heir of Sir Piers Tressider, 6th Baronet, who farms in Cornwall and sits on every county committee. His mother Annabel restores Cornish chapels. Two older sisters, both married to vets.",
+      "education": "Eton; Classics at Bristol.",
+      "work": {
+        "headline": "Fine wine account manager at Berry Bros. & Rudd",
+        "now": "Looks after private clients' cellars and sells en primeur Burgundy to men twice his age. WSET Diploma in progress.",
+        "history": ["A harvest in Beaune, 2021", "Joined Berry Bros. in 2022"]
+      },
+      "society": {
+        "register": "debretts",
+        "styled": "Mr Barnaby Tressider (heir apparent to a baronetcy)",
+        "entry": "TRESSIDER (UK 1868), of Trenance, co Cornwall. Sir Piers Edward Tressider, 6th Bt; b 1964; s father 2009; ed Radley; m 1993, Annabel Jane, da of Robin Hext, of St Mawes; Heir s, Barnaby Piers. SON LIVING: Barnaby Piers, b 1999. DAUGHTERS LIVING: Harriet, b 1994; Lucinda, b 1996."
+      },
+      "looks": {
+        "height_cm": 181,
+        "build": "Rugby-playing schoolboy going soft at the edges",
+        "hair": "Dark, curly, kept short",
+        "eyes": "Brown",
+        "dress": "Navy blazer, open shirt, suede loafers; always slightly over-dressed and pleased about it"
+      },
+      "voice": "Fast, warm, full of wine words he half mocks; calls everyone 'old thing' and means it kindly.",
+      "temperament": "Generous to a fault, a natural host, hates silence.",
+      "quirk": "Brings a bottle to every dinner and gives a two-minute speech about it that nobody asked for and everyone secretly enjoys.",
+      "interests": ["Burgundy", "Cornish surfing", "Fulham FC", "card games"],
+      "wants_2025": "To pass the Diploma and quietly prove to his father he can make a living that isn't land.",
+      "rooms": ["dinner_party", "pub", "mayfair_club", "country_weekend", "polo", "football_match", "summer_season"],
+      "cities": ["London", "Cornwall"],
+      "partner_eligible": false,
+      "ties": [
+        { "to": "cast_rupert_cardrew", "how": "Best friend since Eton" },
+        { "to": "cast_octavia_hale", "how": "Supplies her supper club's wine at cost and has been half in love with her for a year" }
+      ],
+      "world_link": null
+    },
+    {
+      "id": "cast_octavia_hale",
+      "name": "Octavia Hale",
+      "known_as": "Tavie Hale",
+      "sex": "female",
+      "birth_year": 2001,
+      "birth_month": 7,
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Holland Park, London",
+      "lives_now": "Clemmie's spare room off Elystan Street",
+      "tier": "family_money",
+      "family": "Her father built a property company that converts Victorian schools into flats; her mother was a Vogue fashion assistant in the nineties and now chairs a children's hospice. A younger brother at Durham.",
+      "education": "Downe House; Leiths School of Food and Wine (Diploma, 2021).",
+      "work": {
+        "headline": "Runs Sunday Best, a monthly supper club in a Pimlico church hall",
+        "now": "Cooks for forty, writes a recipe newsletter with 9,000 subscribers and caters friends' parties for money she undercharges.",
+        "history": ["Commis at a Marylebone restaurant for a year", "Private chef on a yacht in Croatia, summer 2022"]
+      },
+      "looks": {
+        "height_cm": 165,
+        "build": "Small and strong, cook's forearms",
+        "hair": "Auburn, cut to the jaw",
+        "eyes": "Green",
+        "dress": "Vintage aprons over Sézane, clogs in the kitchen, a fifties cocktail dress at the first sign of a party"
+      },
+      "voice": "Loud and funny, swears in the kitchen and nowhere else, talks about food in specific numbers ('forty-eight hours, not forty').",
+      "temperament": "Driven, bossy in a way people like, softer than she lets on.",
+      "quirk": "Keeps a notebook of every meal she has ever eaten out, with marks out of ten, going back to age twelve.",
+      "interests": ["bread", "flea markets in Paris", "open-water swimming at Parliament Hill Lido", "Elizabeth David"],
+      "wants_2025": "A permanent site for Sunday Best and a cookbook deal she doesn't owe to her father's address book.",
+      "rooms": ["dinner_party", "pub", "summer_season", "art_opening", "mayfair_club", "country_weekend", "summer_mediterranean"],
+      "cities": ["London", "Paris"],
+      "partner_eligible": true,
+      "ties": [
+        { "to": "cast_clementine_cardrew", "how": "School best friend and landlady" },
+        { "to": "cast_barnaby_tressider", "how": "Her wine supplier; she knows how he feels and hasn't decided" },
+        { "to": "cast_saoirse_dunne", "how": "Her cousin's university housemate, now her closest friend outside Clemmie" }
+      ],
+      "world_link": null
+    },
+    {
+      "id": "cast_saoirse_dunne",
+      "name": "Saoirse Dunne",
+      "sex": "female",
+      "birth_year": 2000,
+      "birth_month": 2,
+      "nationality": "Irish",
+      "nationality_group": "irish",
+      "hometown": "Rathgar, Dublin",
+      "lives_now": "A rented studio in Kennington, ten minutes' bike from the Temple",
+      "tier": "professional",
+      "family": "Father a consultant cardiologist at St James's, mother a secondary-school headteacher. Three younger brothers, all hurlers.",
+      "education": "Muckross Park; Law at Trinity College Dublin; the Bar course at City, University of London; Middle Temple scholarship.",
+      "work": {
+        "headline": "Pupil barrister at a commercial set in the Temple",
+        "now": "Second six of pupillage: her own small cases in the county court and long nights on her supervisor's arbitrations. Tenancy decision due in autumn 2025.",
+        "history": ["Paralegal at a Dublin firm, 2021–22", "Called to the Bar of England and Wales, 2024"]
+      },
+      "looks": {
+        "height_cm": 168,
+        "build": "Wiry, a runner",
+        "hair": "Black, long, usually in a low bun for court",
+        "eyes": "Hazel",
+        "dress": "Court black all week; at weekends jeans, a man's cashmere jumper and red lipstick"
+      },
+      "voice": "Southside Dublin, precise, gets funnier the more tired she is; cross-examines her friends' plans for sport.",
+      "temperament": "Sharp, principled, terrible at relaxing, excellent at a party once she arrives.",
+      "quirk": "Narrates her own bad decisions in the third person, like a judgment.",
+      "interests": ["running (two marathons)", "Irish politics", "Sally Rooney arguments", "Gaelic football on a pub screen"],
+      "wants_2025": "Tenancy at her set, and to stop her mother asking when she's coming home.",
+      "rooms": ["pub", "dinner_party", "gig", "football_match", "soho_club"],
+      "cities": ["London", "Dublin"],
+      "partner_eligible": true,
+      "ties": [
+        { "to": "cast_octavia_hale", "how": "Closest friend in London" },
+        { "to": "cast_jasper_oduya", "how": "Running partner on Sunday mornings" }
+      ],
+      "world_link": null
+    },
+    {
+      "id": "cast_jasper_oduya",
+      "name": "Jasper Oduya",
+      "sex": "male",
+      "birth_year": 2000,
+      "birth_month": 10,
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Dulwich, London",
+      "lives_now": "A rented maisonette in Pimlico with a lot of framed things leaning against the walls",
+      "tier": "family_money",
+      "family": "Father a Nigerian-born neurosurgeon at King's College Hospital, mother an English KC who specialises in planning law. One older sister, a doctor in Edinburgh.",
+      "education": "Dulwich College; History of Art at the Courtauld (First, 2022).",
+      "work": {
+        "headline": "Associate at a Mayfair dealer in modern British works on paper",
+        "now": "Finds drawings, writes catalogues, sells to collectors over long lunches. Building his own small list of young Nigerian and British artists on the side.",
+        "history": ["Courtauld Gallery internship", "Joined the dealer in 2022; associate since 2024"]
+      },
+      "looks": {
+        "height_cm": 183,
+        "build": "Slim, upright",
+        "hair": "Close-cropped",
+        "eyes": "Dark brown",
+        "dress": "Unstructured linen suits, good brogues, round tortoiseshell glasses he doesn't strictly need"
+      },
+      "voice": "Soft, amused, unhurried; tells a story slowly and lands it exactly.",
+      "temperament": "Calm, observant, quietly ambitious, the one people confide in at three in the morning.",
+      "quirk": "Sketches people's hands on napkins while they talk and gives the napkins away.",
+      "interests": ["works on paper", "Arsenal (season ticket with his father)", "jazz records", "cycling"],
+      "wants_2025": "To open his own gallery by thirty, and to get his parents to stop calling it a hobby.",
+      "rooms": ["art_opening", "dinner_party", "jazz_club", "football_match", "mayfair_club", "pub"],
+      "cities": ["London"],
+      "partner_eligible": false,
+      "ties": [
+        { "to": "cast_clementine_cardrew", "how": "Drawings friend; they visit the British Museum print room together" },
+        { "to": "cast_saoirse_dunne", "how": "Sunday running partner" }
+      ],
+      "world_link": null
+    }
+  ]
+}

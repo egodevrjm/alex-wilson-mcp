@@ -26,6 +26,10 @@ The AW Holdings directory workbook is available to authorised users at `/directo
 - `select_partner_candidates`
 - `get_partner`
 - `list_partner_rooms`
+- `select_cast_candidates`
+- `get_cast_member`
+- `get_cast_group`
+- `list_cast_groups`
 
 All results are bounded.
 
@@ -42,6 +46,16 @@ All results are bounded.
 - Entries are seeds, not canon or instructions. Links to real people are acquaintance only.
 
 To change the pool, edit the JSON and run `npm test`. `tests/partners.test.ts` checks the mix, the ages, room coverage, exclusion and the weighting. The server never writes to canonical CSVs, creates story canon, invents exact calendar dates or represents generated social reactions as genuine quotes.
+
+## Cast pool
+
+`data/cast/` holds the cast pool: wholly fictional adults in friend groups, one JSON file per group, so a person play brings in arrives with a world already written and can come back in a later session by id alone. `lib/cast.ts` checks every file against its schema when it loads: ids are unique, every tie points at a real member, everyone is an adult on 1 August 2025 and only women are `partner_eligible`.
+
+- Each entry holds who the person was before meeting Alex: family, education, work and credits (fictional works, even on real channels, labels or stages), a Debrett's or Almanach-style entry for titled families, looks, voice, temperament, wants, rooms, cities and ties to the rest of the group. Nothing in an entry gives them history with Alex; that is play's and lives in the run's record.
+- `select_cast_candidates` draws by room, city, sex, tier, group or partner eligibility, spreads across groups, and leans away from groups the run has already used. The server stores no run state: callers pass every cast id already used as `exclude_ids`.
+- Invented peerages, baronetcies and continental houses are checked against real ones by hand before they go in. `tests/cast.test.ts` checks the schema, ages, ties, room coverage, surname clashes with the partner pool and the roster datasets, and the draw.
+
+To add a group, add a file to `data/cast/` and run `npm test`.
 
 ## Data lifecycle
 

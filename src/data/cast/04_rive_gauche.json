@@ -1,0 +1,253 @@
+{
+  "group": {
+    "id": "group_rive_gauche",
+    "name": "The Rive Gauche set",
+    "summary": "A Paris–Milan crowd in their twenties: a French comital family's two children, a Biella textile heiress, a Madrid model studying architecture, a Breton chef and a Swedish photographer's assistant. They follow the fashion calendar and each other's birthdays across Europe.",
+    "how_they_met": "Aliénor and Ludovica met interning at the same Paris house in 2022; Gaspard was at Sciences Po with Mathis's cousin; Inès and Freja met on a Vogue Spain shoot that Freja assisted.",
+    "where_they_go": "Dinners on the Left Bank, Le Baron's successors and the Bains Douches, the Biella family's lake house on Lake Maggiore, the Bergerac château in September, Milan and Paris fashion weeks, Formentera in July.",
+    "cities": ["Paris", "Milan", "Madrid"]
+  },
+  "members": [
+    {
+      "id": "cast_alienor_de_lauriere_sennac",
+      "name": "Aliénor de Laurière-Sennac",
+      "sex": "female",
+      "birth_year": 2001,
+      "birth_month": 10,
+      "nationality": "French",
+      "nationality_group": "european",
+      "hometown": "Paris 7e, and the Château de Sennac in the Dordogne",
+      "lives_now": "A sixth-floor chambre de bonne knocked into two in the rue du Bac, owned by her grandmother",
+      "tier": "old_family",
+      "family": "Daughter of Henri-Charles, comte de Laurière-Sennac, who runs the family's vineyard and a small private bank's Bordeaux office, and Marie-Sophie, a paediatrician. One brother, Gaspard. Catholic, large cousinhood, a family lunch every Sunday at noon that nobody misses without a doctor's note.",
+      "education": "Lycée Saint-Louis-de-Gonzague; Institut Français de la Mode (2023).",
+      "work": {
+        "headline": "Press officer at a Paris fashion house",
+        "now": "Seats front rows, manages gifting and talent requests during the shows, and knows exactly who is feuding with whom.",
+        "history": ["Intern in the Milan press office of an Italian house, 2022", "Junior press officer in Paris since 2023"]
+      },
+      "society": {
+        "register": "almanach",
+        "styled": "Mademoiselle Aliénor de Laurière-Sennac",
+        "entry": "LAURIÈRE-SENNAC (de). Maison du Périgord, filiation suivie depuis 1462; titre de comte (lettres patentes de 1817). Chef de nom et d'armes: Henri-Charles, comte de Laurière-Sennac, né 1961; marié 1994 à Marie-Sophie Ferrant. Enfants: 1) Gaspard, vicomte de Laurière-Sennac, né 1998; 2) Aliénor, née 2001. Résidences: Paris; château de Sennac (Dordogne)."
+      },
+      "looks": {
+        "height_cm": 170,
+        "build": "Slender",
+        "hair": "Brown, long, centre parting",
+        "eyes": "Hazel",
+        "dress": "Her mother's old Saint Laurent, a navy blazer, ballet flats, small gold hoops; very little make-up"
+      },
+      "voice": "Rapid French, careful English with British slang she learned from a boarding-school summer; never raises her voice and never needs to.",
+      "temperament": "Poised, observant, more mischievous than her manners suggest.",
+      "quirk": "Can seat a hundred-person front row from memory and does it for fun at dinner with salt cellars.",
+      "interests": ["opera at the Palais Garnier", "riding in the Dordogne", "Proust (actually read it)", "her grandmother's recipes"],
+      "wants_2025": "To run a house's press office by thirty, and to leave Paris for a year without her family taking it personally.",
+      "rooms": ["fashion_week_paris", "fashion_week_milan", "dinner_party", "art_opening", "country_weekend", "summer_mediterranean", "mayfair_club"],
+      "cities": ["Paris", "Milan", "London"],
+      "partner_eligible": true,
+      "ties": [
+        { "to": "cast_gaspard_de_lauriere_sennac", "how": "Her brother" },
+        { "to": "cast_ludovica_ferrandi", "how": "Best friend since their 2022 internship" }
+      ],
+      "world_link": null
+    },
+    {
+      "id": "cast_gaspard_de_lauriere_sennac",
+      "name": "Gaspard de Laurière-Sennac",
+      "sex": "male",
+      "birth_year": 1998,
+      "birth_month": 4,
+      "nationality": "French",
+      "nationality_group": "european",
+      "hometown": "Paris 7e, and the Château de Sennac in the Dordogne",
+      "lives_now": "Between the château, Bordeaux and a friend's sofa in the Marais",
+      "tier": "old_family",
+      "family": "Heir to the comte de Laurière-Sennac; Aliénor's older brother.",
+      "education": "Sciences Po Paris; a wine-business master's at Bordeaux's Kedge.",
+      "work": {
+        "headline": "Runs sales and export for the family's Bergerac estate",
+        "now": "Selling Château de Sennac wines into London and New York restaurants, and fighting his father about natural wine.",
+        "history": ["A year at a Bordeaux négociant", "Harvests in Napa and in Mendoza"]
+      },
+      "society": {
+        "register": "almanach",
+        "styled": "Gaspard, vicomte de Laurière-Sennac (courtesy)",
+        "entry": "Gaspard de Laurière-Sennac, vicomte de Laurière-Sennac (courtoisie), né 1998; héritier du chef de nom et d'armes (see LAURIÈRE-SENNAC)."
+      },
+      "looks": {
+        "height_cm": 185,
+        "build": "Tall, sunburnt in summer",
+        "hair": "Dark, floppy",
+        "eyes": "Brown",
+        "dress": "Washed linen shirts, espadrilles, a battered Barbour bought in London he believes is chic"
+      },
+      "voice": "Charming, a bit too loud in English, an endless supply of stories about drunk sommeliers.",
+      "temperament": "Easy-going, generous, a romantic about land and wine, allergic to Paris dinner parties.",
+      "quirk": "Carries a corkscrew in his jacket at all times, including at Mass.",
+      "interests": ["natural wine", "rugby (Stade Toulousain)", "sailing off Arcachon", "old Citroëns"],
+      "wants_2025": "A London importer for the estate and his father's permission to farm one parcel without chemicals.",
+      "rooms": ["dinner_party", "country_weekend", "summer_mediterranean", "pub", "polo"],
+      "cities": ["Paris", "Bordeaux", "London"],
+      "partner_eligible": false,
+      "ties": [
+        { "to": "cast_alienor_de_lauriere_sennac", "how": "His younger sister" },
+        { "to": "cast_mathis_kerbrat", "how": "Supplies wine to Mathis's restaurant; old friend through a cousin" }
+      ],
+      "world_link": null
+    },
+    {
+      "id": "cast_ludovica_ferrandi",
+      "name": "Ludovica Ferrandi",
+      "sex": "female",
+      "birth_year": 2000,
+      "birth_month": 12,
+      "nationality": "Italian",
+      "nationality_group": "european",
+      "hometown": "Biella, Piedmont",
+      "lives_now": "A Brera apartment her father bought as an investment and she treats as a studio",
+      "tier": "family_money",
+      "family": "Fourth generation of a Biella wool-weaving family whose mill sells cloth to the big tailoring houses. Her father runs it; her mother is on the board of a Turin museum. One sister, at Bocconi.",
+      "education": "A Turin international school; Product Design at Politecnico di Milano.",
+      "work": {
+        "headline": "Junior designer at a Milan furniture brand",
+        "now": "Designs lighting and small objects; showed a lamp at the Salone del Mobile satellite fair in 2025 that sold out its first run.",
+        "history": ["Internship at a Paris fashion house's home line, 2022", "Joined the Milan brand in 2023"]
+      },
+      "looks": {
+        "height_cm": 168,
+        "build": "Curvy",
+        "hair": "Black, thick, worn up",
+        "eyes": "Dark brown",
+        "dress": "Her family's cloth made into everything, vintage Prada, a lot of tortoiseshell"
+      },
+      "voice": "Warm Piemontese Italian, emphatic English, argues about design like it's football.",
+      "temperament": "Passionate, impatient, loyal, sulks magnificently for exactly one hour.",
+      "quirk": "Touches every fabric in a room and can tell you the weight in grams.",
+      "interests": ["design history", "Juventus", "skiing at Cervinia", "cooking risotto badly"],
+      "wants_2025": "Her own studio, and to be known for her work rather than her family's mill.",
+      "rooms": ["fashion_week_milan", "fashion_week_paris", "art_opening", "dinner_party", "ski", "summer_mediterranean"],
+      "cities": ["Milan", "Paris", "Turin"],
+      "partner_eligible": true,
+      "ties": [{ "to": "cast_alienor_de_lauriere_sennac", "how": "Best friend since 2022" }],
+      "world_link": null
+    },
+    {
+      "id": "cast_ines_valverde",
+      "name": "Inés Valverde",
+      "sex": "female",
+      "birth_year": 2002,
+      "birth_month": 8,
+      "nationality": "Spanish",
+      "nationality_group": "european",
+      "hometown": "Chamberí, Madrid",
+      "lives_now": "Shares a flat in Madrid's Malasaña with two architecture students; in Paris and Milan for the shows",
+      "tier": "professional",
+      "family": "Mother an architect, father a civil servant at the Ministry of Culture. One younger brother who plays basketball.",
+      "education": "Colegio Estudio, Madrid; studying Architecture at the Polytechnic University of Madrid part-time.",
+      "work": {
+        "headline": "Model, studying architecture between seasons",
+        "now": "Walks the big Paris and Milan shows each season and shoots campaigns for Spanish brands; takes her drawing boards to castings.",
+        "history": ["Scouted at a Madrid metro station at sixteen", "First Paris show season, 2021"]
+      },
+      "credits": [
+        "Walked eighteen shows in the September 2024 season",
+        "Campaigns for two Spanish fashion brands (2024–25)",
+        "A Vogue Spain cover story (2023)"
+      ],
+      "looks": {
+        "height_cm": 179,
+        "build": "Long, angular",
+        "hair": "Dark brown, cropped short",
+        "eyes": "Green",
+        "dress": "Off duty: jeans, white T-shirt, her grandfather's watch, nothing else"
+      },
+      "voice": "Madrileña, direct, hilarious about the absurdity of modelling; switches to architecture talk with visible relief.",
+      "temperament": "Grounded, curious, unimpressed by fame, competitive at everything.",
+      "quirk": "Sketches the buildings at every casting location and rates them out of ten in a notebook.",
+      "interests": ["brutalist architecture", "Real Madrid basketball", "flamenco guitar", "night swimming"],
+      "wants_2025": "To finish her degree before she's thirty and design one building with her name on it.",
+      "rooms": ["fashion_week_paris", "fashion_week_milan", "fashion_week_london", "festival", "summer_mediterranean", "east_london_club"],
+      "cities": ["Madrid", "Paris", "Milan", "London"],
+      "partner_eligible": true,
+      "ties": [{ "to": "cast_freja_sandahl", "how": "Friends since a 2023 shoot; they travel together in show season" }],
+      "world_link": null
+    },
+    {
+      "id": "cast_mathis_kerbrat",
+      "name": "Mathis Kerbrat",
+      "sex": "male",
+      "birth_year": 1996,
+      "birth_month": 1,
+      "nationality": "French",
+      "nationality_group": "european",
+      "hometown": "Concarneau, Brittany",
+      "lives_now": "A tiny flat in the 11e above a bakery",
+      "tier": "modest",
+      "family": "Father a fisherman, mother runs a crêperie on the port. Two sisters still in Brittany.",
+      "education": "Lycée hôtelier in Dinard.",
+      "work": {
+        "headline": "Sous-chef at a small, much-booked bistro in the 11e",
+        "now": "Runs the kitchen four nights a week and does the fish. Has been offered his own place by an investor and is trying to work out if he trusts him.",
+        "history": ["Commis in a starred Breton restaurant", "Two years in a Copenhagen kitchen", "Sous-chef in Paris since 2023"]
+      },
+      "looks": {
+        "height_cm": 177,
+        "build": "Compact, burns on his forearms",
+        "hair": "Light brown, short",
+        "eyes": "Blue",
+        "dress": "Kitchen whites or a striped Breton top and jeans; owns one jacket"
+      },
+      "voice": "Breton French, few words, says something blunt and kind and goes back to cooking.",
+      "temperament": "Shy, intense, softens completely after midnight and a glass of cider.",
+      "quirk": "Will only eat oysters he has opened himself.",
+      "interests": ["fishing", "Stade Rennais", "Breton music", "Japanese knives"],
+      "wants_2025": "His own twenty-cover restaurant, on his own terms.",
+      "rooms": ["dinner_party", "pub", "summer_mediterranean"],
+      "cities": ["Paris", "Brittany"],
+      "partner_eligible": false,
+      "ties": [{ "to": "cast_gaspard_de_lauriere_sennac", "how": "Old friend; Gaspard supplies the bistro's wine" }],
+      "world_link": null
+    },
+    {
+      "id": "cast_freja_sandahl",
+      "name": "Freja Sandahl",
+      "sex": "female",
+      "birth_year": 2000,
+      "birth_month": 5,
+      "nationality": "Swedish",
+      "nationality_group": "european",
+      "hometown": "Gothenburg",
+      "lives_now": "A shared flat in Belleville, Paris",
+      "tier": "professional",
+      "family": "Father a ferry captain on the Gothenburg–Frederikshavn route, mother an art teacher. One older brother, a sound engineer in Stockholm.",
+      "education": "Gothenburg's Hvitfeldtska gymnasium; Photography at HDK-Valand.",
+      "work": {
+        "headline": "First assistant to a Paris fashion photographer; shoots her own portraits",
+        "now": "Assists on campaign and magazine shoots across Europe and is building her own portfolio of friends photographed on film.",
+        "history": ["Assisted on shoots in Stockholm, 2021", "Moved to Paris, 2022"]
+      },
+      "credits": [
+        "First assistant on campaigns for three Paris houses (2023–25)",
+        "Her own portrait series 'Backstage, Before' shown at a Belleville gallery (2025)"
+      ],
+      "looks": {
+        "height_cm": 176,
+        "build": "Tall, strong",
+        "hair": "Ash blonde, long, usually under a cap",
+        "eyes": "Blue",
+        "dress": "Cargo trousers, an old Leica on her shoulder, a vintage Acne leather jacket"
+      },
+      "voice": "Swedish-accented English, very dry, says less than she sees.",
+      "temperament": "Calm, watchful, kind, finds people more interesting than parties.",
+      "quirk": "Photographs every hotel room she sleeps in, from the same corner, the moment she arrives.",
+      "interests": ["film photography", "sailing", "Ingmar Bergman", "cold-water swimming"],
+      "wants_2025": "Her first solo commission for a magazine, credited under her own name.",
+      "rooms": ["fashion_week_paris", "fashion_week_milan", "art_opening", "east_london_club", "festival"],
+      "cities": ["Paris", "Stockholm", "Gothenburg", "London"],
+      "partner_eligible": true,
+      "ties": [{ "to": "cast_ines_valverde", "how": "Show-season travelling partner" }],
+      "world_link": null
+    }
+  ]
+}

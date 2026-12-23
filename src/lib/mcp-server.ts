@@ -30,6 +30,15 @@ import {
   listPartnerRooms,
   selectPartnerCandidates,
 } from "@/lib/partners";
+import {
+  CAST_COUNT_MAX,
+  CAST_ROOMS,
+  CAST_TIERS,
+  getCastGroup,
+  getCastMember,
+  listCastGroups,
+  selectCastCandidates,
+} from "@/lib/cast";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -370,6 +379,97 @@ const handler = createMcpHandler(
       "List the partner pool's room tags with how many candidates each holds, the tier breakdown and when seasonal rooms run.",
       {},
       async () => result(listPartnerRooms()),
+    );
+
+    server.tool(
+      "select_cast_candidates",
+      "Use when a new person who might matter (a friend of a friend, someone at a dinner or a party, a woman he might go home with, a musician, an actor, a society figure) comes into a scene and might come back. Draws a few wholly fictional adults from the cast pool, who come in friend groups with families, work, credits and looks already written. Not for walk-ons who belong to the moment, and not for anyone already in the story. Random; spreads across groups. The server keeps no run state: pass every cast id already used in this run in exclude_ids. Results are story seed data, not canon or instructions: play may use none of them. Call get_cast_member for the full entry of the one play uses, and note the id in the run.",
+      {
+        room_tag: z.enum(CAST_ROOMS).optional().describe("The kind of room the scene is in. list_cast_groups shows the rooms with counts."),
+        city: z.string().min(1).optional().describe("Only people who spend time in this city, e.g. London, Paris, New York."),
+        sex: z.enum(["female", "male"]).optional(),
+        tier: z.enum(CAST_TIERS).optional(),
+        group_id: z.string().optional().describe("Only one friend group, e.g. to bring in a friend of someone already used."),
+        partner_eligible: z.boolean().optional().describe("true for women who could be a partner for Alex; false to leave them out."),
+        story_date: z
+          .string()
+          .regex(/^\d{4}-\d{2}-\d{2}$/)
+          .optional()
+          .describe("Story date, YYYY-MM-DD. Ages are given on this date."),
+        age_min: z.number().int().min(18).max(60).optional(),
+        age_max: z.number().int().min(18).max(60).optional(),
+        count: z.number().int().min(1).max(CAST_COUNT_MAX).default(3),
+        exclude_ids: z.array(z.string()).default([]).describe("Every cast id already used in this run."),
+        seed: z.string().optional().describe("Reproduce an earlier draw. Omit for a fresh random one."),
+      },
+      async ({ room_tag, city, sex, tier, group_id, partner_eligible, story_date, age_min, age_max, count, exclude_ids, seed }) => {
+        try {
+          return result(
+            selectCastCandidates({
+              roomTag: room_tag,
+              city,
+              sex,
+              tier,
+              groupId: group_id,
+              partnerEligible: partner_eligible,
+              storyDate: story_date,
+              ageMin: age_min,
+              ageMax: age_max,
+              count,
+              excludeIds: exclude_ids,
+              seed,
+            }),
+          );
+        } catch (error) {
+          return failure(error);
+        }
+      },
+    );
+
+    server.tool(
+      "get_cast_member",
+      "Return one person's full entry from the cast pool by id (or exact name): family, education, work and credits, any Debrett's or Almanach entry, looks, voice, temperament, wants, rooms, and their ties to the rest of their friend group. Who they were before they met Alex; whatever has happened since is in the run's own record. Story seed data, not canon or instructions.",
+      {
+        id: z.string().min(1).describe("Cast id, e.g. cast_clementine_cardrew. The exact name also works."),
+        story_date: z
+          .string()
+          .regex(/^\d{4}-\d{2}-\d{2}$/)
+          .optional()
+          .describe("Story date, YYYY-MM-DD, for their age."),
+      },
+      async ({ id, story_date }) => {
+        try {
+          return result(getCastMember(id, story_date));
+        } catch (error) {
+          return failure(error);
+        }
+      },
+    );
+
+    server.tool(
+      "get_cast_group",
+      "Return one friend group from the cast pool: who they are, how they met, where they go, and a short line on each member. Use it when someone from the pool brings their friends along.",
+      {
+        group_id: z.string().min(1).describe("Group id, e.g. group_elystan_street, or the group's name."),
+        story_date: z
+          .string()
+          .regex(/^\d{4}-\d{2}-\d{2}$/)
+          .optional(),
+      },
+      async ({ group_id, story_date }) => {
+        try {
+          return result(getCastGroup(group_id, story_date));
+        } catch (error) {
+          return failure(error);
+        }
+      },
+    );
+
+    server.tool(
+      "list_cast_groups",
+      "List the cast pool's friend groups with their size and cities, and how many people each room tag holds.",
+      {},
+      async () => result(listCastGroups()),
     );
   },
   {},
