@@ -1,0 +1,270 @@
+{
+  "group": {
+    "id": "group_lamda_year",
+    "name": "The LAMDA year",
+    "summary": "Actors from one LAMDA graduating year and the people they collected on the way: one breakout, one Netflix regular, one at the National, a comedy writer, a West End lead and a voice actor. They still do each other's self-tapes.",
+    "how_they_met": "Callum, Nell, Anjali and Lukas graduated from LAMDA together in 2022. Dominic wrote the comedy showcase they did that spring; Grace was in a fringe musical with Anjali in 2023.",
+    "where_they_go": "The French House and the Coach and Horses in Soho, press nights, the Groucho on Nell's membership, Edinburgh in August, a rented cottage in Suffolk at New Year.",
+    "cities": ["London", "Edinburgh"]
+  },
+  "members": [
+    {
+      "id": "cast_callum_breslin",
+      "name": "Callum Breslin",
+      "sex": "male",
+      "birth_year": 1999,
+      "birth_month": 3,
+      "nationality": "British (Scottish)",
+      "nationality_group": "british",
+      "hometown": "Shawlands, Glasgow",
+      "lives_now": "A flat in Hackney he bought in spring 2025 and has not finished furnishing",
+      "tier": "famous",
+      "family": "Mother a nurse at the Queen Elizabeth University Hospital, father a black-cab driver turned driving instructor. One younger sister doing nursing at Caledonian.",
+      "education": "Shawlands Academy; Royal Conservatoire of Scotland youth programme; LAMDA (BA Acting, 2022).",
+      "work": {
+        "headline": "Actor; breakout of 2024 in Channel 4's 'The Crossing Season'",
+        "now": "Shooting a feature in Belfast in autumn 2025; Independent Talent represent him. Recognised on the bus now and still taking the bus.",
+        "history": ["Theatre: 'The Kelpie' at the Traverse, Edinburgh (2022)", "TV: a guest lead in a BBC Scotland crime drama (2023)"]
+      },
+      "credits": [
+        "Danny Kerr in 'The Crossing Season' (Channel 4, six parts, 2024); BAFTA TV Breakthrough nomination",
+        "Lead in 'Low Water' at the Royal Court (spring 2025)",
+        "Feature: 'The Lamplighters' (shooting Belfast, autumn 2025)"
+      ],
+      "looks": {
+        "height_cm": 178,
+        "build": "Lean, restless",
+        "hair": "Dark brown, short at the sides, a mess on top",
+        "eyes": "Blue",
+        "dress": "Old Celtic tops, a good black coat the costume department let him keep, white trainers"
+      },
+      "voice": "Glaswegian, quick, swears as punctuation, goes very quiet when something matters.",
+      "temperament": "Hungry, funny, suspicious of anything too easy; generous with other actors.",
+      "quirk": "Reads every script he's sent out loud in the bath, all the parts.",
+      "interests": ["Celtic FC", "boxing gyms", "Scottish folk music", "his gran's cooking"],
+      "wants_2025": "A film lead that isn't a hard man, and to buy his mum a car without her finding out it was him.",
+      "rooms": ["theatre", "soho_club", "pub", "gig", "festival", "music_industry_party", "football_match"],
+      "cities": ["London", "Glasgow", "Belfast"],
+      "partner_eligible": false,
+      "ties": [
+        { "to": "cast_nell_garrow", "how": "Classmate; they dated for two terms at LAMDA and are now each other's first call" },
+        { "to": "cast_dominic_fairley", "how": "Flatmate in their first year out" }
+      ],
+      "world_link": null
+    },
+    {
+      "id": "cast_nell_garrow",
+      "name": "Nell Garrow",
+      "sex": "female",
+      "birth_year": 2000,
+      "birth_month": 6,
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Belsize Park, London",
+      "lives_now": "A rented garden flat in Primrose Hill with a rescue greyhound called Pinter",
+      "tier": "famous",
+      "family": "Both parents run an independent television production company that makes documentaries for the BBC. One older brother, a junior doctor.",
+      "education": "Highgate School; LAMDA (BA Acting, 2022).",
+      "work": {
+        "headline": "Actress; plays the youngest sister in Netflix's period drama 'Mercer Street'",
+        "now": "Waiting on season three of 'Mercer Street' and doing a Chekhov at the Almeida in the meantime. Conscious people say her parents got her the first job; they didn't, and she still wants to prove it.",
+        "history": ["'Mercer Street' season one, 2023; season two, 2024", "A Radio 4 drama series, 2023"]
+      },
+      "credits": [
+        "Kitty Mercer in 'Mercer Street' (Netflix, 2023–)",
+        "Irina in 'Three Sisters' at the Almeida (autumn 2025)",
+        "Short film 'Hold Music' (BFI Flare, 2024)"
+      ],
+      "looks": {
+        "height_cm": 163,
+        "build": "Small, quick, a dancer's neck",
+        "hair": "Dark brown, cut in a fringe",
+        "eyes": "Brown",
+        "dress": "Simone Rocha when she's working, a men's Levi's jacket and ballet flats when she isn't"
+      },
+      "voice": "North London, fast, self-mocking about her own privilege before anyone else can be.",
+      "temperament": "Warm, anxious, loyal, a brilliant mimic.",
+      "quirk": "Does everyone's voicemail greeting in the voice of a different Bond villain.",
+      "interests": ["Chekhov", "greyhound rescue", "Hampstead Heath ponds", "eighties films"],
+      "wants_2025": "A part with no corset in it, and a reason to stop checking 'Mercer Street' renewal rumours.",
+      "rooms": ["theatre", "soho_club", "dinner_party", "art_opening", "mayfair_club", "fashion_week_london"],
+      "cities": ["London"],
+      "partner_eligible": true,
+      "ties": [
+        { "to": "cast_callum_breslin", "how": "Ex from drama school; now his closest friend" },
+        { "to": "cast_anjali_raman", "how": "Classmate; they swap scripts" }
+      ],
+      "world_link": null
+    },
+    {
+      "id": "cast_anjali_raman",
+      "name": "Anjali Raman",
+      "sex": "female",
+      "birth_year": 1999,
+      "birth_month": 11,
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Oadby, Leicester",
+      "lives_now": "A shared house in Camberwell with two stage managers",
+      "tier": "professional",
+      "family": "Father a GP in Leicester, mother a pharmacist. A younger brother at Imperial studying engineering who sends her his engineering memes.",
+      "education": "Leicester Grammar School; English at Warwick; LAMDA (MA Classical Acting, 2022).",
+      "work": {
+        "headline": "Stage actress, in the National Theatre's company this year",
+        "now": "Playing Hermia in the National's 'A Midsummer Night's Dream' and understudying in the other rep show. Teaches a Saturday youth drama class in Peckham.",
+        "history": ["Regional rep: Chichester and Leeds Playhouse, 2022–23", "First Olivier-eligible role at the Donmar, 2024"]
+      },
+      "credits": [
+        "Hermia in 'A Midsummer Night's Dream' (National Theatre, Olivier, 2025)",
+        "'The Glass Hour' at the Donmar Warehouse (2024)",
+        "A recurring role in the BBC One hospital drama 'Westgate' (2023)"
+      ],
+      "looks": {
+        "height_cm": 160,
+        "build": "Slight, upright, very still on stage",
+        "hair": "Black, long, a single grey streak she refuses to dye",
+        "eyes": "Dark brown",
+        "dress": "Charity-shop tailoring, big earrings, Doc Martens"
+      },
+      "voice": "Clear East Midlands vowels that come back when she's drunk; quotes Shakespeare at people as a weapon.",
+      "temperament": "Serious about the work, silly about everything else, fierce about fairness.",
+      "quirk": "Keeps a running list of every actor who has called her 'Priya' by mistake.",
+      "interests": ["Shakespeare", "Leicester City", "competitive Scrabble", "her nani's recipes"],
+      "wants_2025": "To play a lead at the National before thirty and to stop being offered the best friend.",
+      "rooms": ["theatre", "pub", "dinner_party", "gig", "festival"],
+      "cities": ["London", "Leicester"],
+      "partner_eligible": true,
+      "ties": [
+        { "to": "cast_nell_garrow", "how": "Classmate; script-swapping partner" },
+        { "to": "cast_grace_ilesanmi", "how": "Shared a dressing room in a 2023 fringe musical" }
+      ],
+      "world_link": null
+    },
+    {
+      "id": "cast_dominic_fairley",
+      "name": "Dominic Fairley",
+      "sex": "male",
+      "birth_year": 1998,
+      "birth_month": 5,
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Stroud, Gloucestershire",
+      "lives_now": "A flat above a launderette in Dalston",
+      "tier": "professional",
+      "family": "Mother a ceramicist, father a secondary-school maths teacher. Parents divorced amicably; he jokes they're better at it than most couples are at marriage.",
+      "education": "Marling School, Stroud; English at Cambridge (Footlights).",
+      "work": {
+        "headline": "Comedy writer-performer; co-created BBC Three's sitcom 'Night Porter'",
+        "now": "Writing series two of 'Night Porter' and touring a new hour to the Edinburgh Fringe every August.",
+        "history": ["Footlights tour, 2019", "Staff writer on a Channel 4 panel show, 2021–22", "Edinburgh Comedy Award nominee, 2023"]
+      },
+      "credits": [
+        "Co-creator and star of 'Night Porter' (BBC Three, 2024)",
+        "Stand-up hour 'Small Talk' (Edinburgh Fringe, 2023; Soho Theatre run, 2024)",
+        "Writer on the LAMDA comedy showcase, 2022"
+      ],
+      "looks": {
+        "height_cm": 190,
+        "build": "Tall, gangly, all elbows",
+        "hair": "Ginger, thinning early and talking about it on stage",
+        "eyes": "Green",
+        "dress": "Corduroy, a bucket hat, the same blue Uniqlo jumper in three sizes"
+      },
+      "voice": "Soft West Country, deadpan, builds an absurd idea one plain sentence at a time.",
+      "temperament": "Shy until he isn't, kind, quietly sad on Sundays, adored by everyone's parents.",
+      "quirk": "Writes every joke on index cards and keeps them in shoeboxes sorted by how much his mum laughed.",
+      "interests": ["the Fringe", "Victoria Wood", "birdwatching", "Gloucester Rugby"],
+      "wants_2025": "A second series and a sold-out Soho Theatre run, and to stop writing about his parents.",
+      "rooms": ["theatre", "pub", "festival", "soho_club", "gig"],
+      "cities": ["London", "Edinburgh"],
+      "partner_eligible": false,
+      "ties": [
+        { "to": "cast_callum_breslin", "how": "Former flatmate" },
+        { "to": "cast_lukas_hartung", "how": "Plays the night manager in 'Night Porter'" }
+      ],
+      "world_link": null
+    },
+    {
+      "id": "cast_grace_ilesanmi",
+      "name": "Grace Ilesanmi",
+      "sex": "female",
+      "birth_year": 2001,
+      "birth_month": 1,
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Thornton Heath, Croydon",
+      "lives_now": "Still at her mum's in Thornton Heath, saving for a deposit",
+      "tier": "modest",
+      "family": "Mother a ward sister at Croydon University Hospital, father a bus driver; Nigerian-British, Pentecostal, very proud. Two younger brothers.",
+      "education": "Harris Academy Purley; Arts Educational Schools (BA Musical Theatre, 2022).",
+      "work": {
+        "headline": "West End lead in the musical 'Copper Kettle' at the Garrick",
+        "now": "Eight shows a week as Nancy in 'Copper Kettle'. Two of her songs from the show have millions of plays and she has started being recognised in Tesco.",
+        "history": ["Ensemble and understudy on a big West End revival, 2022–23", "Fringe musical with Anjali at the Southwark Playhouse, 2023"]
+      },
+      "credits": [
+        "Nancy in 'Copper Kettle' (Garrick Theatre, 2024–)",
+        "Cast recording of 'Copper Kettle' (2025)",
+        "Southwark Playhouse: 'Bright Young Things' (2023)"
+      ],
+      "looks": {
+        "height_cm": 170,
+        "build": "Strong, a dancer",
+        "hair": "Braids down to her waist this year",
+        "eyes": "Dark brown",
+        "dress": "Matching tracksuits on show days, a big statement dress and heels she can't walk in on nights out"
+      },
+      "voice": "South London, huge laugh, belts in conversation, calls everyone 'babes'.",
+      "temperament": "Joyful, disciplined, protective of her voice and her family.",
+      "quirk": "Steams her voice over a bowl of hot water before every show and makes visitors wait while she does.",
+      "interests": ["gospel choir", "Crystal Palace FC", "Nollywood box sets", "skincare"],
+      "wants_2025": "To move out of her mum's, and an Olivier nomination she pretends she isn't thinking about.",
+      "rooms": ["theatre", "soho_club", "gig", "music_industry_party", "festival", "east_london_club"],
+      "cities": ["London"],
+      "partner_eligible": true,
+      "ties": [{ "to": "cast_anjali_raman", "how": "Old dressing-room friend" }],
+      "world_link": null
+    },
+    {
+      "id": "cast_lukas_hartung",
+      "name": "Lukas Hartung",
+      "sex": "male",
+      "birth_year": 1998,
+      "birth_month": 8,
+      "nationality": "German-British",
+      "nationality_group": "european",
+      "hometown": "Hamburg, and Ealing from age nine",
+      "lives_now": "A one-bed in Walthamstow with a home studio in the wardrobe",
+      "tier": "professional",
+      "family": "German father, an engineer at an aerospace firm; English mother, a speech therapist. One older sister in Berlin.",
+      "education": "Ealing's Drayton Manor High School; LAMDA (BA Acting, 2022).",
+      "work": {
+        "headline": "Actor and voice actor; the night manager in 'Night Porter'",
+        "now": "Steady work in video-game voice capture and audiobooks, a supporting part in 'Night Porter' and a recurring German-speaking role in a Sky spy drama.",
+        "history": ["Motion capture for a big fantasy game, 2023", "Narrated a bestselling thriller audiobook series"]
+      },
+      "credits": [
+        "Kristof, the night manager, in 'Night Porter' (BBC Three, 2024)",
+        "Recurring role in 'Dead Drop' (Sky Atlantic, 2025)",
+        "Narrator of the 'Harbour' thriller audiobooks (2023–25)"
+      ],
+      "looks": {
+        "height_cm": 184,
+        "build": "Rangy, a climber",
+        "hair": "Fair, collar-length",
+        "eyes": "Grey",
+        "dress": "Climbing trousers, a faded Hamburg football shirt, a leather jacket from a flea market"
+      },
+      "voice": "Very English, with German slipping in when he swears; a radio voice he is a bit embarrassed by.",
+      "temperament": "Even, practical, the friend who fixes things and remembers the address.",
+      "quirk": "Can do any British regional accent on request but always ends up in Cardiff.",
+      "interests": ["bouldering", "St. Pauli football", "synthesizers", "German poetry he won't admit to"],
+      "wants_2025": "To be seen on screen as much as he is heard, and to climb in the Frankenjura in September.",
+      "rooms": ["theatre", "pub", "gig", "east_london_club", "festival"],
+      "cities": ["London", "Hamburg"],
+      "partner_eligible": false,
+      "ties": [{ "to": "cast_dominic_fairley", "how": "Works on his show; they write sketches together" }],
+      "world_link": null
+    }
+  ]
+}

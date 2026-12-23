@@ -1,0 +1,245 @@
+{
+  "group": {
+    "id": "group_transatlantic",
+    "name": "The transatlantic lot",
+    "summary": "Young Americans who split their time between New York, Los Angeles and London: a supermarket-fortune granddaughter in film development, an agent's assistant, an Atlanta model, a Minnesota founder who sold early, a Broadway actress and a Miami property heir at business school in London.",
+    "how_they_met": "Hollis and Simone were roommates at Juilliard's summer intensive as teenagers; Jonah and Wes met at a Sundance party in 2024; Eli is Hollis's cousin's college roommate; Tatum walked a show Simone's boyfriend was styling.",
+    "where_they_go": "Dinners at Carbone and Via Carota in New York, the Chateau Marmont and Giorgio Baldi in LA, members' clubs in London, the Hamptons in July, Art Basel Miami Beach in December, Sundance in January.",
+    "cities": ["New York", "Los Angeles", "London", "Miami"]
+  },
+  "members": [
+    {
+      "id": "cast_hollis_pruett",
+      "name": "Hollis Pruett",
+      "sex": "female",
+      "birth_year": 2000,
+      "birth_month": 2,
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Upper East Side, New York, and a farm in the Hudson Valley",
+      "lives_now": "A West Village walk-up she insists on paying rent for herself",
+      "tier": "family_money",
+      "family": "Granddaughter of the founder of a regional supermarket chain across the mid-Atlantic, sold to a national group in 2011. Her father runs the family office; her mother chairs a ballet company board. One younger brother at Princeton.",
+      "education": "The Brearley School; English at Brown.",
+      "work": {
+        "headline": "Development executive at an independent film company in New York",
+        "now": "Reads two scripts a day, finds books to option and has one film she found in production. Spends a month in London each autumn for the festival and the agencies.",
+        "history": ["Assistant at a literary agency, 2022", "Development coordinator, 2023; executive since 2025"]
+      },
+      "credits": ["Found and brought in the novel behind a film shooting in Ireland in 2025 (associate producer credit)"],
+      "looks": {
+        "height_cm": 167,
+        "build": "Slim, a tennis player",
+        "hair": "Light brown, long, blunt-cut",
+        "eyes": "Blue",
+        "dress": "The Row when she's trying, cashmere and jeans when she isn't, never a logo"
+      },
+      "voice": "Fast New York, ironic, very well read, interrupts with 'okay but' and is usually right.",
+      "temperament": "Driven, wry, privately insecure about the money, a fiercely good friend.",
+      "quirk": "Keeps a spreadsheet of every film she's seen since 2014, with a column for who she saw it with.",
+      "interests": ["independent film", "tennis", "the Knicks", "secondhand bookshops"],
+      "wants_2025": "To produce a film in her own name and to get through a family Thanksgiving without the inheritance coming up.",
+      "rooms": ["dinner_party", "art_opening", "mayfair_club", "theatre", "summer_season", "festival"],
+      "cities": ["New York", "London", "Los Angeles"],
+      "partner_eligible": true,
+      "ties": [
+        { "to": "cast_simone_ruffin", "how": "Friends since a teenage summer intensive" },
+        { "to": "cast_eli_navarro", "how": "Her cousin's college roommate; her London plus-one" }
+      ],
+      "world_link": null
+    },
+    {
+      "id": "cast_jonah_feld",
+      "name": "Jonah Feld",
+      "sex": "male",
+      "birth_year": 1999,
+      "birth_month": 7,
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Santa Monica, California",
+      "lives_now": "A rented bungalow in Silver Lake with a lemon tree",
+      "tier": "family_money",
+      "family": "Son of a television showrunner and a family-law attorney. Parents divorced when he was ten; he is close to both and their new families.",
+      "education": "Harvard-Westlake; Film and Television at USC.",
+      "work": {
+        "headline": "Assistant to a senior agent at a Los Angeles talent agency",
+        "now": "Rolls calls for twelve hours a day, reads everything, and is due for promotion to coordinator. Hopes to be an agent by 2027.",
+        "history": ["The agency mailroom, 2021", "Assistant on the motion-picture desk since 2023"]
+      },
+      "looks": {
+        "height_cm": 176,
+        "build": "Slight, wiry",
+        "hair": "Dark, curly",
+        "eyes": "Brown",
+        "dress": "A good suit for the office, a vintage Lakers T-shirt at weekends, a Casio he refuses to replace"
+      },
+      "voice": "Rapid LA industry talk he mocks while using; genuinely kind under it.",
+      "temperament": "Anxious, ambitious, extremely funny, works too hard.",
+      "quirk": "Can recite the opening weekend gross of almost any film released since 2010.",
+      "interests": ["the Lakers", "box-office numbers", "surfing badly", "his grandmother's Shabbat dinners"],
+      "wants_2025": "Promotion, and a weekend without his phone.",
+      "rooms": ["music_industry_party", "dinner_party", "festival", "theatre", "soho_club"],
+      "cities": ["Los Angeles", "New York", "London"],
+      "partner_eligible": false,
+      "ties": [{ "to": "cast_wes_dalgaard", "how": "Met at Sundance in 2024; Wes asks him which films to put money into" }],
+      "world_link": null
+    },
+    {
+      "id": "cast_tatum_hayes",
+      "name": "Tatum Hayes",
+      "sex": "female",
+      "birth_year": 2001,
+      "birth_month": 12,
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Decatur, Georgia",
+      "lives_now": "A Brooklyn apartment in Fort Greene; on the road most of the year",
+      "tier": "famous",
+      "family": "Mother a high-school principal, father a pastor and former college linebacker. Two younger brothers, one at Morehouse.",
+      "education": "Decatur High School; one year of Communications at Spelman before modelling took over.",
+      "work": {
+        "headline": "Model; walks the major New York, Milan and Paris shows",
+        "now": "A fragrance campaign that put her on billboards across the US in 2025, steady runway work, and a podcast with her brother about being from Georgia in fashion.",
+        "history": ["Scouted at an Atlanta mall at seventeen", "First New York season, 2020"]
+      },
+      "credits": [
+        "Face of a US fragrance launch (2025)",
+        "Walked thirty shows in the February 2025 season",
+        "Co-host of the podcast 'Peach State' (2024–)"
+      ],
+      "looks": {
+        "height_cm": 180,
+        "build": "Tall, athletic",
+        "hair": "Natural, worn in a short crop",
+        "eyes": "Dark brown",
+        "dress": "Off duty: sweats, gold jewellery, perfect trainers; on a night out, something nobody else would dare wear"
+      },
+      "voice": "Southern warmth, sharp, very quick; says 'bless your heart' as a weapon.",
+      "temperament": "Confident, generous, fiercely private about her family.",
+      "quirk": "Calls her mother before every show and puts her on speaker in hair and make-up.",
+      "interests": ["college football (Georgia Bulldogs)", "gospel music", "skincare", "fried chicken rankings"],
+      "wants_2025": "To own a business by thirty and buy her parents a house on a lake.",
+      "rooms": ["fashion_week_ny", "fashion_week_paris", "fashion_week_milan", "fashion_week_london", "music_industry_party", "festival", "soho_club"],
+      "cities": ["New York", "Paris", "Milan", "London", "Atlanta"],
+      "partner_eligible": true,
+      "ties": [{ "to": "cast_simone_ruffin", "how": "Friends through Simone's boyfriend, a stylist" }],
+      "world_link": null
+    },
+    {
+      "id": "cast_wes_dalgaard",
+      "name": "Wes Dalgaard",
+      "sex": "male",
+      "birth_year": 1998,
+      "birth_month": 10,
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Edina, Minnesota",
+      "lives_now": "A rented house in Notting Hill for a year, 'to see what London's like'",
+      "tier": "family_money",
+      "family": "Parents a dentist and a high-school chemistry teacher, entirely untouched by his money and slightly baffled by it. One sister, a nurse in Minneapolis.",
+      "education": "Edina High School; Computer Science at Stanford (left after junior year).",
+      "work": {
+        "headline": "Sold a logistics software start-up at twenty-four; now 'figuring out what's next'",
+        "now": "Putting small sums into independent films and London restaurants, learning a lot, losing some money, enjoying himself.",
+        "history": ["Founded a warehouse-routing software company at twenty", "Sold it to a large logistics firm in 2022"]
+      },
+      "looks": {
+        "height_cm": 193,
+        "build": "Very tall, a former rower",
+        "hair": "Blond, short",
+        "eyes": "Blue",
+        "dress": "Patagonia gilet over everything until someone in London told him not to; now experimenting nervously with tailoring"
+      },
+      "voice": "Midwestern-polite, earnest, asks lots of questions and listens to the answers.",
+      "temperament": "Curious, generous, a little lost, completely without snobbery.",
+      "quirk": "Writes thank-you cards by hand for everything, including drinks.",
+      "interests": ["ice hockey (Minnesota Wild)", "rowing", "film financing", "learning to cook"],
+      "wants_2025": "To find work that matters more than money, and to understand cricket.",
+      "rooms": ["dinner_party", "mayfair_club", "festival", "polo", "summer_season", "pub"],
+      "cities": ["London", "Los Angeles", "Minneapolis"],
+      "partner_eligible": false,
+      "ties": [{ "to": "cast_jonah_feld", "how": "Asks his advice on film investments" }],
+      "world_link": null
+    },
+    {
+      "id": "cast_simone_ruffin",
+      "name": "Simone Ruffin",
+      "sex": "female",
+      "birth_year": 1999,
+      "birth_month": 9,
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Prince George's County, Maryland",
+      "lives_now": "A one-bed in Harlem near Hamilton Heights",
+      "tier": "famous",
+      "family": "Father a federal attorney, mother a choir director. One older brother, a firefighter in Baltimore.",
+      "education": "Duke Ellington School of the Arts, Washington DC; Drama at Juilliard (2021).",
+      "work": {
+        "headline": "Broadway actress; leads the revival of 'The Mercy Seat Hotel'",
+        "now": "Eight shows a week on Broadway, a Tony nomination in 2025, and a supporting part in an HBO limited series shooting in winter.",
+        "history": ["Off-Broadway debut at the Public, 2022", "Broadway debut as an understudy, 2023"]
+      },
+      "credits": [
+        "Lead in 'The Mercy Seat Hotel' (Broadway revival, 2024–); Tony nomination, 2025",
+        "Off-Broadway: 'Small Mercies' at the Public Theater (2022)",
+        "HBO limited series (shooting winter 2025)"
+      ],
+      "looks": {
+        "height_cm": 165,
+        "build": "Petite, a big presence",
+        "hair": "Long braids or a silk press depending on the month",
+        "eyes": "Dark brown",
+        "dress": "Theatrical, colourful, vintage Ossie Clark she hunts on eBay"
+      },
+      "voice": "Classically trained, can switch from Shakespeare to DMV slang in a sentence; a famous laugh.",
+      "temperament": "Ebullient, disciplined, sentimental, competitive about karaoke.",
+      "quirk": "Sings the last line of every conversation she's enjoyed, quietly, as she leaves.",
+      "interests": ["musical theatre history", "the Washington Commanders", "thrift shopping", "Black theatre archives"],
+      "wants_2025": "A Tony, and a screen role that lets her sing.",
+      "rooms": ["theatre", "dinner_party", "music_industry_party", "gig", "fashion_week_ny"],
+      "cities": ["New York", "London"],
+      "partner_eligible": true,
+      "ties": [
+        { "to": "cast_hollis_pruett", "how": "Teenage summer-intensive roommate, still close" },
+        { "to": "cast_tatum_hayes", "how": "Friends through Simone's boyfriend, a stylist" }
+      ],
+      "world_link": null
+    },
+    {
+      "id": "cast_eli_navarro",
+      "name": "Eli Navarro",
+      "sex": "male",
+      "birth_year": 2000,
+      "birth_month": 3,
+      "nationality": "American",
+      "nationality_group": "american",
+      "hometown": "Coral Gables, Miami",
+      "lives_now": "A serviced apartment in Marylebone during his MBA",
+      "tier": "family_money",
+      "family": "Cuban-American; his grandfather built a Miami property company that now owns half a dozen towers in Brickell. Father runs it; mother runs the family foundation. Three sisters, all older, all bossy.",
+      "education": "Ransom Everglades; Economics at Georgetown; MBA at London Business School (2024–26).",
+      "work": {
+        "headline": "MBA student at London Business School, heir apparent to a Miami property company",
+        "now": "Doing the MBA his father insisted on, interning at a London hotel developer in the summer, and deciding whether to go home.",
+        "history": ["Two years at an investment bank in New York, 2022–24"]
+      },
+      "looks": {
+        "height_cm": 179,
+        "build": "Gym-built",
+        "hair": "Black, slicked back",
+        "eyes": "Brown",
+        "dress": "Loro Piana, linen in all weathers, a Patek his grandfather gave him"
+      },
+      "voice": "Miami English with Spanish woven in, charming, flirty with everyone, more thoughtful than he lets on.",
+      "temperament": "Sociable, family-bound, quietly torn about his future.",
+      "quirk": "Makes Cuban coffee in a stovetop pot in every flat he's ever stayed in, including other people's.",
+      "interests": ["the Miami Heat", "salsa dancing", "architecture", "boats"],
+      "wants_2025": "To decide whether to run the family business or start something of his own, before his father decides for him.",
+      "rooms": ["mayfair_club", "dinner_party", "summer_mediterranean", "polo", "music_industry_party", "soho_club"],
+      "cities": ["London", "Miami", "New York"],
+      "partner_eligible": false,
+      "ties": [{ "to": "cast_hollis_pruett", "how": "His London plus-one; her cousin was his college roommate" }],
+      "world_link": null
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "group": {
+    "id": "group_peckham_studios",
+    "name": "The Peckham studio crowd",
+    "summary": "Working London musicians who share time in a rehearsal-and-recording block under the railway arches in Peckham: a garage DJ-producer, a singer-songwriter, a jazz saxophonist, a string arranger, an engineer and a post-punk bassist. Nobody is rich; everybody works.",
+    "how_they_met": "Danny engineers in the arches studio where the others book time. Remi and Hana met on a session in 2023; Theo plays the late show at Ronnie Scott's where Isla goes on her nights off.",
+    "where_they_go": "Ronnie Scott's late show, Jazz Cafe, Phonox, Peckham Audio, the Bussey Building rooftop, Bar Italia at 3 a.m., Glastonbury and Field Day as crew or acts.",
+    "cities": ["London"]
+  },
+  "members": [
+    {
+      "id": "cast_remi_adesina",
+      "name": "Remi Adesina",
+      "sex": "male",
+      "birth_year": 1998,
+      "birth_month": 2,
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Lewisham, London",
+      "lives_now": "A flat in Peckham Rye he shares with his producer gear and a cat",
+      "tier": "professional",
+      "family": "Mother a primary-school teacher; father a minicab controller who ran a garage sound system in the late nineties and still has the speakers in a lock-up. One older sister, an accountant.",
+      "education": "Prendergast Ladywell School; Music Production at the BIMM Institute London (dropped out in second year once the gigs paid).",
+      "work": {
+        "headline": "UK garage and house DJ-producer",
+        "now": "A monthly residency in south London, guest mixes for Rinse FM, a Boiler Room set in 2024 that did the rounds, and remix work for pop acts that pays his rent.",
+        "history": ["First white-label 12-inch, 2021", "Remixes for three Top 40 pop singles, 2023–25"]
+      },
+      "credits": [
+        "'Lewisham Way' EP (self-released, 2022)",
+        "'Ladywell Shuffle' single (2024), playlisted on Radio 1's Dance Party",
+        "Boiler Room London set (2024)",
+        "Official remixes of three Top 40 singles (2023–25)"
+      ],
+      "looks": {
+        "height_cm": 180,
+        "build": "Solid, a five-a-side midfielder",
+        "hair": "Short twists",
+        "eyes": "Dark brown",
+        "dress": "Stone Island, Wales Bonner trainers, his dad's old Nokia on a chain as a joke"
+      },
+      "voice": "South London, fast, nerdy about records, says 'nah but listen' before every good idea.",
+      "temperament": "Ambitious, cheerful, good at people, quietly worried about money.",
+      "quirk": "Can identify almost any 1999 garage record from the first two bars and will prove it.",
+      "interests": ["UK garage history", "five-a-side", "Millwall (complicatedly)", "Japanese record shops"],
+      "wants_2025": "A proper label deal for an album, and to get his dad's sound system out of the lock-up for a carnival.",
+      "rooms": ["east_london_club", "soho_club", "festival", "music_industry_party", "gig", "pub"],
+      "cities": ["London", "Ibiza"],
+      "partner_eligible": false,
+      "ties": [
+        { "to": "cast_hana_nowicka", "how": "She arranged the strings on his last single" },
+        { "to": "cast_danny_ofori", "how": "Engineer on almost everything he makes" }
+      ],
+      "world_link": null
+    },
+    {
+      "id": "cast_isla_fenwick",
+      "name": "Isla Fenwick",
+      "sex": "female",
+      "birth_year": 2001,
+      "birth_month": 9,
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Tynemouth, North Tyneside",
+      "lives_now": "A rented room in a Nunhead terrace with a piano that came with the house",
+      "tier": "professional",
+      "family": "Father a harbour pilot on the Tyne, mother a florist. An older brother in the Army.",
+      "education": "Tynemouth's King's Priory School; Popular Music at the Leeds Conservatoire.",
+      "work": {
+        "headline": "Singer-songwriter, two EPs out, signed to an independent label",
+        "now": "Opening for bigger acts on UK tours, writing an album and topping up with co-writes for other artists.",
+        "history": ["Busked Northumberland Street for three summers", "BBC Introducing session, 2022", "Support slot on a UK arena tour, spring 2025"]
+      },
+      "credits": [
+        "'North Shields' EP (2023)",
+        "'Small Hours' EP (2024), including 'Priory', synced in a Channel 4 drama",
+        "Co-writer on a 2025 single for a Scandinavian pop act"
+      ],
+      "looks": {
+        "height_cm": 166,
+        "build": "Slight",
+        "hair": "Strawberry blonde, curly, untamed",
+        "eyes": "Blue-green",
+        "dress": "Big knitwear, charity-shop slip dresses, her brother's army boots"
+      },
+      "voice": "Geordie, soft-spoken off stage, very funny on it; writes lyrics in the middle of conversations.",
+      "temperament": "Dreamy, stubborn about her songs, tougher than she looks.",
+      "quirk": "Writes every song first on the house piano with the lid down so the neighbours can't hear it until it's good.",
+      "interests": ["sea swimming", "Newcastle United", "Joni Mitchell", "pub quizzes"],
+      "wants_2025": "To finish an album she's proud of and to headline the Cluny in Newcastle.",
+      "rooms": ["gig", "jazz_club", "festival", "pub", "music_industry_party", "soho_club"],
+      "cities": ["London", "Newcastle"],
+      "partner_eligible": true,
+      "ties": [
+        { "to": "cast_theo_bertolini", "how": "Goes to his late shows; he played sax on her second EP" },
+        { "to": "cast_mae_thornbury", "how": "Housemate for a year in Nunhead" }
+      ],
+      "world_link": null
+    },
+    {
+      "id": "cast_theo_bertolini",
+      "name": "Theo Bertolini",
+      "sex": "male",
+      "birth_year": 1997,
+      "birth_month": 6,
+      "nationality": "British-Italian",
+      "nationality_group": "british",
+      "hometown": "Clerkenwell, London (family café since 1958)",
+      "lives_now": "The flat above his family's café on Exmouth Market",
+      "tier": "professional",
+      "family": "Third generation of a Clerkenwell Italian café family; his father runs the café and his nonna still makes the Sunday ragù. Two younger sisters.",
+      "education": "St Ignatius College, Enfield; Jazz at the Guildhall School of Music & Drama.",
+      "work": {
+        "headline": "Jazz tenor saxophonist; plays the late show at Ronnie Scott's",
+        "now": "Leads a quartet, plays the Ronnie's late show once or twice a month, and does horn sections on pop and soul records.",
+        "history": ["Tomorrow's Warriors youth programme", "Guildhall jazz first, 2019", "Horn section on a big soul revival tour, 2024"]
+      },
+      "credits": [
+        "'Exmouth' (debut quartet album, 2023)",
+        "Horns on Isla Fenwick's 'Small Hours' EP (2024)",
+        "Regular on the Ronnie Scott's late show"
+      ],
+      "looks": {
+        "height_cm": 175,
+        "build": "Stocky",
+        "hair": "Black, thick, swept back",
+        "eyes": "Brown",
+        "dress": "Vintage suits a size too big, open collars, a gold St Christopher"
+      },
+      "voice": "London-Italian, warm, talks with his hands and about food as much as music.",
+      "temperament": "Sociable, romantic, terrible with money, devoted to his nonna.",
+      "quirk": "Keeps a reed in his wallet like other people keep a condom.",
+      "interests": ["Sonny Rollins", "Arsenal", "the café's espresso machine", "Italian football on a Sunday"],
+      "wants_2025": "A second album on a proper jazz label and a summer playing the Umbria Jazz festival.",
+      "rooms": ["jazz_club", "gig", "pub", "dinner_party", "football_match", "festival"],
+      "cities": ["London", "Perugia"],
+      "partner_eligible": false,
+      "ties": [{ "to": "cast_isla_fenwick", "how": "Played on her EP; she comes to his late shows" }],
+      "world_link": null
+    },
+    {
+      "id": "cast_hana_nowicka",
+      "name": "Hana Nowicka",
+      "sex": "female",
+      "birth_year": 2000,
+      "birth_month": 3,
+      "nationality": "British-Polish",
+      "nationality_group": "british",
+      "hometown": "Ealing, London (Polish family)",
+      "lives_now": "A flat in Brixton she shares with her violin, a viola and a dog called Chopin",
+      "tier": "professional",
+      "family": "Polish parents who came over in 2004; her father is a structural engineer and her mother a church organist. A younger brother at the Royal Academy of Music.",
+      "education": "Purcell School of Music; Violin at the Royal College of Music.",
+      "work": {
+        "headline": "Session violinist and string arranger",
+        "now": "Leads the strings on pop sessions, arranges for producers who can't write string parts, and plays in a contemporary string quartet for love.",
+        "history": ["RCM, 2018–22", "First arranger credit on a Top 10 single, 2023", "String quartet residency at Kings Place, 2025"]
+      },
+      "credits": [
+        "String arrangements on Remi Adesina's 'Ladywell Shuffle' (2024)",
+        "Strings on two Top 10 UK singles (2023, 2025)",
+        "Founder of the Vistula Quartet (Kings Place residency, 2025)"
+      ],
+      "looks": {
+        "height_cm": 174,
+        "build": "Tall, long-armed",
+        "hair": "White-blonde, cut very short",
+        "eyes": "Pale blue",
+        "dress": "Black for sessions, a lot of silver rings she takes off to play, a leather trench"
+      },
+      "voice": "Precise, low, switches to Polish on the phone to her mother mid-sentence; brutal about bad intonation.",
+      "temperament": "Exacting, private, wickedly funny once she trusts you.",
+      "quirk": "Hums the bass line of whatever is playing, never the tune.",
+      "interests": ["contemporary classical", "Polish cooking", "Brixton Academy gigs", "long walks with Chopin"],
+      "wants_2025": "To arrange a whole album for one artist, start to finish, with her name on the front.",
+      "rooms": ["gig", "jazz_club", "music_industry_party", "east_london_club", "theatre"],
+      "cities": ["London", "Warsaw"],
+      "partner_eligible": true,
+      "ties": [{ "to": "cast_remi_adesina", "how": "Arranged strings for him; they argue about everything and work brilliantly" }],
+      "world_link": null
+    },
+    {
+      "id": "cast_danny_ofori",
+      "name": "Danny Ofori",
+      "sex": "male",
+      "birth_year": 1996,
+      "birth_month": 11,
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Tottenham, London",
+      "lives_now": "A housing-association flat in Peckham with his girlfriend Kezia, a midwife",
+      "tier": "modest",
+      "family": "Ghanaian-British; mother a care-home manager, father a carpenter. Four siblings, all older.",
+      "education": "Northumberland Park Community School; a sound engineering course at SAE Institute London.",
+      "work": {
+        "headline": "Recording and mix engineer at the arches studio in Peckham",
+        "now": "Records and mixes most of what comes through the building and is starting to get calls from bigger studios in north London.",
+        "history": ["Tea boy at a Kensal Rise studio, 2016", "Assistant engineer at a Soho post house, 2018–21"]
+      },
+      "credits": [
+        "Engineer on Remi Adesina's releases (2021–)",
+        "Mixer on Isla Fenwick's 'Small Hours' EP (2024)",
+        "Assistant engineer on two major-label albums (2019–20)"
+      ],
+      "looks": {
+        "height_cm": 188,
+        "build": "Big and gentle",
+        "hair": "Shaved",
+        "eyes": "Dark brown",
+        "dress": "Black hoodie, black jeans, headphones round his neck at all times"
+      },
+      "voice": "North London, slow, says very little and then something exactly right about a mix.",
+      "temperament": "Patient, unflappable, the calm centre of every session.",
+      "quirk": "Refuses to let anyone else touch the studio's tape machine, which he restored himself.",
+      "interests": ["vintage studio gear", "Spurs", "Ghanaian highlife", "fishing on the Lea"],
+      "wants_2025": "His own room in a bigger studio, and enough money to propose to Kezia properly.",
+      "rooms": ["gig", "music_industry_party", "pub", "football_match"],
+      "cities": ["London"],
+      "partner_eligible": false,
+      "ties": [{ "to": "cast_remi_adesina", "how": "His engineer and oldest friend in the building" }],
+      "world_link": null
+    },
+    {
+      "id": "cast_mae_thornbury",
+      "name": "Mae Thornbury",
+      "sex": "female",
+      "birth_year": 2002,
+      "birth_month": 5,
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Hebden Bridge, West Yorkshire",
+      "lives_now": "A warehouse share in Hackney Wick with nine other people",
+      "tier": "modest",
+      "family": "Mother a potter and father a care worker; grew up above a craft shop. One stepbrother.",
+      "education": "Calder High School; started Fine Art at Goldsmiths and left in her second year for the band.",
+      "work": {
+        "headline": "Bassist in the post-punk band Sister Margins",
+        "now": "Touring small venues, sleeping in a van, working bar shifts at a Dalston venue between tours. The band is on everyone's 'ones to watch' list for 2026.",
+        "history": ["Bar and door work at Dalston venues", "Sister Margins formed in 2022"]
+      },
+      "credits": [
+        "Sister Margins: 'Hymns for Hire' EP (2024)",
+        "Sister Margins: 'Cardinal' single (2025), BBC 6 Music playlist",
+        "Supported two touring American indie bands in UK clubs (2025)"
+      ],
+      "looks": {
+        "height_cm": 158,
+        "build": "Small and wiry",
+        "hair": "Black, bleached at the ends, cut herself",
+        "eyes": "Brown",
+        "dress": "Men's suit trousers, band T-shirts, a lot of eyeliner"
+      },
+      "voice": "Flat West Yorkshire, deadpan, devastating about posh people and fond of them anyway.",
+      "temperament": "Restless, principled, a great dancer, a terrible sleeper.",
+      "quirk": "Owns one plectrum and has never lost it; it's on a string round her neck.",
+      "interests": ["post-punk", "zines", "climbing up things she shouldn't", "Leeds United"],
+      "wants_2025": "A record deal that lets the band keep their masters, and a van that starts first time.",
+      "rooms": ["gig", "east_london_club", "festival", "pub", "art_opening"],
+      "cities": ["London", "Leeds"],
+      "partner_eligible": true,
+      "ties": [{ "to": "cast_isla_fenwick", "how": "Former housemate in Nunhead" }],
+      "world_link": null
+    }
+  ]
+}

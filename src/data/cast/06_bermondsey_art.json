@@ -1,0 +1,249 @@
+{
+  "group": {
+    "id": "group_bermondsey_art",
+    "name": "The Bermondsey art lot",
+    "summary": "Young London art world: a painter fresh out of the RCA, a curator at a Bermondsey gallery, a Mayfair gallery assistant, a sculptor, a Dutch art advisor and a Belfast tattoo artist and illustrator. Private views on Thursdays, someone's studio on Saturdays.",
+    "how_they_met": "Cass and Tunde shared a studio block in Deptford; Nico gave Cass her first group show; Pip and Ros met selling at Frieze in 2023; Marnie tattooed half of them.",
+    "where_they_go": "Thursday private views from Bermondsey to Mayfair, the Marquis of Granby after, studio parties in Deptford, Frieze week in October, Venice for the opening week when there's a Biennale, Margate at weekends.",
+    "cities": ["London", "Margate"]
+  },
+  "members": [
+    {
+      "id": "cast_cass_rowntree",
+      "name": "Cass Rowntree",
+      "sex": "female",
+      "birth_year": 1999,
+      "birth_month": 8,
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Whitby, North Yorkshire",
+      "lives_now": "A studio flat in Deptford where she also paints, which her landlord doesn't know",
+      "tier": "modest",
+      "family": "Mother a fishmonger on Whitby harbour, father a lifeboat mechanic. Parents separated; she is close to both. One half-brother.",
+      "education": "Caedmon College Whitby; Fine Art at Leeds Arts University; MA Painting at the Royal College of Art (2024).",
+      "work": {
+        "headline": "Painter; first solo show sold out in spring 2025",
+        "now": "Large, wet, sea-coloured figurative paintings; a London gallery now represents her and has a waiting list. Still works two shifts a week in a Deptford pub out of habit.",
+        "history": ["RCA degree show, 2024", "Group show at Nico's Bermondsey gallery, 2024", "First solo show, 'Low Tide Saints', spring 2025"]
+      },
+      "credits": [
+        "Solo show 'Low Tide Saints' (2025), sold out",
+        "RCA degree show prize (2024)",
+        "Group show at a Bermondsey gallery (2024)"
+      ],
+      "looks": {
+        "height_cm": 169,
+        "build": "Strong, sturdy",
+        "hair": "Dark red, long, usually with paint in it",
+        "eyes": "Grey",
+        "dress": "Paint-stiff Carhartt overalls, a fisherman's jumper, a black slip dress for openings"
+      },
+      "voice": "Broad North Yorkshire, loud, swears beautifully, laughs at her own success like it's a prank.",
+      "temperament": "Big-hearted, chaotic, intensely disciplined in the studio and nowhere else.",
+      "quirk": "Names every painting after a saint and a pub.",
+      "interests": ["the North Sea", "Whitby Goth Weekend", "Paula Rego", "karaoke"],
+      "wants_2025": "A museum to buy a painting, and a proper studio with a door that locks.",
+      "rooms": ["art_opening", "pub", "east_london_club", "festival", "gig"],
+      "cities": ["London", "Margate", "Whitby"],
+      "partner_eligible": true,
+      "ties": [
+        { "to": "cast_tunde_ogunleye", "how": "Shared a Deptford studio block for two years" },
+        { "to": "cast_nico_seraphin", "how": "Gave her her first group show" }
+      ],
+      "world_link": null
+    },
+    {
+      "id": "cast_nico_seraphin",
+      "name": "Nico Seraphin",
+      "sex": "male",
+      "birth_year": 1997,
+      "birth_month": 12,
+      "nationality": "British-Greek",
+      "nationality_group": "british",
+      "hometown": "Palmers Green, London (Greek-Cypriot family)",
+      "lives_now": "A flat in Bermondsey across the road from the gallery",
+      "tier": "professional",
+      "family": "Greek-Cypriot; parents run a Palmers Green bakery that does the best koulourakia in north London. One brother, a dentist.",
+      "education": "Latymer School; History of Art at Goldsmiths; MA Curating at the RCA.",
+      "work": {
+        "headline": "Curator at a non-profit gallery in Bermondsey",
+        "now": "Programmes four shows a year on almost no money, finds artists before the commercial galleries do and then watches them leave.",
+        "history": ["Assistant at a Whitechapel institution, 2020–22", "Curator in Bermondsey since 2022"]
+      },
+      "looks": {
+        "height_cm": 177,
+        "build": "Slim",
+        "hair": "Black, curly, a beard he keeps trimmed",
+        "eyes": "Dark brown",
+        "dress": "Black, always black, and a pair of very good Japanese sneakers"
+      },
+      "voice": "North London, quick, earnest about art and self-mocking about the earnestness.",
+      "temperament": "Generous, anxious about money, adored by artists.",
+      "quirk": "Brings his parents' pastries to every private view; they have become a reason to come.",
+      "interests": ["Greek cinema", "Spurs", "artist-run spaces", "swimming at the London Fields lido"],
+      "wants_2025": "Funding that lasts more than a year, and to take a show to Athens.",
+      "rooms": ["art_opening", "pub", "dinner_party", "football_match", "festival"],
+      "cities": ["London", "Athens"],
+      "partner_eligible": false,
+      "ties": [{ "to": "cast_cass_rowntree", "how": "Gave her her first group show" }],
+      "world_link": null
+    },
+    {
+      "id": "cast_pip_hollander",
+      "name": "Pip Hollander",
+      "sex": "female",
+      "birth_year": 2001,
+      "birth_month": 3,
+      "nationality": "British",
+      "nationality_group": "british",
+      "hometown": "Highgate, London",
+      "lives_now": "Her parents' mews house in Belgravia, which they rarely use",
+      "tier": "family_money",
+      "family": "Father a partner at a City law firm, mother a former ballet dancer who runs a dance charity. One older brother in Hong Kong.",
+      "education": "North London Collegiate School; History of Art at the Courtauld (2023).",
+      "work": {
+        "headline": "Gallery assistant at a big Mayfair gallery",
+        "now": "Runs the front desk, the artists' dinners and the waiting lists, and is quietly better at selling than half the directors.",
+        "history": ["Frieze London stand assistant, 2023", "Joined the Mayfair gallery, 2023"]
+      },
+      "looks": {
+        "height_cm": 163,
+        "build": "Petite",
+        "hair": "Blonde, a neat bob",
+        "eyes": "Brown",
+        "dress": "Toteme, pearls she claims are ironic, a lot of navy"
+      },
+      "voice": "Clipped, very polite, devastating gossip delivered sweetly.",
+      "temperament": "Social, organised, nosy, kind.",
+      "quirk": "Knows the seating plan of every artists' dinner in London that month, including ones she isn't at.",
+      "interests": ["contemporary painting", "ballet", "tennis at Queen's", "property listings she'll never buy"],
+      "wants_2025": "Promotion to sales, and her own client list.",
+      "rooms": ["art_opening", "mayfair_club", "dinner_party", "summer_season", "fashion_week_london", "country_weekend"],
+      "cities": ["London", "Venice", "Basel"],
+      "partner_eligible": true,
+      "ties": [{ "to": "cast_ros_achterberg", "how": "Met working Frieze in 2023; lunch every Friday" }],
+      "world_link": null
+    },
+    {
+      "id": "cast_tunde_ogunleye",
+      "name": "Tunde Ogunleye",
+      "sex": "male",
+      "birth_year": 1996,
+      "birth_month": 7,
+      "nationality": "British-Nigerian",
+      "nationality_group": "british",
+      "hometown": "Thamesmead, London",
+      "lives_now": "A live-work unit in Deptford Creek",
+      "tier": "modest",
+      "family": "Yoruba family; mother a cleaner turned cleaning-company owner, father a minicab driver. Three sisters.",
+      "education": "Bexley Grammar School; Sculpture at the Slade.",
+      "work": {
+        "headline": "Sculptor working in clay and cast iron",
+        "now": "Big ceramic heads and iron casts; a public commission on a South Bank housing development and a residency in Lagos next year.",
+        "history": ["Slade degree show, 2019", "Ceramics technician at a London art school, 2019–23", "First public commission, 2024"]
+      },
+      "credits": [
+        "Public sculpture for a South Bank housing scheme (2024)",
+        "Two-person show with Cass Rowntree in Deptford (2023)",
+        "Residency in Lagos (2026, announced)"
+      ],
+      "looks": {
+        "height_cm": 191,
+        "build": "Big, strong hands",
+        "hair": "Short locs",
+        "eyes": "Dark brown",
+        "dress": "Clay-covered workwear, a beautiful Agbada for his family's parties"
+      },
+      "voice": "Deep, slow, warm, funny in a sideways way; talks about clay like it's alive.",
+      "temperament": "Patient, proud, close to his mum, impossible to rush.",
+      "quirk": "Keeps a lump of clay in his pocket and makes tiny faces of people he's talking to.",
+      "interests": ["Yoruba art history", "Charlton Athletic", "Afrobeats", "barbecues"],
+      "wants_2025": "To make work big enough to be seen from a bus.",
+      "rooms": ["art_opening", "pub", "festival", "gig", "football_match"],
+      "cities": ["London", "Lagos"],
+      "partner_eligible": false,
+      "ties": [{ "to": "cast_cass_rowntree", "how": "Studio neighbour for two years" }],
+      "world_link": null
+    },
+    {
+      "id": "cast_ros_achterberg",
+      "name": "Rosalind Achterberg",
+      "known_as": "Ros Achterberg",
+      "sex": "female",
+      "birth_year": 1998,
+      "birth_month": 1,
+      "nationality": "Dutch",
+      "nationality_group": "european",
+      "hometown": "Amsterdam (the Grachtengordel)",
+      "lives_now": "A flat in Kensington owned by her family's company",
+      "tier": "family_money",
+      "family": "Old Amsterdam shipping-insurance money; father a collector of Dutch modernism, mother a psychoanalyst. Two younger brothers.",
+      "education": "Barlaeus Gymnasium; Art History at Leiden; Sotheby's Institute of Art, London.",
+      "work": {
+        "headline": "Art advisor to private collectors",
+        "now": "Advises three young tech collectors on what to buy and what to stop buying, and works Basel, Frieze and Paris every year.",
+        "history": ["Junior specialist at an auction house, 2021–23", "Independent advisor since 2023"]
+      },
+      "looks": {
+        "height_cm": 182,
+        "build": "Tall, long-limbed",
+        "hair": "Light brown, straight, to the shoulder",
+        "eyes": "Blue-grey",
+        "dress": "Dries Van Noten, flat boots, no jewellery but a man's watch"
+      },
+      "voice": "Dutch-direct English, no small talk, says exactly what a painting is worth to your face.",
+      "temperament": "Blunt, funny, loyal, works too hard and doesn't apologise.",
+      "quirk": "Rides a bicycle to every meeting in London, including in heels, including in the rain.",
+      "interests": ["Dutch modernism", "Ajax", "speed skating", "Indonesian food"],
+      "wants_2025": "A collector who buys with their eyes and not their ears.",
+      "rooms": ["art_opening", "dinner_party", "mayfair_club", "fashion_week_paris", "summer_mediterranean"],
+      "cities": ["London", "Amsterdam", "Basel", "Paris"],
+      "partner_eligible": true,
+      "ties": [{ "to": "cast_pip_hollander", "how": "Friday lunch friend" }],
+      "world_link": null
+    },
+    {
+      "id": "cast_marnie_coyle",
+      "name": "Marnie Coyle",
+      "sex": "female",
+      "birth_year": 2002,
+      "birth_month": 6,
+      "nationality": "British (Northern Irish)",
+      "nationality_group": "british",
+      "hometown": "East Belfast",
+      "lives_now": "A shared flat above the tattoo studio in Hackney",
+      "tier": "modest",
+      "family": "Mother a hairdresser, father a shipyard welder at Harland & Wolff until it shrank. Two older brothers, both electricians.",
+      "education": "Strathearn School, Belfast; a foundation at Belfast School of Art; left to apprentice.",
+      "work": {
+        "headline": "Tattoo artist and illustrator",
+        "now": "Fine-line botanical tattoos with a waiting list into 2026, plus illustration work for record sleeves and a few magazines.",
+        "history": ["Apprentice at a Belfast studio, 2020–22", "Moved to a Hackney studio in 2023"]
+      },
+      "credits": [
+        "Sleeve art for Sister Margins' 'Hymns for Hire' (2024)",
+        "Illustrations for a London literary magazine (2025)"
+      ],
+      "looks": {
+        "height_cm": 160,
+        "build": "Small",
+        "hair": "Black bob with a blunt fringe",
+        "eyes": "Green",
+        "dress": "Vintage band T-shirts, a kilt-pin skirt, both arms covered in her own early work"
+      },
+      "voice": "Broad Belfast, fast, merciless, very warm underneath.",
+      "temperament": "Funny, sharp, a born storyteller, terrible with mornings.",
+      "quirk": "Remembers every tattoo she has ever done and the story the person told her while she did it.",
+      "interests": ["botanical drawing", "Belfast Giants ice hockey", "punk records", "her nan's soda bread"],
+      "wants_2025": "Her own studio by twenty-five.",
+      "rooms": ["east_london_club", "gig", "art_opening", "pub", "festival"],
+      "cities": ["London", "Belfast"],
+      "partner_eligible": true,
+      "ties": [
+        { "to": "cast_cass_rowntree", "how": "Tattooed a saint on Cass's shoulder; now firm friends" },
+        { "to": "cast_mae_thornbury", "how": "Drew her band's sleeve" }
+      ],
+      "world_link": null
+    }
+  ]
+}
