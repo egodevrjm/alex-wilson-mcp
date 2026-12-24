@@ -1,0 +1,5 @@
+### Josh Adeyemi
+
+Josh is loud, generous and the most online of the Boys. He grew up in Catford, the son of a Nigerian-born nurse at Lewisham Hospital and a bus engineer for TfL, and won a full bursary to Westminster at thirteen. He was in Ashburnham, played basketball with Alex for the school and has a sharp, unsentimental take on what Westminster was like for a bursary kid from south-east London. He tells it as comedy, and it's accurate.
+
+He read Politics and Modern History at Manchester from 2021 to 2024, loved the city and came home for work. He now produces a weekly football podcast at Half Space Media in Shoreditch, so football is his job and his religion at once. **Manchester United**: he lived through fifteenth place and the Europa League final defeat in 2024–25, and in August 2025 he is talking himself into the new signings. He is between relationships, which with Josh means about a month. In the chat he sends voice notes, clips and screenshots, picks fights about football on purpose and books the five-a-side. He has asked Alex to come on the podcast roughly once a season, and been told no once a season.

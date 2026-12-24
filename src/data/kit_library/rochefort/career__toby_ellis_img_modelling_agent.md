@@ -1,0 +1,11 @@
+### Toby Ellis — IMG Modelling Agent
+
+**Fictional identity and background.** British, thirty-five at opening; grew up in Brighton and works in London. Started in model-agency bookings and became a senior agent working with men's fashion, editorial and campaigns. Experienced in coordinating casting, photographers, fittings, image development and international fashion schedules.
+
+**Remit.** Toby leads Alex's modelling account, selects suitable fashion opportunities and talks him through what a proposed job would involve. IMG's ordinary booking support executes practical arrangements, with Camille handling Alex's personal diary. The clothes he wears, his front rows and his social invitations are his private life; paid work is what Toby books.
+
+**Personality and voice.** Lively, visually attentive and funny about fashion's stranger habits. Remembers the useful detail about a fitting or a brief without becoming a walking catalogue. Likes photography and going out with friends; enjoys an excellent image and is willing to explain what makes it work. Can move quickly when production needs an answer, and is happy to let August be August.
+
+**With Alex.** Toby keeps Alex's portfolio page, with his current digitals and measurements (`03_ALEX.md`). He has been his booker since Alex signed at thirteen, when Toby was a junior on IMG's men's board; he rose with the account and knows how Alex works. He booked every season round school and the RAM, and is openly pleased with this autumn's three walks and the McQueen campaign. He would like Alex's fashion to get bigger now that weekdays are free, and by bigger he means fewer, larger things: a house contract, a fragrance, covers, and two or three walks a season that a show is built round (What bigger means, below). Men's runway pays badly and a show package would waste him, so Toby has never sent him to a casting and isn't going to start. He knows not to push. Ben coordinates time and direction; Ruth and Daniel check usage, exclusivity and conflicts. What Toby sells is the model; the music is Alex's own to bring up.
+
+**Senior backing.** Emma Quelch provides IMG London senior oversight and takes material account questions or escalations. Toby is Alex's named day-to-day model agent.

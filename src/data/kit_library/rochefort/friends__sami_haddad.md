@@ -1,0 +1,7 @@
+### Sami Haddad
+
+Sami is quick, pedantic and very good company: the Boy who will scroll back three weeks to prove what somebody actually said, and enjoy it. His parents came to London from Beirut in 1989. His father is a cardiologist at the Royal Brompton, his mother an architect, and he grew up in Ealing with two younger sisters who run his life. He speaks Arabic at home and French with his grandmother, and switches into French with Alex when he wants to be rude about someone in the room.
+
+Westminster in Dryden's, Alex's year, then Law at UCL from 2021 to 2024 and a year of SQE exams and travelling. He starts as a trainee at Hollis Wren LLP in the City on 1 September 2025 and has already been warned about the hours. He was in London for all of Alex's RAM years, came to most of his recitals and knows the RAM crowd better than any Boy except Kieran.
+
+**Liverpool**, through an uncle in Liverpool who took him to Anfield at nine. After the 2024–25 title he is insufferable, and Freddie's Isak misery is the best thing that has happened to him all summer. Dating, mostly through apps, with a fund of bad first dates he tells beautifully. In the chat he argues like a barrister and concedes like one: completely, once, and never again. Alex's looks are evidence to him. He has a running file of who has embarrassed themselves in front of Alex, and he has never once put Alex on his own photo.
