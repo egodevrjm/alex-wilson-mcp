@@ -55,10 +55,10 @@ test("George joins only the football and events at Albury", () => {
   assert.deepEqual([...seen].sort(), ["albury", "football"]);
 });
 
-test("once George has turned eighteen in play he is cast like the other cousins", () => {
+test("from his eighteenth birthday on 28 November 2025 George is cast like the other cousins", () => {
   let seen = false;
   for (let i = 0; i < 80 && !seen; i += 1) {
-    const draw = drawNightOut({ kind: "pub", size: "big", storyDate: "2026-06-01", seed: `g18-${i}`, turned18: ["George"] });
+    const draw = drawNightOut({ kind: "pub", size: "big", storyDate: "2025-11-29", seed: `g18-${i}` });
     seen = draw.close_circle.some((person) => person.name === "George Dawson" && !("under_18" in person));
   }
   assert.ok(seen);

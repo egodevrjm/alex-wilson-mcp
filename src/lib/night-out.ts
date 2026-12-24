@@ -61,6 +61,7 @@ interface CirclePerson {
   note: string;
   under_18?: boolean;
   adult_nights?: NightKind[];
+  born?: string;
 }
 
 interface RosterRow {
@@ -172,7 +173,10 @@ export function drawNightOut(input: NightOutInput) {
   const adultNow = new Set((input.turned18 ?? []).map(normalize));
   const circle = loadCircle()
     .map((person) =>
-      person.under_18 && (adultNow.has(normalize(person.name)) || (person.full_name && adultNow.has(normalize(person.full_name))))
+      person.under_18 &&
+      ((person.born && date >= `${Number(person.born.slice(0, 4)) + 18}${person.born.slice(4)}`) ||
+        adultNow.has(normalize(person.name)) ||
+        (person.full_name && adultNow.has(normalize(person.full_name))))
         ? { ...person, under_18: false, nights: person.adult_nights ?? person.nights }
         : person,
     )

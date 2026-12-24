@@ -500,7 +500,7 @@ const handler = createMcpHandler(
         city: z.string().min(1).default("London"),
         exclude: z.array(z.string()).default([]).describe("Names and ids of people in the last two scenes, plus cast_ and partner_ ids already used this run."),
         include_partner: z.boolean().default(false).describe("Also suggest two women from the partner pool for this kind of room."),
-        turned_18: z.array(z.string()).default([]).describe("Anyone the data lists as under 18 who has turned eighteen in play, e.g. George."),
+        turned_18: z.array(z.string()).default([]).describe("Anyone the data lists as under 18 whom play has made eighteen earlier than their recorded birthday. George turns eighteen on 28 November 2025 and needs nothing passed."),
         seed: z.string().optional(),
       },
       async ({ kind, size, story_date, city, exclude, include_partner, turned_18, seed }) => {
