@@ -15,7 +15,7 @@ import { PARTNER_ROOMS, type PartnerRoom, selectPartnerCandidates } from "@/lib/
  * cast every night from the handful of names already in the conversation.
  */
 
-export const NIGHT_KINDS = ["pub", "dinner", "members_club", "club", "gig", "culture", "albury", "house_party", "seasonal"] as const;
+export const NIGHT_KINDS = ["pub", "dinner", "members_club", "club", "gig", "culture", "albury", "house_party", "seasonal", "football"] as const;
 export type NightKind = (typeof NIGHT_KINDS)[number];
 export const NIGHT_SIZES = { small: 6, medium: 10, big: 16 } as const;
 export type NightSize = keyof typeof NIGHT_SIZES;
@@ -33,6 +33,7 @@ const MIX: Record<NightKind, Record<Source, number>> = {
   albury: { close: 0.4, legacy: 0.2, summer_house: 0.2, cast: 0.2, elders: 0 },
   house_party: { close: 0.35, legacy: 0.3, summer_house: 0.15, cast: 0.2, elders: 0 },
   seasonal: { close: 0.35, legacy: 0.2, summer_house: 0.25, cast: 0.2, elders: 0 },
+  football: { close: 0.75, legacy: 0.05, summer_house: 0, cast: 0.2, elders: 0 },
 };
 
 const CAST_ROOM: Record<NightKind, CastRoom> = {
@@ -45,6 +46,7 @@ const CAST_ROOM: Record<NightKind, CastRoom> = {
   albury: "dinner_party",
   house_party: "dinner_party",
   seasonal: "summer_season",
+  football: "football_match",
 };
 
 interface CirclePerson {
@@ -57,7 +59,7 @@ interface CirclePerson {
   nights: NightKind[];
   away: { from: string; to: string | null; where: string; why: string }[];
   note: string;
-  family_rooms_only?: boolean;
+  under_18?: boolean;
 }
 
 interface RosterRow {
@@ -162,7 +164,9 @@ export function drawNightOut(input: NightOutInput) {
 
   // Close circles: who is in this city on this date, weighted to the people
   // this kind of night belongs to, and spread across circles.
-  const circle = loadCircle().filter((person) => !person.family_rooms_only);
+  // Under-18s join only the kinds of night their record allows (George: the
+  // football and events at Albury).
+  const circle = loadCircle().filter((person) => !person.under_18 || person.nights.includes(input.kind));
   const away: { name: string; where: string; why: string }[] = [];
   const around: CirclePerson[] = [];
   for (const person of circle) {
@@ -181,7 +185,7 @@ export function drawNightOut(input: NightOutInput) {
     const [pick] = weightedPick(
       remaining.map((person) => ({
         item: person,
-        weight: (person.nights.includes(input.kind) ? 3 : 0.5) / (1 + Math.max(...person.circles.map((name) => circleCount.get(name) ?? 0))),
+        weight: (person.nights.includes(input.kind) ? 3 : person.under_18 ? 0 : 0.5) / (1 + Math.max(...person.circles.map((name) => circleCount.get(name) ?? 0))),
       })),
       1,
       random,
@@ -252,7 +256,7 @@ export function drawNightOut(input: NightOutInput) {
       "One suggested mix for this night, drawn across all of Alex's circles, the Legacy and Summer House rosters and the fictional cast pool. " +
       "It is a starting cast, not attendance: use most of it, add anyone the scene already has, and check the run's own record for anything play has changed (who is away, who has fallen out, who he is seeing). " +
       "Real people are fictionalised public-social cameos only. Pass the names and ids from the last two scenes in exclude next time so the cast rotates.",
-    close_circle: closePicked.map((person) => ({ id: person.id, name: person.full_name ?? person.name, circles: person.circles, based: person.based, note: person.note })),
+    close_circle: closePicked.map((person) => ({ id: person.id, name: person.full_name ?? person.name, circles: person.circles, based: person.based, note: person.note, ...(person.under_18 ? { under_18: true } : {}) })),
     not_around: away,
     legacy,
     summer_house: summerHouse,

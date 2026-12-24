@@ -43,3 +43,14 @@ test("a members' club night can include partner candidates; a pub night has none
   assert.ok(drawNightOut({ kind: "members_club", includePartner: true, seed: "p" }).partner_candidates);
   assert.equal(drawNightOut({ kind: "pub", includePartner: true, seed: "p" }).partner_candidates, undefined);
 });
+
+test("George joins only the football and events at Albury", () => {
+  const seen = new Set<string>();
+  for (const kind of NIGHT_KINDS) {
+    for (let i = 0; i < 60; i += 1) {
+      const draw = drawNightOut({ kind, size: "big", storyDate: "2025-10-18", seed: `g-${kind}-${i}` });
+      if (draw.close_circle.some((person) => person.name === "George")) seen.add(kind);
+    }
+  }
+  assert.deepEqual([...seen].sort(), ["albury", "football"]);
+});

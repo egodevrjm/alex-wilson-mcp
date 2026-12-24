@@ -143,7 +143,8 @@
     "culture",
     "albury",
     "house_party",
-    "seasonal"
+    "seasonal",
+    "football"
    ],
    "away": [],
    "note": "Painting; studio days and shows run his weeks",
@@ -167,7 +168,8 @@
     "dinner",
     "house_party",
     "seasonal",
-    "gig"
+    "gig",
+    "football"
    ],
    "away": [],
    "note": "Teaches at Bellenden Academy in Peckham; school holidays until early September"
@@ -190,7 +192,8 @@
     "dinner",
     "house_party",
     "seasonal",
-    "culture"
+    "culture",
+    "football"
    ],
    "away": [],
    "note": "Sotheby's answer due 30 Sep"
@@ -211,7 +214,8 @@
     "albury",
     "dinner",
     "house_party",
-    "seasonal"
+    "seasonal",
+    "football"
    ],
    "away": [
     {
@@ -241,7 +245,8 @@
     "dinner",
     "house_party",
     "seasonal",
-    "members_club"
+    "members_club",
+    "football"
    ],
    "away": [
     {
@@ -271,7 +276,8 @@
     "dinner",
     "house_party",
     "seasonal",
-    "gig"
+    "gig",
+    "football"
    ],
    "away": [],
    "note": "Trainee solicitor in the City from 1 Sep"
@@ -292,7 +298,8 @@
     "albury",
     "dinner",
     "house_party",
-    "seasonal"
+    "seasonal",
+    "football"
    ],
    "away": [],
    "note": "Football podcast producer in Shoreditch"
@@ -313,7 +320,8 @@
     "albury",
     "dinner",
     "house_party",
-    "seasonal"
+    "seasonal",
+    "football"
    ],
    "away": [],
    "note": "Research engineer at King's Cross; with Ben Okoro"
@@ -364,7 +372,8 @@
     "house_party",
     "seasonal",
     "culture",
-    "gig"
+    "gig",
+    "football"
    ],
    "away": [],
    "note": "Actor; shifts at a Soho bar"
@@ -384,7 +393,8 @@
     "seasonal",
     "house_party",
     "albury",
-    "dinner"
+    "dinner",
+    "football"
    ],
    "away": [
     {
@@ -413,7 +423,8 @@
     "albury",
     "dinner",
     "club",
-    "seasonal"
+    "seasonal",
+    "football"
    ],
    "away": [],
    "note": "Freelance drummer",
@@ -450,10 +461,13 @@
    "cities": [
     "London"
    ],
-   "nights": [],
+   "nights": [
+    "football",
+    "albury"
+   ],
    "away": [],
-   "note": "Seventeen. Family rooms only: never on a night out",
-   "family_rooms_only": true
+   "note": "Seventeen. Family rooms, plus two exceptions: the football when he's invited, and an event at Albury. Keep his scenes age-appropriate; never a club, a pub crawl or a late night out",
+   "under_18": true
   },
   {
    "id": "circle_jess",
@@ -552,7 +566,8 @@
     "pub",
     "albury",
     "dinner",
-    "club"
+    "club",
+    "football"
    ],
    "away": [],
    "note": "Goes home to Swansea for Swansea City games"
@@ -592,7 +607,8 @@
     "seasonal",
     "dinner",
     "albury",
-    "house_party"
+    "house_party",
+    "football"
    ],
    "away": [],
    "note": "At Arsenal home games",
