@@ -500,11 +500,12 @@ const handler = createMcpHandler(
         city: z.string().min(1).default("London"),
         exclude: z.array(z.string()).default([]).describe("Names and ids of people in the last two scenes, plus cast_ and partner_ ids already used this run."),
         include_partner: z.boolean().default(false).describe("Also suggest two women from the partner pool for this kind of room."),
+        turned_18: z.array(z.string()).default([]).describe("Anyone the data lists as under 18 who has turned eighteen in play, e.g. George."),
         seed: z.string().optional(),
       },
-      async ({ kind, size, story_date, city, exclude, include_partner, seed }) => {
+      async ({ kind, size, story_date, city, exclude, include_partner, turned_18, seed }) => {
         try {
-          return result(drawNightOut({ kind, size, storyDate: story_date, city, exclude, includePartner: include_partner, seed }));
+          return result(drawNightOut({ kind, size, storyDate: story_date, city, exclude, includePartner: include_partner, turned18: turned_18, seed }));
         } catch (error) {
           return failure(error);
         }

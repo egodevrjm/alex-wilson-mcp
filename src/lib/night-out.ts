@@ -60,6 +60,7 @@ interface CirclePerson {
   away: { from: string; to: string | null; where: string; why: string }[];
   note: string;
   under_18?: boolean;
+  adult_nights?: NightKind[];
 }
 
 interface RosterRow {
@@ -146,6 +147,8 @@ export interface NightOutInput {
   city?: string;
   exclude?: string[];
   includePartner?: boolean;
+  /** Names of under-18s in the data who have turned eighteen in play. */
+  turned18?: string[];
   seed?: string;
 }
 
@@ -166,7 +169,14 @@ export function drawNightOut(input: NightOutInput) {
   // this kind of night belongs to, and spread across circles.
   // Under-18s join only the kinds of night their record allows (George: the
   // football and events at Albury).
-  const circle = loadCircle().filter((person) => !person.under_18 || person.nights.includes(input.kind));
+  const adultNow = new Set((input.turned18 ?? []).map(normalize));
+  const circle = loadCircle()
+    .map((person) =>
+      person.under_18 && (adultNow.has(normalize(person.name)) || (person.full_name && adultNow.has(normalize(person.full_name))))
+        ? { ...person, under_18: false, nights: person.adult_nights ?? person.nights }
+        : person,
+    )
+    .filter((person) => !person.under_18 || person.nights.includes(input.kind));
   const away: { name: string; where: string; why: string }[] = [];
   const around: CirclePerson[] = [];
   for (const person of circle) {

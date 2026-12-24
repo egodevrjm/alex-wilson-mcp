@@ -466,8 +466,19 @@
     "albury"
    ],
    "away": [],
-   "note": "Seventeen. Family rooms, plus two exceptions: the football when he's invited, and an event at Albury. Keep his scenes age-appropriate; never a club, a pub crawl or a late night out",
-   "under_18": true
+   "note": "Seventeen at the opening (born 2008; his birthday is set in play). Until he turns eighteen: family rooms, plus the football when he's invited and events at Albury, kept age-appropriate; never a club, a pub crawl or a late night out. Once play has him turn eighteen, pass his name in turned_18 and he is cast like any other cousin",
+   "under_18": true,
+   "full_name": "George Dawson",
+   "born_year": 2008,
+   "adult_nights": [
+    "pub",
+    "dinner",
+    "house_party",
+    "albury",
+    "seasonal",
+    "football",
+    "club"
+   ]
   },
   {
    "id": "circle_jess",

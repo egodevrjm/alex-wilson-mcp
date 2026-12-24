@@ -49,8 +49,17 @@ test("George joins only the football and events at Albury", () => {
   for (const kind of NIGHT_KINDS) {
     for (let i = 0; i < 60; i += 1) {
       const draw = drawNightOut({ kind, size: "big", storyDate: "2025-10-18", seed: `g-${kind}-${i}` });
-      if (draw.close_circle.some((person) => person.name === "George")) seen.add(kind);
+      if (draw.close_circle.some((person) => person.name === "George Dawson")) seen.add(kind);
     }
   }
   assert.deepEqual([...seen].sort(), ["albury", "football"]);
+});
+
+test("once George has turned eighteen in play he is cast like the other cousins", () => {
+  let seen = false;
+  for (let i = 0; i < 80 && !seen; i += 1) {
+    const draw = drawNightOut({ kind: "pub", size: "big", storyDate: "2026-06-01", seed: `g18-${i}`, turned18: ["George"] });
+    seen = draw.close_circle.some((person) => person.name === "George Dawson" && !("under_18" in person));
+  }
+  assert.ok(seen);
 });
