@@ -1,0 +1,5 @@
+### Ed Whitlock
+
+Ed is the Boy who is never in the room. He is cheerful, competitive and slightly lonely in Hong Kong, and he posts at four in the morning London time because it's lunchtime for him. He grew up in Wimbledon, the son of a surveyor and a solicitor, boarded in Grant's in Hugo's year and opened the batting for the school XI, with Arjun at first change. He came into the chat with Arjun through Hugo in 2018.
+
+Economics at Bristol from 2020 to 2023, then straight onto an investment bank's analyst programme. They posted him to Hong Kong in autumn 2023, and he lives in a serviced flat in Sai Ying Pun and works hours he describes in alarming detail. He comes home at Christmas and for one summer week, and the Boys plan around it. **Tottenham Hotspur**: the Europa League win over United in May 2025 was the best night of his life, watched alone in a Wan Chai bar at three in the morning, and Josh has not forgiven him. He's single and on the expat circuit, which he narrates. He reads everything in the chat, ten hours late, and replies to all of it at once.

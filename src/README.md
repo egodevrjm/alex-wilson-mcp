@@ -31,6 +31,8 @@ The AW Holdings directory workbook is available to authorised users at `/directo
 - `get_cast_group`
 - `list_cast_groups`
 - `draw_night_out`
+- `get_kit_section`
+- `find_kit_section`
 - `get_chat_room`
 - `list_chat_rooms`
 
@@ -63,6 +65,10 @@ To add a group, add a file to `data/cast/` and run `npm test`.
 ## Night-out draw
 
 `draw_night_out` returns one mixed cast for a social scene: Alex's close circles from `data/close_circle.json` (with who is away on the story date), the Legacy and Summer House rosters, Phoenix Hollow elders where the night suits them, and the fictional cast pool. The mix per kind of night is the `MIX` table in `lib/night-out.ts`. `close_circle.json` is the opening position from the kits' `CORE_TRAITS.md` and `WHERE_EVERYONE_IS.md`; update it when those change.
+
+## Kit library
+
+`data/kit_library/<story>/` holds sections of a story kit's own files, moved out of the claude.ai Project word for word so they are fetched only when needed. `data/kit_library/<story>.manifest.json` lists which headings move; `python3 scripts/build_kit_library.py <story> <upload dir> <manifest> [<stub dir>]` rebuilds the library and, with a stub dir, writes the kit files with each moved section replaced by its heading, first sentence and id. `get_kit_section` returns a section; `find_kit_section` searches or lists them. Edit the full text in the baseline kit (ROCHEFORT_2) and rebuild; never edit the generated files by hand.
 
 ## Chat-room guides
 

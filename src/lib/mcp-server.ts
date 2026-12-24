@@ -41,6 +41,7 @@ import {
 } from "@/lib/cast";
 import { CHAT_STORIES, getChatRoom, listChatRooms } from "@/lib/chat-rooms";
 import { NIGHT_KINDS, drawNightOut } from "@/lib/night-out";
+import { KIT_STORIES, findKitSections, getKitSection, listKitSections } from "@/lib/kit-library";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -506,6 +507,40 @@ const handler = createMcpHandler(
       async ({ kind, size, story_date, city, exclude, include_partner, turned_18, seed }) => {
         try {
           return result(drawNightOut({ kind, size, storyDate: story_date, city, exclude, includePartner: include_partner, turned18: turned_18, seed }));
+        } catch (error) {
+          return failure(error);
+        }
+      },
+    );
+
+    server.tool(
+      "get_kit_section",
+      "Return one section of the story kit, word for word: a friend's or family member's full entry, a team profile, the 14 August meeting papers, a part of the Rochefort catalogue, the collection, the cellar, the house or the websites. The Project's files keep each section's heading, first sentence and id; call this with that id before writing anything that turns on the section. Reference text for the opening position; the run's own record overrides it.",
+      {
+        story: z.enum(KIT_STORIES),
+        id: z.string().min(1).describe("Section id from the kit file's stub, e.g. friends__freddie_ashworth. The section's title also works."),
+      },
+      async ({ story, id }) => {
+        try {
+          return result(getKitSection(story, id));
+        } catch (error) {
+          return failure(error);
+        }
+      },
+    );
+
+    server.tool(
+      "find_kit_section",
+      "Search the story kit's library by words (a name, a place, an approach id such as FB-02, a subject) and get the matching sections' ids, titles and first sentences. Give no query words and a file prefix (friends, family, music, rochefort, career, meeting, websites, cellar, collection, albury, party_tricks) to list that file's sections.",
+      {
+        story: z.enum(KIT_STORIES),
+        query: z.string().optional().describe("Words to search for."),
+        file: z.string().optional().describe("List one file's sections instead of searching."),
+        limit: z.number().int().min(1).max(20).default(8),
+      },
+      async ({ story, query, file, limit }) => {
+        try {
+          return result(query ? findKitSections(story, query, limit) : listKitSections(story, file));
         } catch (error) {
           return failure(error);
         }

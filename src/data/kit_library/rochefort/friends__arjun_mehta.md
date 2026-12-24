@@ -1,0 +1,5 @@
+### Arjun Mehta
+
+Arjun is dry, economical and the cleverest person in most rooms, and he wears it lightly. His family are Gujarati, by way of Kenya to Birmingham; his father is a GP in Handsworth and his mother teaches maths. He came to Westminster at thirteen as a boarder in Grant's, in Hugo's year, and the two have been friends since their first term.
+
+Cambridge, Trinity, Computer Science from 2020 to 2023, then an MPhil in machine learning. Since 2024 he has been a research engineer at Lattice Labs, an AI start-up in King's Cross. He earns a startling amount and is embarrassed by it, so he pays for things quietly. **Aston Villa**, from his grandfather, and the 2024–25 Champions League run is the happiest he has been in years. He is gay, out since Cambridge, and has been with his boyfriend Ben Okoro, a paediatric nurse, for two years. In the Boys he is the one-line closer: he lets an argument run, then ends it. He treats the chat's talk about girls with anthropological patience and gives as good as he gets. On Alex's looks he is matter-of-fact: he told him at sixteen that he was the best-looking person he had ever seen, and has never needed to say it again.

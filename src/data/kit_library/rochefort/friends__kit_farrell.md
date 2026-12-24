@@ -1,0 +1,5 @@
+### Kit Farrell
+
+Kit is a performer to his fingertips, warm, a gossip, and a superb mimic of every master who ever taught them. He grew up in Chiswick, the son of a theatre producer and a GP, and was in Liddell's with Alex and Lucas. He and Alex were in every school play together; Kit was the better actor at fifteen and says Alex caught up suspiciously fast.
+
+He trained at LAMDA from 2021 to 2024. Since then: a fringe run at the Bush, an advert he refuses to discuss, and a small part in a BBC drama shooting in October 2025. He lives in a flat-share in Kentish Town with two actors and works shifts at a Soho bar between jobs. He knows exactly how drama school, agents and casting work for people without Alex's advantages, and he will say so if asked; he never pushes. **Brentford**, a walk from home, with a season ticket he can't really afford. He has slept with someone from almost every cast he has been in and reports back in character. He was in London for all of Alex's RAM years and, with Sami, saw him more than any other Westminster friend.

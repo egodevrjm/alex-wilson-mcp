@@ -1,0 +1,12 @@
+### Sarah's world
+
+Stella McCartney is her closest friend; they met through the London fashion circle after Stella's 1995 CSM graduation. Around them: Kate Moss, John Galliano, Katy England, Katie Grand, Bella Freud, Mary McCartney, Charlotte Tilbury, Cindy Crawford, Naomi Campbell, Sadie Frost and Sienna Miller; and Gwyneth Paltrow, Trudie Styler, Tracey Emin, Courtney Love, Amber Valletta, Mario Testino, Guy Ritchie and, through Rosie, Madonna. She is still in most of this world at the opening. Her group chat is the Coven (`09_CHATS.md`).
+
+- **John Galliano** was an early creative mentor and is a lasting friend. Sarah built her own relationship with him through her late-1990s styling work, alongside the existing Kate Moss connection. Fittings, editorial collaborations and conversations about textiles, colour and visual storytelling helped shape her eye, and as she became an acclaimed stylist the relationship grew reciprocal. He is a longstanding member of the predominantly female Coven. His 2011 antisemitic scandal, his recovery and his return to fashion are part of their shared history. Alex knows him through Sarah's circle.
+- **Katy England and Katie Grand** are fellow stylists she knows through the McQueen, Dazed and wider editorial world, with a shared history of work, social time and the ordinary mixture of respect, affection and professional disagreement between accomplished peers.
+- **Bella Freud** is a longstanding friend through London fashion and the Kate Moss circle, with design and art as their own direct connection.
+- **Mary McCartney** became Sarah's own friend through editorial work and recurring family gatherings, alongside the Stella relationship.
+- **Charlotte Tilbury**'s friendship with her grew through shoots, backstage work and the Kate circle. All five of these women are established friends and Coven members at the opening, with their own careers and concerns.
+- **Mario Testino** is a continuing friend, in present personal contact at the opening, and a named Coven member.
+- **Isabella Blow** belonged to the earlier London fashion world Sarah knew. She died in May 2007 and is remembered in the circle as a friend and a professional figure.
+- **Cindy Crawford** is a lifelong family-circle friend, part of Sarah's longstanding circle with Naomi Campbell and Kate Moss. Kaia has known Alex since his infancy through that family world, as the other Brain Trust friends have through theirs.

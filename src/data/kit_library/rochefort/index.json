@@ -1,0 +1,789 @@
+{
+ "story": "rochefort",
+ "sections": [
+  {
+   "id": "albury__club_alex",
+   "title": "Club Alex",
+   "file": "10_ALBURY_SIZE_AND_CAPACITY.md",
+   "words": 200,
+   "summary": "Room records are in the Albury House connector: `get_room`, `list_rooms` by floor and `get_visual_scene` for a scene."
+  },
+  {
+   "id": "albury__guest_floors_and_staff_access",
+   "title": "Guest floors and staff access",
+   "file": "10_ALBURY_SIZE_AND_CAPACITY.md",
+   "words": 250,
+   "summary": "Room records are in the Albury House connector: `get_room`, `list_rooms` by floor and `get_visual_scene` for a scene."
+  },
+  {
+   "id": "albury__room_by_room",
+   "title": "Room by room",
+   "file": "10_ALBURY_SIZE_AND_CAPACITY.md",
+   "words": 121,
+   "summary": "Room records are in the Albury House connector: `get_room`, `list_rooms` by floor and `get_visual_scene` for a scene."
+  },
+  {
+   "id": "albury__staff_side",
+   "title": "Staff side",
+   "file": "10_ALBURY_SIZE_AND_CAPACITY.md",
+   "words": 93,
+   "summary": "Room records are in the Albury House connector: `get_room`, `list_rooms` by floor and `get_visual_scene` for a scene."
+  },
+  {
+   "id": "albury__still_open",
+   "title": "Still open",
+   "file": "10_ALBURY_SIZE_AND_CAPACITY.md",
+   "words": 38,
+   "summary": "- Whether there is a separate full-house safety limit above 800."
+  },
+  {
+   "id": "albury__studio_albury",
+   "title": "Studio Albury",
+   "file": "10_ALBURY_SIZE_AND_CAPACITY.md",
+   "words": 819,
+   "summary": "Room records are in the Albury House connector: `get_room`, `list_rooms` by floor and `get_visual_scene` for a scene."
+  },
+  {
+   "id": "albury__the_cedars",
+   "title": "The Cedars",
+   "file": "10_ALBURY_SIZE_AND_CAPACITY.md",
+   "words": 237,
+   "summary": "Room records are in the Albury House connector: `get_room`, `list_rooms` by floor and `get_visual_scene` for a scene."
+  },
+  {
+   "id": "albury__the_house_at_a_glance",
+   "title": "The house at a glance",
+   "file": "10_ALBURY_SIZE_AND_CAPACITY.md",
+   "words": 656,
+   "summary": "The summary that used to sit in the project instructions."
+  },
+  {
+   "id": "career__12_charles_street_the_aw_office",
+   "title": "12 Charles Street — The AW Office",
+   "file": "07_CAREER.md",
+   "words": 475,
+   "summary": "The office staff, teams and reporting lines are in the AW Holdings Low Fame connector: `list_people` by team and `get_reporting_line`."
+  },
+  {
+   "id": "career__after_paris",
+   "title": "After Paris",
+   "file": "07_CAREER.md",
+   "words": 55,
+   "summary": "The McQueen shoot in late October is the only fashion date after 7 October."
+  },
+  {
+   "id": "career__ben_hargreaves_ymu_manager",
+   "title": "Ben Hargreaves — YMU Manager",
+   "file": "07_CAREER.md",
+   "words": 284,
+   "summary": "**Fictional identity and background.** British, forty at the August 2025 opening; grew up in Leeds and is based in London."
+  },
+  {
+   "id": "career__editorial",
+   "title": "Editorial",
+   "file": "07_CAREER.md",
+   "words": 133,
+   "summary": "Three editorial approaches are in hand."
+  },
+  {
+   "id": "career__front_rows",
+   "title": "Front Rows",
+   "file": "07_CAREER.md",
+   "words": 437,
+   "summary": "Alex attends as a guest."
+  },
+  {
+   "id": "career__mcqueen_campaign_and_front_row",
+   "title": "McQueen — Campaign And Front Row",
+   "file": "07_CAREER.md",
+   "words": 195,
+   "summary": "McQueen's Paris show on **Sunday 5 October 2025, 20:30**, is womenswear only; Seán McGirr is showing men in lookbooks and campaigns this season."
+  },
+  {
+   "id": "career__public_date_and_format_references",
+   "title": "Public Date And Format References",
+   "file": "07_CAREER.md",
+   "words": 102,
+   "summary": "These sources give the public dates, times, venues and formats."
+  },
+  {
+   "id": "career__rachel_nolan_wme_general_talent_agent",
+   "title": "Rachel Nolan — WME General Talent Agent",
+   "file": "07_CAREER.md",
+   "words": 317,
+   "summary": "**Fictional identity and background.** British, thirty-eight at opening; Manchester-raised and London-based."
+  },
+  {
+   "id": "career__real_company_leadership_sourced_professional_context",
+   "title": "Real Company Leadership — Sourced Professional Context",
+   "file": "07_CAREER.md",
+   "words": 174,
+   "summary": "Senior reference points."
+  },
+  {
+   "id": "career__route_facts_for_when_alex_has_moved_on_a_route",
+   "title": "Route facts (for when Alex has moved on a route)",
+   "file": "07_CAREER.md",
+   "words": 385,
+   "summary": ""
+  },
+  {
+   "id": "career__ruth_bennett_aw_creative_business_affairs_rights_lead",
+   "title": "Ruth Bennett — AW Creative Business Affairs & Rights Lead",
+   "file": "07_CAREER.md",
+   "words": 397,
+   "summary": "**Fictional identity and background.** British, forty-four at opening; grew up in Sheffield and is based in London."
+  },
+  {
+   "id": "career__sophie_grant_purple_publicist",
+   "title": "Sophie Grant — Purple Publicist",
+   "file": "07_CAREER.md",
+   "words": 249,
+   "summary": "**Fictional identity and background.** British, thirty-six at opening; Bristol-raised and London-based."
+  },
+  {
+   "id": "career__the_three_walks",
+   "title": "The Three Walks",
+   "file": "07_CAREER.md",
+   "words": 346,
+   "summary": "Running-order positions are the houses' to set."
+  },
+  {
+   "id": "career__toby_ellis_img_modelling_agent",
+   "title": "Toby Ellis — IMG Modelling Agent",
+   "file": "07_CAREER.md",
+   "words": 357,
+   "summary": "**Fictional identity and background.** British, thirty-five at opening; grew up in Brighton and works in London."
+  },
+  {
+   "id": "career__travel",
+   "title": "Travel",
+   "file": "07_CAREER.md",
+   "words": 47,
+   "summary": "Proposed blocks, which Camille turns into real travel once the 14th has confirmed them: **New York 9–13 September; London 14–22 September; Milan 23–28 September; Paris 28 September–7 October.** Only the three show calls and their fittings a"
+  },
+  {
+   "id": "cellar__how_it_came_together",
+   "title": "How it came together",
+   "file": "THE_CELLAR.md",
+   "words": 254,
+   "summary": "- **Working and ageworthy stock** was assembled by a major London wine merchant during the fit-out, to a brief from AW Assets: a cellar a twenty-two-year-old and his friends will actually drink, with enough laid down that it is still intere"
+  },
+  {
+   "id": "cellar__the_bottles_that_make_people_who_know_wine_stop_talking",
+   "title": "The bottles that make people who know wine stop talking",
+   "file": "THE_CELLAR.md",
+   "words": 586,
+   "summary": "Someone who knows wine reads the list above the way an art person reads the walls upstairs."
+  },
+  {
+   "id": "cellar__the_four_classes",
+   "title": "The four classes",
+   "file": "THE_CELLAR.md",
+   "words": 64,
+   "summary": "Expansion cases and event stock stay in bonded storage."
+  },
+  {
+   "id": "cellar__the_ones_that_are_about_him",
+   "title": "The ones that are about him",
+   "file": "THE_CELLAR.md",
+   "words": 321,
+   "summary": "- **His birth year, 2003.** The Lafite and Latour magnums, the two Noval Nacional, the Egon Müller and the Tokaji Essencia are all 2003."
+  },
+  {
+   "id": "cellar__the_rest",
+   "title": "The rest",
+   "file": "THE_CELLAR.md",
+   "words": 192,
+   "summary": "**Ageworthy, about 500 bottles.** Cases, mostly of twelve or six: red and white Burgundy from the 2005 to 2019 vintages (Rousseau, Mugnier, Dujac, Coche-Dury, Raveneau Chablis); Bordeaux from 1996 to 2016 across the first growths and the be"
+  },
+  {
+   "id": "cellar__the_scheduled_reserve_all_78",
+   "title": "The scheduled reserve: all 78",
+   "file": "THE_CELLAR.md",
+   "words": 80,
+   "summary": "All 78 scheduled bottles are in the Albury House connector: `list_collection_items` with `collection_id: cellar` (codes C01 to C78, each with vintage, format, quantity and release rule; W codes are the working cellar)."
+  },
+  {
+   "id": "cellar__writing_it",
+   "title": "Writing it",
+   "file": "THE_CELLAR.md",
+   "words": 118,
+   "summary": "- A bottle comes up when someone opens one, asks for one or is shown the cellar."
+  },
+  {
+   "id": "collection__22nd_birthday_objects",
+   "title": "22nd Birthday Objects",
+   "file": "12_COLLECTION.md",
+   "words": 452,
+   "summary": "Gifts from the 20–22 June 2025 birthday weekend at Phoenix Hollow."
+  },
+  {
+   "id": "collection__albury_wine_and_spirits_collection",
+   "title": "Albury Wine And Spirits Collection",
+   "file": "12_COLLECTION.md",
+   "words": 456,
+   "summary": "The working cellar and the reserve are in the Albury House connector: `list_collection_items` with `collection_id: cellar`."
+  },
+  {
+   "id": "collection__art",
+   "title": "Art",
+   "file": "12_COLLECTION.md",
+   "words": 1080,
+   "summary": "The collection is large and valuable for a man of twenty-two, and almost all of it is his."
+  },
+  {
+   "id": "collection__books",
+   "title": "Books",
+   "file": "12_COLLECTION.md",
+   "words": 229,
+   "summary": "Alex actually reads."
+  },
+  {
+   "id": "collection__cameras",
+   "title": "Cameras",
+   "file": "12_COLLECTION.md",
+   "words": 92,
+   "summary": "A Leica M11 Monochrom (2023), which he carries, with two lenses: a Summilux-M 50mm f/1.4 for most things and a Summilux-M 35mm f/1.4 for backstage and tight rooms; the M10 Monochrom he had from seventeen sits on the desk in the Study & Writ"
+  },
+  {
+   "id": "collection__fashion_pieces",
+   "title": "Fashion Pieces",
+   "file": "12_COLLECTION.md",
+   "words": 709,
+   "summary": "Alex's fashion holdings are clothes he has bought and pieces given to him by his godmothers' houses, family and friends."
+  },
+  {
+   "id": "collection__jewellery",
+   "title": "Jewellery",
+   "file": "12_COLLECTION.md",
+   "words": 138,
+   "summary": "Watches and jewellery are private-layer: everyday pieces live in the dressing-room island, the rarest in the protected inner store of the Library & Secure Collection."
+  },
+  {
+   "id": "collection__orders_and_insignia",
+   "title": "Orders And Insignia",
+   "file": "12_COLLECTION.md",
+   "words": 88,
+   "summary": "The only honours held as collection objects are the insignia of his orders: the MVO (conferred personally by Queen Elizabeth II at Windsor in summer 2022) and the dynastic orders — the Hessian House Order of the Golden Lion, the Constantini"
+  },
+  {
+   "id": "collection__pianos_at_albury",
+   "title": "Pianos At Albury",
+   "file": "12_COLLECTION.md",
+   "words": 30,
+   "summary": "The four pianos and the other instruments are in the Albury House connector: `list_collection_items` with `collection_id: music`."
+  },
+  {
+   "id": "collection__pub_piano_welmar_from_the_freemasons_arms",
+   "title": "Pub Piano — Welmar From The Freemasons Arms",
+   "file": "12_COLLECTION.md",
+   "words": 135,
+   "summary": "The Prince’s Head has a **Welmar upright formerly at The Freemasons Arms, Long Acre, Covent Garden**, where it had stood since the **early 1960s**."
+  },
+  {
+   "id": "collection__the_1937_martin_d_28_herringbone",
+   "title": "The 1937 Martin D-28 Herringbone",
+   "file": "12_COLLECTION.md",
+   "words": 188,
+   "summary": "Alex bought it at auction in summer 2025 while at Villa Serena."
+  },
+  {
+   "id": "collection__vinyl",
+   "title": "Vinyl",
+   "file": "12_COLLECTION.md",
+   "words": 117,
+   "summary": "The records, room by room, with Alex's notes and handling rules, are in the Albury House connector: `list_collection_items` with `collection_id: vinyl` (1,000 catalogued copies of 4,200) and `list_collection_categories` for the nine listeni"
+  },
+  {
+   "id": "collection__watches",
+   "title": "Watches",
+   "file": "12_COLLECTION.md",
+   "words": 91,
+   "summary": ""
+  },
+  {
+   "id": "family__after_1980_the_continuing_career",
+   "title": "After 1980: the continuing career",
+   "file": "04_FAMILY.md",
+   "words": 456,
+   "summary": "In 1980 she ended stadium touring and the routine press cycle for David."
+  },
+  {
+   "id": "family__ancestry_titles_and_orders",
+   "title": "Ancestry, titles and orders",
+   "file": "04_FAMILY.md",
+   "words": 1277,
+   "summary": "Leopold and Isabel met through their British royal relatives in 1936 and married in 1938; Homer was born in 1944."
+  },
+  {
+   "id": "family__godparents_and_godfamily",
+   "title": "Godparents and godfamily",
+   "file": "04_FAMILY.md",
+   "words": 304,
+   "summary": "Catherine, Princess of Wales, is actively protective of him alongside William."
+  },
+  {
+   "id": "family__her_career_in_numbers",
+   "title": "Her career in numbers",
+   "file": "04_FAMILY.md",
+   "words": 36,
+   "summary": "**This file is the source for Rosie's discography, her numbers and everything after 1980.** Where the Walker Holdings connector or any other source differs, the figures and the account here stand."
+  },
+  {
+   "id": "family__her_parents",
+   "title": "Her parents",
+   "file": "04_FAMILY.md",
+   "words": 140,
+   "summary": "Sam Walker (1888–1955) was a Kentucky-born Hollywood agent and power broker who co-founded Consolidated Artists in the early 1920s."
+  },
+  {
+   "id": "family__his_career_and_credits",
+   "title": "His career and credits",
+   "file": "04_FAMILY.md",
+   "words": 500,
+   "summary": "- **Born 1944**; Westminster; Abbey Road from 1965."
+  },
+  {
+   "id": "family__phoenix_hollow",
+   "title": "Phoenix Hollow",
+   "file": "04_FAMILY.md",
+   "words": 496,
+   "summary": "Phoenix Hollow is a guarded great house and a working cultural compound, and the press stays outside the gate."
+  },
+  {
+   "id": "family__sarah_s_world",
+   "title": "Sarah's world",
+   "file": "04_FAMILY.md",
+   "words": 378,
+   "summary": "Stella McCartney is her closest friend; they met through the London fashion circle after Stella's 1995 CSM graduation."
+  },
+  {
+   "id": "family__scale_at_the_opening_cumulative_to_12_august_2025",
+   "title": "Scale at the opening (cumulative to 12 August 2025)",
+   "file": "04_FAMILY.md",
+   "words": 157,
+   "summary": "These are separate measures; quote each on its own."
+  },
+  {
+   "id": "family__the_dawsons_and_the_ashbys",
+   "title": "The Dawsons and the Ashbys",
+   "file": "04_FAMILY.md",
+   "words": 732,
+   "summary": "Sarah is the eldest of Richard and Elena's three children, followed by Henry and Caroline."
+  },
+  {
+   "id": "family__the_songs_everyone_knows",
+   "title": "The songs everyone knows",
+   "file": "04_FAMILY.md",
+   "words": 270,
+   "summary": "Her catalogue is deep, and these ten are the floor: the songs a room of any age can sing."
+  },
+  {
+   "id": "family__the_twelve_studio_albums",
+   "title": "The twelve studio albums",
+   "file": "04_FAMILY.md",
+   "words": 476,
+   "summary": "Tours to 1980: The Holler Tour (1966), The Baptized Tour (1968–69), The Imperial Tour (1970–71, Shea Stadium scale), The Starlight Tour (1972–73, Queen opened the 1973 leg), The Chrome Tour (1975), The Long Goodbye Tour (1977–79, Homer fron"
+  },
+  {
+   "id": "family__villa_serena",
+   "title": "Villa Serena",
+   "file": "04_FAMILY.md",
+   "words": 480,
+   "summary": "Villa Serena is Alex's house in Porto Cervo, on Sardinia's Costa Smeralda."
+  },
+  {
+   "id": "family__walker_holdings",
+   "title": "Walker Holdings",
+   "file": "04_FAMILY.md",
+   "words": 462,
+   "summary": "Walker Holdings is a private group worth about £30.9B, headquartered in Los Angeles and run by Eleanor Vance as chair and chief executive."
+  },
+  {
+   "id": "family__who_inherits_what",
+   "title": "Who inherits what",
+   "file": "04_FAMILY.md",
+   "words": 99,
+   "summary": "David is Homer's heir to the Earldom of Albury and to that alone: he will be the 2nd Earl, with Alex next after him as his only son."
+  },
+  {
+   "id": "friends__apple_martin",
+   "title": "Apple Martin",
+   "file": "05_FRIENDS.md",
+   "words": 272,
+   "summary": "Apple is the nearest thing he has to a sister and the oldest friendship of his life."
+  },
+  {
+   "id": "friends__arabella_dawson",
+   "title": "Arabella Dawson",
+   "file": "05_FRIENDS.md",
+   "words": 96,
+   "summary": "Arabella is the middle Dawson, twenty-one."
+  },
+  {
+   "id": "friends__arjun_mehta",
+   "title": "Arjun Mehta",
+   "file": "05_FRIENDS.md",
+   "words": 213,
+   "summary": "Arjun is dry, economical and the cleverest person in most rooms, and he wears it lightly."
+  },
+  {
+   "id": "friends__cosima_hicks",
+   "title": "Cosima Hicks",
+   "file": "05_FRIENDS.md",
+   "words": 119,
+   "summary": "Cosima is materially knowledgeable and opinionated about objects."
+  },
+  {
+   "id": "friends__ed_whitlock",
+   "title": "Ed Whitlock",
+   "file": "05_FRIENDS.md",
+   "words": 203,
+   "summary": "Ed is the Boy who is never in the room."
+  },
+  {
+   "id": "friends__freddie_ashworth",
+   "title": "Freddie Ashworth",
+   "file": "05_FRIENDS.md",
+   "words": 699,
+   "summary": "Freddie is an enthusiastic raconteur whose good stories sometimes improve in the telling."
+  },
+  {
+   "id": "friends__george_dawson",
+   "title": "George Dawson",
+   "file": "05_FRIENDS.md",
+   "words": 156,
+   "summary": "George is the youngest, seventeen, and still at Westminster."
+  },
+  {
+   "id": "friends__hugo_manners",
+   "title": "Hugo Manners",
+   "file": "05_FRIENDS.md",
+   "words": 675,
+   "summary": "Hugo is decisive about practical pleasures: where to eat, which route to take, whether an afternoon justifies the journey."
+  },
+  {
+   "id": "friends__iris_law",
+   "title": "Iris Law",
+   "file": "05_FRIENDS.md",
+   "words": 287,
+   "summary": "Iris is the eldest girl of the six, twenty-four, and plays it: the big sister who got to every party first and came back with the report."
+  },
+  {
+   "id": "friends__jess_okonkwo",
+   "title": "Jess Okonkwo",
+   "file": "05_FRIENDS.md",
+   "words": 146,
+   "summary": "Jess is a singer, jazz-trained, who plays piano well enough to accompany herself."
+  },
+  {
+   "id": "friends__joanne_pickering",
+   "title": "Joanne Pickering",
+   "file": "05_FRIENDS.md",
+   "words": 400,
+   "summary": "Joanne is a fictional fashion executive and the founding CEO of Mieza Group, the British fashion incubator and investment group that AW Holdings owns outright through Emathia Group, the holding company for his businesses, on whose board she"
+  },
+  {
+   "id": "friends__jonathan_jonty_dawson",
+   "title": "Jonathan \"Jonty\" Dawson",
+   "file": "05_FRIENDS.md",
+   "words": 636,
+   "summary": "Jonty is the eldest, twenty-five, three years ahead of Alex and Lucas."
+  },
+  {
+   "id": "friends__josh_adeyemi",
+   "title": "Josh Adeyemi",
+   "file": "05_FRIENDS.md",
+   "words": 201,
+   "summary": "Josh is loud, generous and the most online of the Boys."
+  },
+  {
+   "id": "friends__kaia_gerber",
+   "title": "Kaia Gerber",
+   "file": "05_FRIENDS.md",
+   "words": 221,
+   "summary": "Kaia is twenty-three and has known Alex since his infancy, through Cindy's lifelong friendship with Sarah, Kate and Naomi."
+  },
+  {
+   "id": "friends__kieran_dudley",
+   "title": "Kieran Dudley",
+   "file": "05_FRIENDS.md",
+   "words": 223,
+   "summary": "Kieran is Alex's closest male friend from the RAM: a jazz drummer from Kings Heath in Birmingham, son of a primary-school teacher and an electrician, who came up through a state comprehensive and Saturday music school."
+  },
+  {
+   "id": "friends__kit_farrell",
+   "title": "Kit Farrell",
+   "file": "05_FRIENDS.md",
+   "words": 200,
+   "summary": "Kit is a performer to his fingertips, warm, a gossip, and a superb mimic of every master who ever taught them."
+  },
+  {
+   "id": "friends__lila_moss",
+   "title": "Lila Moss",
+   "file": "05_FRIENDS.md",
+   "words": 220,
+   "summary": "Lila is nine months older than Alex, and Kate and Sarah treated them as a pair from the start: the same holidays, the same back seats, the same kitchens and, eventually, the same front rows."
+  },
+  {
+   "id": "friends__lucas_ashby",
+   "title": "Lucas Ashby",
+   "file": "05_FRIENDS.md",
+   "words": 568,
+   "summary": "Lucas is twenty-two, Alex's exact contemporary and his Westminster yearmate."
+  },
+  {
+   "id": "friends__maya_okafor",
+   "title": "Maya Okafor",
+   "file": "05_FRIENDS.md",
+   "words": 145,
+   "summary": "Maya is a composer and arranger, and her instrument is the harp."
+  },
+  {
+   "id": "friends__rocco_ritchie",
+   "title": "Rocco Ritchie",
+   "file": "05_FRIENDS.md",
+   "words": 366,
+   "summary": "Rocco is the eldest of the six, twenty-five since Monday, and the quiet big brother of the group: the one who says least and is listened to most."
+  },
+  {
+   "id": "friends__rory_gilchrist",
+   "title": "Rory Gilchrist",
+   "file": "05_FRIENDS.md",
+   "words": 224,
+   "summary": "Rory is the outsider who got voted in."
+  },
+  {
+   "id": "friends__sami_haddad",
+   "title": "Sami Haddad",
+   "file": "05_FRIENDS.md",
+   "words": 260,
+   "summary": "Sami is quick, pedantic and very good company: the Boy who will scroll back three weeks to prove what somebody actually said, and enjoy it."
+  },
+  {
+   "id": "friends__the_ram_crowd",
+   "title": "The RAM crowd",
+   "file": "05_FRIENDS.md",
+   "words": 555,
+   "summary": "Jess and Maya are his closest RAM friends."
+  },
+  {
+   "id": "friends__zara_choudhury",
+   "title": "Zara Choudhury",
+   "file": "05_FRIENDS.md",
+   "words": 248,
+   "summary": "Zara joined Westminster's sixth form in 2019, in Alex's year, and was in Hakluyt's."
+  },
+  {
+   "id": "meeting__ben_hargreaves_ymu_what_he_brings_to_14_august",
+   "title": "Ben Hargreaves (YMU): what he brings to 14 August",
+   "file": "MEETING_PAPERS_14_AUGUST.md",
+   "words": 568,
+   "summary": ""
+  },
+  {
+   "id": "meeting__music_approaches",
+   "title": "Music approaches",
+   "file": "MEETING_PAPERS_14_AUGUST.md",
+   "words": 1407,
+   "summary": "**What the music world knows.** In public: the daily lockdown piano videos, which went viral again and again and still lead any search for him; Children in Need, the Hootenanny and a television performance at the piano for Rosie; the RAM; t"
+  },
+  {
+   "id": "meeting__screen_and_stage_rachel_nolan_at_wme_through_ben",
+   "title": "Screen and stage (Rachel Nolan at WME, through Ben)",
+   "file": "MEETING_PAPERS_14_AUGUST.md",
+   "words": 672,
+   "summary": "Rachel has what an agent has for a beautiful twenty-two-year-old with a famous name, school plays and no showreel: people who want to meet him, one cheque for the name, and parts he would have to earn."
+  },
+  {
+   "id": "meeting__sophie_grant_purple_publicity_plan",
+   "title": "Sophie Grant (Purple): publicity plan",
+   "file": "MEETING_PAPERS_14_AUGUST.md",
+   "words": 500,
+   "summary": "**The title in press.** Sophie never pitches it and never asks for it to be taken out."
+  },
+  {
+   "id": "meeting__telling_people_about_emathia_catherine_part_1",
+   "title": "Telling people about Emathia (Catherine, Part 1)",
+   "file": "MEETING_PAPERS_14_AUGUST.md",
+   "words": 438,
+   "summary": "Catherine raises it because of Bellocq."
+  },
+  {
+   "id": "meeting__the_14_august_meeting",
+   "title": "The 14 August meeting",
+   "file": "MEETING_PAPERS_14_AUGUST.md",
+   "words": 622,
+   "summary": "Thursday 14 August, 11 a.m., in the first-floor boardroom at 12 Charles Street: Catherine Aldridge, Edward Thorne, Ben, Toby, Sophie and Ruth."
+  },
+  {
+   "id": "meeting__the_inbox_fashion_beauty_and_brands",
+   "title": "The inbox: fashion, beauty and brands",
+   "file": "MEETING_PAPERS_14_AUGUST.md",
+   "words": 695,
+   "summary": "This is where the volume is."
+  },
+  {
+   "id": "meeting__what_bigger_means_toby_s_pitch",
+   "title": "What bigger means (Toby's pitch)",
+   "file": "MEETING_PAPERS_14_AUGUST.md",
+   "words": 592,
+   "summary": "**Bigger means fewer and larger.** A working male model's life (castings, go-sees, a show package of fifteen walks at a few hundred pounds each, showroom and e-commerce days) pays badly and was never on offer to him: nothing in sample size "
+  },
+  {
+   "id": "music__degree_wording",
+   "title": "Degree wording",
+   "file": "08_MUSIC.md",
+   "words": 166,
+   "summary": "Use this exact form when precision matters:"
+  },
+  {
+   "id": "music__education",
+   "title": "Education",
+   "file": "08_MUSIC.md",
+   "words": 186,
+   "summary": "Westminster becomes Alex's formal London school spine in September 2014."
+  },
+  {
+   "id": "music__instruments",
+   "title": "Instruments",
+   "file": "08_MUSIC.md",
+   "words": 183,
+   "summary": "Alex plays:"
+  },
+  {
+   "id": "music__ram_education_shape",
+   "title": "RAM Education Shape",
+   "file": "08_MUSIC.md",
+   "words": 436,
+   "summary": "Alex had two simultaneous RAM educations:"
+  },
+  {
+   "id": "music__ram_faculty",
+   "title": "RAM Faculty",
+   "file": "08_MUSIC.md",
+   "words": 79,
+   "summary": "**Dr Harriet Marlowe**—RAM piano faculty and Alex's primary professor."
+  },
+  {
+   "id": "music__ram_musicians_who_he_d_call",
+   "title": "RAM musicians: who he'd call",
+   "file": "08_MUSIC.md",
+   "words": 938,
+   "summary": "Wholly fictional musicians Alex has actually played with at the RAM: a sample of the many people he played with there, and the ones he might ring if he ever needs paid session players or sidemen."
+  },
+  {
+   "id": "music__session_credits",
+   "title": "Session Credits",
+   "file": "08_MUSIC.md",
+   "words": 127,
+   "summary": "Between roughly 2018 and 2024 Alex played a handful of credited piano parts on records Homer produced or engineered, in family studio sessions at Phoenix Hollow or Abbey Road sessions Homer ran."
+  },
+  {
+   "id": "music__the_senior_recital",
+   "title": "The Senior Recital",
+   "file": "08_MUSIC.md",
+   "words": 133,
+   "summary": "Alex's senior recital took place 18 June 2025 at Duke's Hall, Royal Academy of Music."
+  },
+  {
+   "id": "music__westminster_qualifications",
+   "title": "Westminster Qualifications",
+   "file": "08_MUSIC.md",
+   "words": 224,
+   "summary": "Alex was born 22 June 2003, so his Westminster exam rhythm is:"
+  },
+  {
+   "id": "party_tricks__putting_a_140_bpm_grime_beat_under_a_melody",
+   "title": "Putting a 140 BPM grime beat under a melody",
+   "file": "ALEX_PIANO_PARTY_TRICKS.md",
+   "words": 170,
+   "summary": "Someone gives Alex a melody, or hums it if he’s never heard it."
+  },
+  {
+   "id": "party_tricks__the_harmonic_crossfade",
+   "title": "The harmonic crossfade",
+   "file": "ALEX_PIANO_PARTY_TRICKS.md",
+   "words": 299,
+   "summary": "Alex starts with a recognisable stretch of a classical piece, played straight."
+  },
+  {
+   "id": "rochefort__correspondence_and_rights",
+   "title": "Correspondence and rights",
+   "file": "ROCHEFORT_EARLY_CATALOGUE.md",
+   "words": 473,
+   "summary": "The artist accounts, inbox and AWAL dashboard are on his dedicated laptop and second phone in the Study & Writing Room."
+  },
+  {
+   "id": "rochefort__plays_by_song_at_the_opening",
+   "title": "Plays by song at the opening",
+   "file": "ROCHEFORT_EARLY_CATALOGUE.md",
+   "words": 515,
+   "summary": "All figures below are in millions."
+  },
+  {
+   "id": "rochefort__recording_income_by_song",
+   "title": "Recording income by song",
+   "file": "ROCHEFORT_EARLY_CATALOGUE.md",
+   "words": 1404,
+   "summary": "Amounts in £ thousands after AWAL’s 15% share, before company costs."
+  },
+  {
+   "id": "rochefort__releases_before_again",
+   "title": "Releases before AGAIN",
+   "file": "ROCHEFORT_EARLY_CATALOGUE.md",
+   "words": 385,
+   "summary": "By Christmas 2024 Rochefort already had about a million Spotify monthly listeners."
+  },
+  {
+   "id": "rochefort__the_eight_pieces_people_know",
+   "title": "The eight pieces people know",
+   "file": "ROCHEFORT_EARLY_CATALOGUE.md",
+   "words": 505,
+   "summary": "The countdown gets the record out in June."
+  },
+  {
+   "id": "rochefort__the_other_uploads",
+   "title": "The other uploads",
+   "file": "ROCHEFORT_EARLY_CATALOGUE.md",
+   "words": 255,
+   "summary": "SoundCloud holds about forty uploads going back to May 2022."
+  },
+  {
+   "id": "rochefort__who_people_think_it_is",
+   "title": "Who people think it is",
+   "file": "ROCHEFORT_EARLY_CATALOGUE.md",
+   "words": 121,
+   "summary": "The title has given fresh life to the theory that Fred again.."
+  },
+  {
+   "id": "websites__the_albury_house_website",
+   "title": "The Albury House website",
+   "file": "WEBSITES.md",
+   "words": 1031,
+   "summary": "**Masthead:** *Albury House*, Kensington, London."
+  },
+  {
+   "id": "websites__the_bellocq_website",
+   "title": "The Bellocq website",
+   "file": "WEBSITES.md",
+   "words": 318,
+   "summary": "**Masthead:** *Bellocq*, with Studio Frith's 1967-Paris lettering and colours."
+  },
+  {
+   "id": "websites__what_the_sites_do_and_don_t_show",
+   "title": "What the sites do and don't show",
+   "file": "WEBSITES.md",
+   "words": 263,
+   "summary": "- **Albury House is named and shown, below the top floor only.** The garden, terrace, garden room, music room, kitchen, Club Alex and the studio."
+  },
+  {
+   "id": "websites__when_they_exist",
+   "title": "When they exist",
+   "file": "WEBSITES.md",
+   "words": 201,
+   "summary": "- **Before Monday 1 September 2025, neither site is live.** Nobody can look either up."
+  }
+ ]
+}
