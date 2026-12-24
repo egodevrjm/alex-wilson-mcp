@@ -30,6 +30,8 @@ The AW Holdings directory workbook is available to authorised users at `/directo
 - `get_cast_member`
 - `get_cast_group`
 - `list_cast_groups`
+- `get_chat_room`
+- `list_chat_rooms`
 
 All results are bounded.
 
@@ -56,6 +58,10 @@ To change the pool, edit the JSON and run `npm test`. `tests/partners.test.ts` c
 - Invented peerages, baronetcies and continental houses are checked against real ones by hand before they go in. `tests/cast.test.ts` checks the schema, ages, ties, room coverage, surname clashes with the partner pool and the roster datasets, and the draw.
 
 To add a group, add a file to `data/cast/` and run `npm test`.
+
+## Chat-room guides
+
+`data/chat_rooms/<story>/` holds one guide per group chat, copied word for word from that kit's `09_CHATS.md` by `python3 scripts/build_chat_rooms.py <story> <path to 09_CHATS.md>` (stories: `rochefort`, `refresh2`). `get_chat_room` returns a room's whole guide so it need not live in the Project. Edit the kit file and rebuild; never edit the generated guides by hand.
 
 ## Data lifecycle
 
