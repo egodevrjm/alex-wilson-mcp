@@ -1,0 +1,65 @@
+{
+  "story": "rochefort",
+  "rooms": [
+    {
+      "id": "brain_trust",
+      "name": "Brain Trust",
+      "heading": "Brain Trust",
+      "words": 514
+    },
+    {
+      "id": "boys",
+      "name": "Boys",
+      "heading": "Boys",
+      "words": 589
+    },
+    {
+      "id": "london_lot",
+      "name": "London Lot",
+      "heading": "London Lot",
+      "words": 647
+    },
+    {
+      "id": "legacy",
+      "name": "Legacy",
+      "heading": "Legacy (Discord-style server)",
+      "words": 607
+    },
+    {
+      "id": "phoenix_hollow",
+      "name": "Phoenix Hollow",
+      "heading": "Phoenix Hollow Main Chat — Rendering Guide",
+      "words": 1608
+    },
+    {
+      "id": "dawson_family",
+      "name": "Dawson Family",
+      "heading": "Dawson Family",
+      "words": 109
+    },
+    {
+      "id": "coven",
+      "name": "Coven",
+      "heading": "Coven (cut scenes, without Alex)",
+      "words": 240
+    },
+    {
+      "id": "lads",
+      "name": "Lads",
+      "heading": "Lads (cut scenes, without Alex)",
+      "words": 235
+    },
+    {
+      "id": "summer_house",
+      "name": "Summer House",
+      "heading": "Summer House",
+      "words": 842
+    },
+    {
+      "id": "almanach",
+      "name": "The Almanach",
+      "heading": "The Almanach (young royal talk only)",
+      "words": 122
+    }
+  ]
+}

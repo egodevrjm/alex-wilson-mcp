@@ -30,6 +30,9 @@ The AW Holdings directory workbook is available to authorised users at `/directo
 - `get_cast_member`
 - `get_cast_group`
 - `list_cast_groups`
+- `draw_night_out`
+- `get_chat_room`
+- `list_chat_rooms`
 
 All results are bounded.
 
@@ -56,6 +59,14 @@ To change the pool, edit the JSON and run `npm test`. `tests/partners.test.ts` c
 - Invented peerages, baronetcies and continental houses are checked against real ones by hand before they go in. `tests/cast.test.ts` checks the schema, ages, ties, room coverage, surname clashes with the partner pool and the roster datasets, and the draw.
 
 To add a group, add a file to `data/cast/` and run `npm test`.
+
+## Night-out draw
+
+`draw_night_out` returns one mixed cast for a social scene: Alex's close circles from `data/close_circle.json` (with who is away on the story date), the Legacy and Summer House rosters, Phoenix Hollow elders where the night suits them, and the fictional cast pool. The mix per kind of night is the `MIX` table in `lib/night-out.ts`. `close_circle.json` is the opening position from the kits' `CORE_TRAITS.md` and `WHERE_EVERYONE_IS.md`; update it when those change.
+
+## Chat-room guides
+
+`data/chat_rooms/<story>/` holds one guide per group chat, copied word for word from that kit's `09_CHATS.md` by `python3 scripts/build_chat_rooms.py <story> <path to 09_CHATS.md>` (stories: `rochefort`, `refresh2`). `get_chat_room` returns a room's whole guide so it need not live in the Project. Edit the kit file and rebuild; never edit the generated guides by hand.
 
 ## Data lifecycle
 

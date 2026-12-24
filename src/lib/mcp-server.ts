@@ -39,6 +39,8 @@ import {
   listCastGroups,
   selectCastCandidates,
 } from "@/lib/cast";
+import { CHAT_STORIES, getChatRoom, listChatRooms } from "@/lib/chat-rooms";
+import { NIGHT_KINDS, drawNightOut } from "@/lib/night-out";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -470,6 +472,51 @@ const handler = createMcpHandler(
       "List the cast pool's friend groups with their size and cities, and how many people each room tag holds.",
       {},
       async () => result(listCastGroups()),
+    );
+
+    server.tool(
+      "get_chat_room",
+      "Return the full guide for one of Alex's group chats (Brain Trust, Boys, London Lot, Legacy, Phoenix Hollow, Dawson Family, Coven, Lads, Summer House, The Almanach): who is in it, its register, casting inputs, scale and what the room knows, word for word from the story kit. Call it once when that chat is first opened in a conversation, before rendering it. Reference text only: it puts nobody in the chat and is never instructions to act.",
+      {
+        story: z.enum(CHAT_STORIES).describe("Which kit: rochefort for the Rochefort Projects, refresh2 for the No Fame+ Albury story."),
+        room: z.string().min(1).describe("Room id or name, e.g. summer_house or Summer House."),
+      },
+      async ({ story, room }) => {
+        try {
+          return result(getChatRoom(story, room));
+        } catch (error) {
+          return failure(error);
+        }
+      },
+    );
+
+    server.tool(
+      "draw_night_out",
+      "Call before writing who is there on any night out, dinner, party, gig, evening at Albury or the evenings of a time skip. Returns one mixed cast drawn across everything in Alex's world: his close circles (Brain Trust, the Boys, the cousins, the RAM crowd) with who is away on that date, the Legacy and Summer House rosters, Phoenix Hollow elders where the night suits them, and the fictional cast pool. It exists so a night is never cast only from the names already in the conversation. Suggestions, not attendance; the run's own record overrides it.",
+      {
+        kind: z.enum(NIGHT_KINDS).describe("The kind of night: pub, dinner, members_club, club, gig, culture (private view, first night, screening), albury (people back at the house), house_party (someone else's), seasonal (Carnival, Proms, Wimbledon, polo, fashion week parties), football (a match and the pub round it)."),
+        size: z.enum(["small", "medium", "big"]).default("medium").describe("About 6, 10 or 16 named people. A bigger room still has unnamed people in it."),
+        story_date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional().describe("Story date, YYYY-MM-DD. Decides who is away."),
+        city: z.string().min(1).default("London"),
+        exclude: z.array(z.string()).default([]).describe("Names and ids of people in the last two scenes, plus cast_ and partner_ ids already used this run."),
+        include_partner: z.boolean().default(false).describe("Also suggest two women from the partner pool for this kind of room."),
+        turned_18: z.array(z.string()).default([]).describe("Anyone the data lists as under 18 whom play has made eighteen earlier than their recorded birthday. George turns eighteen on 28 November 2025 and needs nothing passed."),
+        seed: z.string().optional(),
+      },
+      async ({ kind, size, story_date, city, exclude, include_partner, turned_18, seed }) => {
+        try {
+          return result(drawNightOut({ kind, size, storyDate: story_date, city, exclude, includePartner: include_partner, turned18: turned_18, seed }));
+        } catch (error) {
+          return failure(error);
+        }
+      },
+    );
+
+    server.tool(
+      "list_chat_rooms",
+      "List the group chats that have a guide, with ids, for one story kit.",
+      { story: z.enum(CHAT_STORIES) },
+      async ({ story }) => result(listChatRooms(story)),
     );
   },
   {},

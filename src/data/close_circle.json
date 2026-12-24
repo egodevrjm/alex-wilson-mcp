@@ -1,0 +1,651 @@
+{
+ "as_of": "2025-08-13",
+ "source": "CORE_TRAITS.md (His circles) and WHERE_EVERYONE_IS.md, both kits. The opening position; the run's own record overrides it.",
+ "people": [
+  {
+   "id": "circle_apple",
+   "name": "Apple",
+   "circles": [
+    "Brain Trust"
+   ],
+   "based": "Nashville",
+   "cities": [
+    "Nashville"
+   ],
+   "nights": [
+    "pub",
+    "dinner",
+    "members_club",
+    "club",
+    "gig",
+    "culture",
+    "albury",
+    "house_party",
+    "seasonal"
+   ],
+   "away": [
+    {
+     "from": "2025-08-13",
+     "to": null,
+     "where": "Nashville",
+     "why": "Vanderbilt, final year; classes from 20 Aug. Visits are open"
+    }
+   ],
+   "note": "",
+   "full_name": "Apple Martin"
+  },
+  {
+   "id": "circle_kaia",
+   "name": "Kaia",
+   "circles": [
+    "Brain Trust"
+   ],
+   "based": "Los Angeles",
+   "cities": [
+    "Los Angeles",
+    "New York"
+   ],
+   "nights": [
+    "pub",
+    "dinner",
+    "members_club",
+    "club",
+    "gig",
+    "culture",
+    "albury",
+    "house_party",
+    "seasonal"
+   ],
+   "away": [
+    {
+     "from": "2025-08-13",
+     "to": null,
+     "where": "Los Angeles",
+     "why": "Home and work; visits are open"
+    }
+   ],
+   "note": "",
+   "full_name": "Kaia Gerber"
+  },
+  {
+   "id": "circle_iris",
+   "name": "Iris",
+   "circles": [
+    "Brain Trust"
+   ],
+   "based": "London",
+   "cities": [
+    "London",
+    "Paris",
+    "Milan",
+    "New York"
+   ],
+   "nights": [
+    "pub",
+    "dinner",
+    "members_club",
+    "club",
+    "gig",
+    "culture",
+    "albury",
+    "house_party",
+    "seasonal"
+   ],
+   "away": [],
+   "note": "Modelling; the one he sees most in an ordinary week",
+   "full_name": "Iris Law"
+  },
+  {
+   "id": "circle_lila",
+   "name": "Lila",
+   "circles": [
+    "Brain Trust"
+   ],
+   "based": "London",
+   "cities": [
+    "London",
+    "Paris",
+    "Milan",
+    "New York"
+   ],
+   "nights": [
+    "pub",
+    "dinner",
+    "members_club",
+    "club",
+    "gig",
+    "culture",
+    "albury",
+    "house_party",
+    "seasonal"
+   ],
+   "away": [],
+   "note": "Modelling",
+   "full_name": "Lila Moss"
+  },
+  {
+   "id": "circle_rocco",
+   "name": "Rocco",
+   "circles": [
+    "Brain Trust",
+    "The Boys"
+   ],
+   "based": "London",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "pub",
+    "dinner",
+    "members_club",
+    "club",
+    "gig",
+    "culture",
+    "albury",
+    "house_party",
+    "seasonal",
+    "football"
+   ],
+   "away": [],
+   "note": "Painting; studio days and shows run his weeks",
+   "full_name": "Rocco Ritchie"
+  },
+  {
+   "id": "circle_jonty",
+   "name": "Jonty",
+   "circles": [
+    "The Boys",
+    "The cousins"
+   ],
+   "based": "East Dulwich, London",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "pub",
+    "club",
+    "albury",
+    "dinner",
+    "house_party",
+    "seasonal",
+    "gig",
+    "football"
+   ],
+   "away": [],
+   "note": "Teaches at Bellenden Academy in Peckham; school holidays until early September"
+  },
+  {
+   "id": "circle_lucas",
+   "name": "Lucas",
+   "circles": [
+    "The Boys",
+    "The cousins"
+   ],
+   "based": "Notting Hill, London",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "pub",
+    "club",
+    "albury",
+    "dinner",
+    "house_party",
+    "seasonal",
+    "culture",
+    "football"
+   ],
+   "away": [],
+   "note": "Sotheby's answer due 30 Sep"
+  },
+  {
+   "id": "circle_freddie",
+   "name": "Freddie",
+   "circles": [
+    "The Boys"
+   ],
+   "based": "Lower Swell, Gloucestershire until 31 Aug; Parsons Green from 1 Sep",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "pub",
+    "club",
+    "albury",
+    "dinner",
+    "house_party",
+    "seasonal",
+    "football"
+   ],
+   "away": [
+    {
+     "from": "2025-10-07",
+     "to": "2025-10-09",
+     "where": "Newmarket",
+     "why": "Tattersalls Book 1"
+    }
+   ],
+   "note": "In August he comes up to London for nights out",
+   "full_name": "Freddie Ashworth"
+  },
+  {
+   "id": "circle_hugo",
+   "name": "Hugo",
+   "circles": [
+    "The Boys"
+   ],
+   "based": "Marylebone, London",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "pub",
+    "club",
+    "albury",
+    "dinner",
+    "house_party",
+    "seasonal",
+    "members_club",
+    "football"
+   ],
+   "away": [
+    {
+     "from": "2025-08-09",
+     "to": "2025-08-24",
+     "where": "Ardvane, Perthshire",
+     "why": "Family estate"
+    }
+   ],
+   "note": "Analyst in Mayfair; Nadia's hospital rota decides his diary",
+   "full_name": "Hugo Manners"
+  },
+  {
+   "id": "circle_sami",
+   "name": "Sami",
+   "circles": [
+    "The Boys"
+   ],
+   "based": "Ealing, London",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "pub",
+    "club",
+    "albury",
+    "dinner",
+    "house_party",
+    "seasonal",
+    "gig",
+    "football"
+   ],
+   "away": [],
+   "note": "Trainee solicitor in the City from 1 Sep"
+  },
+  {
+   "id": "circle_josh",
+   "name": "Josh",
+   "circles": [
+    "The Boys"
+   ],
+   "based": "London",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "pub",
+    "club",
+    "albury",
+    "dinner",
+    "house_party",
+    "seasonal",
+    "football"
+   ],
+   "away": [],
+   "note": "Football podcast producer in Shoreditch"
+  },
+  {
+   "id": "circle_arjun",
+   "name": "Arjun",
+   "circles": [
+    "The Boys"
+   ],
+   "based": "London",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "pub",
+    "club",
+    "albury",
+    "dinner",
+    "house_party",
+    "seasonal",
+    "football"
+   ],
+   "away": [],
+   "note": "Research engineer at King's Cross; with Ben Okoro"
+  },
+  {
+   "id": "circle_ed",
+   "name": "Ed",
+   "circles": [
+    "The Boys"
+   ],
+   "based": "Hong Kong",
+   "cities": [
+    "Hong Kong"
+   ],
+   "nights": [
+    "pub",
+    "club",
+    "albury",
+    "dinner",
+    "house_party",
+    "seasonal"
+   ],
+   "away": [
+    {
+     "from": "2025-08-13",
+     "to": "2025-12-19",
+     "where": "Hong Kong",
+     "why": "Lives there; home for Christmas"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "circle_kit",
+   "name": "Kit",
+   "circles": [
+    "The Boys"
+   ],
+   "based": "Kentish Town, London",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "pub",
+    "club",
+    "albury",
+    "dinner",
+    "house_party",
+    "seasonal",
+    "culture",
+    "gig",
+    "football"
+   ],
+   "away": [],
+   "note": "Actor; shifts at a Soho bar"
+  },
+  {
+   "id": "circle_rory",
+   "name": "Rory",
+   "circles": [
+    "The Boys"
+   ],
+   "based": "Guards Polo Club for the season; Perthshire from September",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "pub",
+    "seasonal",
+    "house_party",
+    "albury",
+    "dinner",
+    "football"
+   ],
+   "away": [
+    {
+     "from": "2025-09-01",
+     "to": null,
+     "where": "Perthshire",
+     "why": "The farm; back for occasions"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "circle_kieran",
+   "name": "Kieran",
+   "circles": [
+    "The Boys",
+    "The RAM crowd"
+   ],
+   "based": "Walthamstow, London",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "gig",
+    "pub",
+    "albury",
+    "dinner",
+    "club",
+    "seasonal",
+    "football"
+   ],
+   "away": [],
+   "note": "Freelance drummer",
+   "full_name": "Kieran Dudley"
+  },
+  {
+   "id": "circle_arabella",
+   "name": "Arabella",
+   "circles": [
+    "The cousins"
+   ],
+   "based": "Chelsea, London, and Ouse",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "dinner",
+    "house_party",
+    "club",
+    "members_club",
+    "albury",
+    "seasonal"
+   ],
+   "away": [],
+   "note": "Out with her own crowd as often as his"
+  },
+  {
+   "id": "circle_george",
+   "name": "George",
+   "circles": [
+    "The cousins"
+   ],
+   "based": "Chelsea, London",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "football",
+    "albury"
+   ],
+   "away": [],
+   "note": "Born 28 November 2007: seventeen at the opening, eighteen on Friday 28 November 2025. Until then: family rooms, plus the football when he's invited and events at Albury, kept age-appropriate; never a club, a pub crawl or a late night out. From his birthday he is cast like any other cousin",
+   "under_18": true,
+   "full_name": "George Dawson",
+   "adult_nights": [
+    "pub",
+    "dinner",
+    "house_party",
+    "albury",
+    "seasonal",
+    "football",
+    "club"
+   ],
+   "born": "2007-11-28"
+  },
+  {
+   "id": "circle_jess",
+   "name": "Jess",
+   "circles": [
+    "The RAM crowd"
+   ],
+   "based": "London",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "gig",
+    "pub",
+    "albury",
+    "dinner",
+    "club"
+   ],
+   "away": [],
+   "note": "Singer and pianist; sessions and her own small-room gigs",
+   "full_name": "Jess Okonkwo"
+  },
+  {
+   "id": "circle_maya",
+   "name": "Maya",
+   "circles": [
+    "The RAM crowd"
+   ],
+   "based": "London",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "gig",
+    "pub",
+    "albury",
+    "dinner",
+    "club"
+   ],
+   "away": [],
+   "note": "Writes and arranges",
+   "full_name": "Maya Okafor"
+  },
+  {
+   "id": "circle_ellie",
+   "name": "Ellie",
+   "circles": [
+    "The RAM crowd"
+   ],
+   "based": "London",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "gig",
+    "pub",
+    "albury",
+    "dinner",
+    "club"
+   ],
+   "away": [],
+   "note": "Chamber and session work; runs the RAM friends' chat"
+  },
+  {
+   "id": "circle_louis",
+   "name": "Louis",
+   "circles": [
+    "The RAM crowd"
+   ],
+   "based": "London",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "gig",
+    "pub",
+    "albury",
+    "dinner",
+    "club"
+   ],
+   "away": [],
+   "note": ""
+  },
+  {
+   "id": "circle_megan",
+   "name": "Megan",
+   "circles": [
+    "The RAM crowd"
+   ],
+   "based": "London",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "gig",
+    "pub",
+    "albury",
+    "dinner",
+    "club",
+    "football"
+   ],
+   "away": [],
+   "note": "Goes home to Swansea for Swansea City games"
+  },
+  {
+   "id": "circle_joe",
+   "name": "Joe",
+   "circles": [
+    "The RAM crowd"
+   ],
+   "based": "London",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "gig",
+    "pub",
+    "albury",
+    "dinner",
+    "club"
+   ],
+   "away": [],
+   "note": ""
+  },
+  {
+   "id": "circle_zara",
+   "name": "Zara",
+   "circles": [
+    "Zara and Cosima"
+   ],
+   "based": "Bethnal Green, London",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "pub",
+    "seasonal",
+    "dinner",
+    "albury",
+    "house_party",
+    "football"
+   ],
+   "away": [],
+   "note": "At Arsenal home games",
+   "full_name": "Zara Choudhury"
+  },
+  {
+   "id": "circle_cosima",
+   "name": "Cosima",
+   "circles": [
+    "Zara and Cosima"
+   ],
+   "based": "London",
+   "cities": [
+    "London"
+   ],
+   "nights": [
+    "culture",
+    "members_club",
+    "dinner",
+    "house_party",
+    "albury",
+    "seasonal"
+   ],
+   "away": [],
+   "note": "",
+   "full_name": "Cosima Hicks"
+  }
+ ]
+}
